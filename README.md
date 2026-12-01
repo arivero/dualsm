@@ -2,6 +2,12 @@
 
 The [papers](papers/index.md) and [lectures](lectures/index.md) test proposed relations among gauge duality, flavour masses and generation number. Extending supersymmetric duality to nonsupersymmetric QCD is conjectural.
 
+## A CKM test of the common flavour mediator · 1 December 2026
+
+| Result | Evidence and status |
+|---|---|
+| Two equal family profiles around a common heavy mass | The decoupling texture predicts $\lvert V_{td}V_{ub}\rvert\le y_u/y_t$ independently of the three profile values if their ordered left basis is the down basis. The weak-scale CKM product exceeds the bound by a factor 4.36. With the profile fixed by down Yukawas, arbitrary unitary misalignment still requires a middle matrix with singular-value spread at least 6.97. A single exceptional heavy mass admits an exact reconstruction with minimum spread 9.87 at $M_Z$. The universal seesaw and rank-one matrix calculation are established. The charged-current test and the sharp numerical repair are specific applications. A canonical microscopic calculation of the heavy splitting and orientation stays open. [Derivation](papers/FLAVOUR-MEDIATOR-CKM.md) · [PDF](papers/FLAVOUR-MEDIATOR-CKM.pdf) · [Reproduce](scripts/verify_flavour_mediator.py) |
+
 ## Where 313 MeV comes from · 27 November 2026
 
 | Test | Evidence and status |
