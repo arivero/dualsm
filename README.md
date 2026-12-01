@@ -2,6 +2,12 @@
 
 The [papers](papers/index.md) and [lectures](lectures/index.md) test proposed relations among gauge duality, flavour masses and generation number. Extending supersymmetric duality to nonsupersymmetric QCD is conjectural.
 
+## A symmetric up Yukawa and two vectorlike messenger insertions · 1 December 2026
+
+| Result | Evidence and status |
+|---|---|
+| A single inverse mass versus the same messenger on both up legs | With the down Yukawas as the common $10$ profile, a symmetric single-insertion matrix has three distinct singular values for every pair of unified phases across both three-error input boxes. Its least central spread is 503.04 at $M_Z$ and 365.49 at $10^{16}$ GeV. A vectorlike $10$ triplet with one exceptional bilinear mass can generate the entire symmetric spectrum when its inverse occurs twice. An explicit canonically normalized construction fits the quark Yukawas and CKM. The universal heavy Higgs vertex gives a parameter-free inclusive charm–heavy coupling floor. The microscopic family spurion and the charged-lepton matching remain open. [Derivation](papers/SYMMETRIC-FLAVOUR-MEDIATOR.md) · [PDF](papers/SYMMETRIC-FLAVOUR-MEDIATOR.pdf) · [Reconstruction and interval certificates](scripts/verify_symmetric_mediator.py) |
+
 ## A CKM test of the common flavour mediator · 1 December 2026
 
 | Result | Evidence and status |
