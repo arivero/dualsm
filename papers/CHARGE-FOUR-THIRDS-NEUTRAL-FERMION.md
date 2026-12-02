@@ -18,6 +18,27 @@ $$
 $$
 The electric charges add to zero, the colour contraction in $\mathbf3\otimes\bar{\mathbf3}$ is invariant, and the Weyl spinor index survives. In a supersymmetric notation this component occurs in $\Phi_i^\dagger e^V\Phi_j$, with $V$ in the constituent representation. Three input families supply up to nine such flavour labels. Symmetry, particle multiplicities and masses require their correlation matrix. In particular a common conserved constituent number cancels on the diagonal $i=j$. A difference of independently conserved flavour numbers could protect an off-diagonal channel if its lightest state and allowed decay products were established. A stable massive particle would appear as a positive mass-shell atom in the spinor spectral measure.
 
+### When consistency forces vectorlike quarks
+
+Assume a four-dimensional spin gauge theory with unbroken $SU(3)_c\times U(1)_{\rm em}$, ordinary cancellation of its local fermion anomalies, and no inflow or other compensating sector. Allow only fundamental, antifundamental and singlet colour representations. Re-express every left-handed antitriplet of charge $q$ as a right-handed triplet of charge $-q$, and conversely. Define $d_q=n_L(\mathbf3,q)-n_R(\mathbf3,q)$. Colour anomaly cancellation imposes
+$$
+ \sum_q d_q=0,\qquad \sum_q q\,d_q=0 .
+$$
+The first is the cubic colour condition and the second is the mixed colour–electric condition. With just the ordinary triplet charges $-1/3,+2/3$ they force both differences to vanish, regardless of singlet matter. Equal multiplicities suffice to *allow* an invariant mass matrix of full rank; its entries and actual rank are dynamical inputs.
+
+Now allow the exotic triplet charge $-4/3$ as well. In the ordering $(-4/3,-1/3,+2/3)$ the complete integer solution of the two colour equations is $(k,-2k,k)$. The coloured contribution to the cubic electric anomaly is
+$$
+ 3k\left[(-4/3)^3-2(-1/3)^3+(2/3)^3\right]=-6k .
+$$
+If the charged singlets are vectorlike, their contribution vanishes and hence $k=0$. There is an even weaker sufficient assumption. Allow any numbers of left-handed singlets of charges $0,+1,-1$ and require cancellation of the mixed gravitational–electric anomaly. The coloured linear charge trace already vanishes by the mixed colour condition. Therefore the singlet linear trace vanishes separately. On this charge list $q^3=q$, so the singlet cubic trace vanishes too. **All three coloured charge sectors must therefore be vectorlike**, including the exotic. This statement concerns the unbroken colour and electric currents; a larger electroweak group can act chirally.
+
+One can locate precisely the additional matter that permits a one-handed exotic. Per family, an all-left-handed example is
+$$
+ (\bar{\mathbf3},4/3) +2(\mathbf3,-1/3)+(\bar{\mathbf3},-2/3)
+       +(\mathbf1,-2)+2(\mathbf1,+1).
+$$
+The coloured fields have $k=-1$ and cubic electric anomaly $+6$. The singlets give $-8+2=-6$ and zero linear charge. Both colour anomalies vanish. There is no $(\mathbf3,-4/3)$ partner. Three copies give three left-handed exotics. This is a chiral, perturbatively anomaly-free charge table under the very same product group. The doubly charged singlet evades the ordinary-singlet premise, and the extra Weyl currents couple to the visible gauge fields if these labels are visible. The table gives a consistency condition and a constructive escape. It supplies neither a mass gap nor gravitational isolation. [Anomaly coefficients in four dimensions](https://arxiv.org/abs/0802.0634)
+
 ## 2. A visible production channel before binding
 
 Assume a momentum window above the constituent masses in which $S_i,X_i$ are active, pointlike and weakly coupled to an ordinary photon. Normalize the purely electromagnetic inclusive annihilation response to that of a massless unit-charge Dirac muon, $\sigma_{\mu\mu}=4\pi\alpha^2/(3s)$. Electroweak exchange and higher-order QCD corrections are excluded from this Born comparison. One complex scalar contributes $N_cQ^2/4$ at high energy. Its differential cross section is $N_cQ^2\alpha^2\beta^3\sin^2\theta/(8s)$, with $\beta$ its speed. One massless Weyl fermion contributes $N_cQ^2/2$, because only one of the two Dirac final-state helicity channels is present. For the three proposed multiplets the contribution is
