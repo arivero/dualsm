@@ -248,6 +248,42 @@ def canonical_example(target_up, down, transfer, higgs):
     return np.linalg.norm(x, 2)**2, heavy_row_squares
 
 
+def one_split_transfer(target, down, k0, direct):
+    """Reconstruct G at unit Higgs coupling for a specified down profile."""
+    spectrum = np.linalg.svd(target, compute_uv=False)
+    anchor = spectrum[0] if direct else spectrum[-1]
+    ab = (spectrum[1:] if direct else spectrum[:2])/anchor
+    r = np.sqrt(np.prod(ab))
+    cosine = np.ptp(ab) / abs(1-r*r)
+    sine = np.sqrt(1-cosine**2)
+    reflection = np.array([[1, 0, 0], [0, cosine, sine], [0, sine, -cosine]])
+    square_root = ((1+1j)*np.eye(3)+(1-1j)*reflection)/2
+    transfer = square_root @ np.diag([1, 1, r])
+    base = transfer.T @ transfer
+
+    def takagi_unitary(m):
+        left, _, right_h = np.linalg.svd(m)
+        # Singular values here are distinct. Fix congruence phases so that
+        # m = Q diag(s) Q^T using an SVD m = left diag(s) right_h.
+        phases = np.diag(right_h @ left.conj())
+        return left * np.sqrt(phases/abs(phases))
+
+    U, Q = takagi_unitary(base), takagi_unitary(target)
+    candidates = []
+    for signs in product([-1, 1], repeat=2):
+        # Fix the global Takagi sign. Choosing the least of the four physical
+        # candidates also makes the canonical witness independent of SVD sign conventions.
+        W = U.conj()@np.diag([1, *signs])@Q.T
+        rotated = transfer@W
+        q0 = np.sqrt(k0*anchor)*rotated@np.diag(down)
+        candidates.append((np.linalg.norm(q0,2)**2, rotated))
+    minimum_higgs, rotated = min(candidates, key=lambda pair: pair[0])
+    np.testing.assert_allclose(anchor*rotated.T@rotated, target, atol=2e-10)
+    actual_transfer = np.linalg.svd(rotated, compute_uv=False)
+    np.testing.assert_allclose(actual_transfer, np.sort([1,1,r])[::-1], atol=2e-11)
+    return np.sqrt(k0*anchor)*rotated, minimum_higgs, r, cosine
+
+
 def verify_two_pass(label, terms, certify):
     """Construct an explicit transfer matrix whose second insertion yields the target."""
     trivial = [iv.eye(3), iv.zeros(3), iv.zeros(3)]
@@ -258,48 +294,18 @@ def verify_two_pass(label, terms, certify):
         norm_matrix = terms[0] if direct else terms[1]
         norm_upper = bound_largest(phase_matrix(norm_matrix, z if direct else [conj(t) for t in z]))
         assert norm_upper.b < scalar(high)
-        spectrum = np.linalg.svd(target, compute_uv=False)
-        anchor = spectrum[0] if direct else spectrum[-1]
-        ab = (spectrum[1:] if direct else spectrum[:2])/anchor
-        r = np.sqrt(np.prod(ab))
-        cosine = np.ptp(ab) / abs(1-r*r)
-        sine = np.sqrt(1-cosine**2)
-        reflection = np.array([[1, 0, 0], [0, cosine, sine], [0, sine, -cosine]])
-        square_root = ((1+1j)*np.eye(3)+(1-1j)*reflection)/2
-        transfer = square_root @ np.diag([1, 1, r])
-        base = transfer.T @ transfer
-
-        def takagi_unitary(m):
-            left, _, right_h = np.linalg.svd(m)
-            # Singular values here are distinct. Fix congruence phases so that
-            # m = Q diag(s) Q^T using an SVD m = left diag(s) right_h.
-            phases = np.diag(right_h @ left.conj())
-            return left * np.sqrt(phases/abs(phases))
-
-        U, Q = takagi_unitary(base), takagi_unitary(target)
         up, down, _, _ = DATA[label]
         k0 = (np.prod(up)/np.prod(down)**2)**(1/3)
-        candidates = []
-        for signs in product([-1, 1], repeat=2):
-            # Fix the global Takagi sign. Choosing the least of the four physical
-            # candidates also makes the canonical witness independent of SVD sign conventions.
-            W = U.conj()@np.diag([1, *signs])@Q.T
-            rotated = transfer@W
-            q0 = np.sqrt(k0*anchor)*rotated@np.diag(down)
-            candidates.append((np.linalg.norm(q0,2)**2, rotated))
-        minimum_higgs, rotated = min(candidates, key=lambda pair: pair[0])
+        unit_higgs_transfer, minimum_higgs, r, cosine = one_split_transfer(target, down, k0, direct)
         print('  lower Higgs threshold from best witness signs', minimum_higgs)
-        np.testing.assert_allclose(anchor*rotated.T@rotated, target, atol=2e-10)
         higgs = 4. if not direct else (12. if label != 'MZ' else None)
         if higgs is not None:
-            G = np.sqrt(k0*anchor/higgs)*rotated
+            G = unit_higgs_transfer / np.sqrt(higgs)
             desired = k0*np.diag(down)@target@np.diag(down)
             overlap, heavy_rows = canonical_example(desired, down, G, higgs)
             charm_floor = np.sqrt(up[1]*(up[-1]-up[1]))
             print('    exact canonical heavy overlap at y* =', higgs, ':', overlap)
             print('    inclusive charm coupling', np.sqrt(heavy_rows[1]), 'universal floor', charm_floor)
-        actual_transfer = np.linalg.svd(rotated, compute_uv=False)
-        np.testing.assert_allclose(actual_transfer, np.sort([1,1,r])[::-1], atol=2e-11)
         print('  two passes', branch, 'r, cos(theta)', r, cosine, 'mass spread', max(r, 1/r))
         if certify:
             # Conjugating both variable phases is a bijection of the torus.
