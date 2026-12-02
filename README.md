@@ -2,6 +2,12 @@
 
 The [papers](papers/index.md) and [lectures](lectures/index.md) test proposed relations among gauge duality, flavour masses and generation number. Extending supersymmetric duality to nonsupersymmetric QCD is conjectural.
 
+## The three charge-four-thirds directions · 3 December 2026
+
+| Result | Evidence and status |
+|---|---|
+| A neutral spinor from the exotic scalar and its proposed Weyl partner | The colour singlet $S^\dagger X$ has zero electric charge. In a finite-size two-body test even an identically vanishing elastic charge form factor leaves a strictly positive dipole polarizability and a calculable interaction with visible charges. An independent gauge sector realizes exact separation with a different charge assignment. The physical spectrum and any dark-matter identification remain open. [Calculation](papers/CHARGE-FOUR-THIRDS-NEUTRAL-FERMION.md) · [PDF](papers/CHARGE-FOUR-THIRDS-NEUTRAL-FERMION.pdf) |
+
 ## A symmetric up Yukawa and charged-lepton matching · 1–2 December 2026
 
 | Result | Evidence and status |
