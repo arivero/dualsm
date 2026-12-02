@@ -6,7 +6,7 @@ The [papers](papers/index.md) and [lectures](lectures/index.md) test proposed re
 
 | Result | Evidence and status |
 |---|---|
-| A neutral spinor from the exotic scalar and its proposed Weyl partner | The colour singlet $S^\dagger X$ has zero electric charge. In a finite-size two-body test even an identically vanishing elastic charge form factor leaves a strictly positive dipole polarizability and a calculable interaction with visible charges. An independent gauge sector realizes exact separation with a different charge assignment. The physical spectrum and any dark-matter identification remain open. [Calculation](papers/CHARGE-FOUR-THIRDS-NEUTRAL-FERMION.md) · [PDF](papers/CHARGE-FOUR-THIRDS-NEUTRAL-FERMION.pdf) |
+| A neutral spinor from the exotic scalar and its proposed Weyl partner | The colour singlet $S^\dagger X$ has zero electric charge. In a finite-size two-body test even an identically vanishing elastic charge form factor leaves a strictly positive dipole polarizability and a calculable interaction with visible charges. A local two-boundary model gives an anomaly-free hidden completion with one chiral $+4/3$ exotic per family and a calculable massive singlet. Its charges belong to a separate gauge sector. The physical spectrum and any dark-matter identification remain open. [Calculation](papers/CHARGE-FOUR-THIRDS-NEUTRAL-FERMION.md) · [PDF](papers/CHARGE-FOUR-THIRDS-NEUTRAL-FERMION.pdf) |
 
 ## A symmetric up Yukawa and charged-lepton matching · 1–2 December 2026
 
