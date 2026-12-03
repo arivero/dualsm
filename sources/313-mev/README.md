@@ -4,6 +4,7 @@ The [research note](../../papers/313-MEV-SCALE.md) contains the mathematical der
 
     python3 -I scripts/verify_313_scale.py
     python3 -I scripts/verify_313_nuclear.py
+    python3 -I scripts/verify_313_higgs.py
     python3 scripts/verify_inverse_koide_scale.py
     python3 -I scripts/verify_313_scale.py --figure papers/figures/313-spectroscopy.png
     python3 scripts/build_313_note.py

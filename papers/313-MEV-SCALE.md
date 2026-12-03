@@ -1,12 +1,12 @@
 # Where 313 MeV comes from
 
-*Research note, 27 November 2026*
+*Research note, 27 November 2026, revised 3 December 2026*
 
 The charmed-baryon subtraction $M_{\Lambda_c}-(M_D+3M_{D^*})/4$ gives **313.224 MeV** with isospin-averaged 2026 masses. Replacing charm by bottom gives **306.116 MeV**. Giving the light baryon octet and decuplet one vote per isospin family also gives about 313–314 MeV. Giving every charge state one vote gives **230.914 MeV**. The first subtraction measures the change in the energy of light QCD fields around a heavy colour source. The second number includes an 83.191 MeV shift from the chosen flavour weights. These two controls place the proposed connection to the **313.850 MeV** charged-lepton normalization on a quantitative footing. [Francis et al., table 1 and appendix A](https://arxiv.org/pdf/2106.09080#page=11) · [Copeland, Ji and Melnitchouk, §II](https://arxiv.org/pdf/2112.03198#page=2)
 
 There are three further questions. Does the hypercharge scale of the weak bosons determine the lepton normalization? Can that normalization fix the inverse down-quark seesaw? Does the mass of an actual helium nucleus supply an independent hadronic unit? Each question admits a numerical test. In particular, the seesaw comparison involves a second scale near **92 MeV**, and dividing the free four-nucleon mass by twelve gives the nucleon benchmark identically. The iron–nickel construction supplies a more restrictive nuclear hypothesis with a measurable charm ceiling. [Inverse-Koide scale study](INVERSE-KOIDE-SCALE.md) · [Alphaology](https://explaining-alphaology.al-rivero.chatgpt.site/) · [Public nuclear analysis](https://github.com/arivero/chatpublic/blob/06dd210e29ee38f5a2c20346623db1ed6a7aebae/discussions/2026-11-12-nuclear-particle-mass-scales/notes/iron_nickel_charm.md)
 
-**Reading route.** Sections 1–3 derive the spectroscopy. Sections 4–6 treat electroweak matching, the inverse seesaw and the other published appearances of 313–314 MeV. Sections 7–9 develop the nuclear tests and the proposed mechanisms. The last section identifies the inputs and measurements that can still decide between them. Two offline calculations accompany the note. Numerical values quoted from lattice fits are identified as such. [Spectroscopy and flavour calculator](../scripts/verify_313_scale.py) · [Nuclear calculator](../scripts/verify_313_nuclear.py) · [Input tables and reproduction instructions](../sources/313-mev/README.md)
+**Reading route.** Sections 1–3 derive the spectroscopy. Sections 4–6 treat electroweak matching, the inverse seesaw and the other published appearances of 313–314 MeV. Sections 7–9 develop the nuclear tests and the proposed mechanisms. Section 9 also derives a correlated pair of Higgs responses for a radiative lepton mass. The last section identifies the inputs and measurements that can still decide between them. Numerical values quoted from lattice fits are identified as such. [Spectroscopy and flavour calculator](../scripts/verify_313_scale.py) · [Nuclear calculator](../scripts/verify_313_nuclear.py) · [Radiative Higgs response](../scripts/verify_313_higgs.py) · [Input tables and reproduction instructions](../sources/313-mev/README.md)
 
 ## 1. Three normalizations
 
@@ -356,6 +356,41 @@ $$
 W=ySX-tS-X^2/(4\mu)+\mu^2\Lambda^3/(4X).
 $$
 $W_S=0$ fixes $X=t/y$. The equation $W_X=0$ gives $m/\Lambda=yS/\Lambda=\zeta/2+1/(4\zeta^2)$ with $\zeta=t/(y\mu\Lambda)$. The distinguished Argyres–Douglas coordinates occur at $\zeta=1$, with $m/\Lambda=3/4$. For $\zeta=1+\epsilon$ the mass shift starts at $3\epsilon^2/4$, while the gluino condensate $G=\mu\Lambda^2/(4\zeta)$ changes linearly. The exact factorization $m/\Lambda-3/4=(\zeta-1)^2(2\zeta+1)/(4\zeta^2)$ gives the zero linear response directly. With $U/\Lambda^2=\zeta^2/4+1/(2\zeta)$ one also finds $[U/\Lambda^2-m/\Lambda]^2/[m/\Lambda-3/4]^3\to16/27$. A second confining sector can supply a linear tadpole by holomorphic threshold matching. Its independent strong scale leaves $t/(y\mu\Lambda)$ adjustable. Matching holomorphic coordinates, a canonically normalized physical mass and a nuclear observable are three independent steps. [Explicit derivation, fixed-source derivatives and cusp test](https://github.com/arivero/chatpublic/blob/06dd210e29ee38f5a2c20346623db1ed6a7aebae/discussions/2026-11-12-nuclear-particle-mass-scales/notes/sw_selector.md) · [Gorsky, Vainshtein and Yung](https://arxiv.org/abs/hep-th/0004087)
+
+### One and two soft Higgs insertions on a radiative lepton mass
+
+The spectrum figure draws an approximate electromagnetic step between $v$ and $m_\tau$. On the radiative route, fitting the mass fixes a product of Yukawas. The same loop then has a second observable in the response to two insertions of a soft Higgs field. For a canonically normalized neutral Higgs background $v+h$, define the chirality-changing local vertices by
+$$
+ m_f(v+h)=m_f(v)\left[1+\kappa_f\frac{h}{v}
+                  +\frac{\eta_f}{2}\frac{h^2}{v^2}+\cdots\right].
+$$
+Both external Higgs momenta and the external fermion momentum in the matching integral are set to zero. A collider rate would also require the momentum-dependent vertices, exchange diagrams and phase space. [Spectrum figure](https://explaining-alphaology.al-rivero.chatgpt.site/assets/spectrum-horizontal.svg) · [Site's one-insertion calculation](https://explaining-alphaology.al-rivero.chatgpt.site/radiative/#higgs)
+
+Use the charged scalar doublet component and charged scalar singlet of the Fraser–Ma loop, with a neutral Dirac fermion of mass $M$. The doublet has hypercharge $1/2$ and the singlet has charge $+1$. The Yukawas connect the left and right charged lepton through these fields. A softly broken chiral symmetry forbids the independent hard tree Yukawa. The scalar mass matrix has diagonal entries $m_L^2,m_R^2$ and real off-diagonal entry $\Delta=\mu v$, absorbing the conventional $1/\sqrt2$ into $\mu$. Hold $M,m_L^2,m_R^2,\mu$ and the Yukawas fixed when differentiating, with $0<\Delta^2<m_L^2m_R^2$. This sets the diagonal Higgs portals to zero at this order. The exact one-loop mass and the single-Higgs enhancement on this branch were derived by Fraser and Ma. Their general model also permits diagonal portals that can change the sign of the single-Higgs shift. [Gauge completion, mass formula and one-Higgs calculation, equations (1)–(10)](https://arxiv.org/html/1402.6415v4)
+
+**Two-Higgs bound.** With one radiative channel and the parameters above, put $d=\kappa_f-1$. At one loop, to all orders in the scalar mixing,
+$$
+ d>0,\qquad \eta_f>3d+2d^2 .
+$$
+For the proof choose a fermion phase making the mass positive and put $s=q_E^2$. Inverting the two-by-two scalar propagator gives
+$$
+ m_f(v)=\frac{y_Ly_R M}{16\pi^2}
+ \int_0^\infty \frac{s\,ds}{s+M^2}\,
+       \frac{\mu v}{(s+m_L^2)(s+m_R^2)-\mu^2 v^2}.
+$$
+Let angular brackets denote integration with the positive mass integrand divided by its integral. For $X=\Delta^2/[(s+m_L^2)(s+m_R^2)]$ put $Y=X/(1-X)$. The logarithmic first derivative of the individual mass integrand is $1+2Y$, and its second derivative multiplied by $v^2$ and divided by itself is $6Y+8Y^2$. The positive scalar determinant bounds $X$ away from one in a neighbourhood of the chosen $v$, allowing both differentiations under the integral. Averaging proves the identity
+$$
+ \eta_f-3d-2d^2=8\left(\langle Y^2\rangle-\langle Y\rangle^2\right)>0.
+$$
+Strictness follows because $Y$ varies with the loop momentum on a set of positive measure. A mass function truncated to $av+bv^3$ instead gives $\eta_f=3d$ exactly. The variance identity includes the higher mixing insertions and removes the Yukawa normalization from the comparison. The dimension-six connection between single- and multi-Higgs vertices is established in the effective-operator literature. [Dermíšek et al., multi-Higgs signals](https://arxiv.org/abs/2311.05078)
+
+For equal *unmixed* scalar masses $m_L=m_R=M$, take $z=|\mu v|/M^2\in(0,1)$. The physical charged scalars have squared masses $M^2(1\pm z)$. The mass in units of $|y_Ly_R|M/(16\pi^2)$ is
+$$
+ A(z)=\frac{(1+z)\log(1+z)+(1-z)\log(1-z)}{2z}.
+$$
+The two responses are $z A'/A$ and $z^2 A''/A$. The preceding identity gives $d\kappa_f/d\log z=\eta_f+\kappa_f-\kappa_f^2>2d+d^2$ for $z>0$. The first response increases from one to infinity, the latter limit following from the logarithmic derivative at $z=1$. Thus a single soft coupling fixes the second uniquely on this mass slice. For the illustrative input $\kappa_f=1.10$, the general bound gives $\eta_f>0.32$, and the equal-mass slice gives $z=0.5008319931$ and **$\eta_f=0.3505945101$**. These numbers specify a model benchmark. The physical tau mass alone determines neither response.
+
+The companion calculation integrates the positive radial moments and separately differentiates the mass in the scalar eigenbasis, including unequal diagonal masses. It compares five parameter points and independently checks the stated inversion. The calculation supplies a conditional test of the radiative mechanism. Deriving $m_\tau/v=\alpha$ or the 313 MeV normalization still needs a dynamical value for the Yukawa product and mediator scale. [Reproducible calculation](../scripts/verify_313_higgs.py)
 
 ## 10. What the comparisons decide
 

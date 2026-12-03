@@ -104,7 +104,7 @@ def main():
             str(path / "note.tex"),
         ]
         subprocess.run(args, input=json.dumps(doc).encode(), check=True)
-        stamp = datetime.datetime(2026, 11, 27, tzinfo=datetime.UTC)
+        stamp = datetime.datetime(2026, 12, 3, tzinfo=datetime.UTC)
         env = {
             **os.environ,
             "SOURCE_DATE_EPOCH": str(int(stamp.timestamp())),

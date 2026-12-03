@@ -25,10 +25,11 @@ A confining $\mathcal N=1$ symplectic parent constructs the three symmetric up-u
 |---|---|
 | Two equal family profiles around a common heavy mass | The decoupling texture predicts $\lvert V_{td}V_{ub}\rvert\le y_u/y_t$ independently of the three profile values if their ordered left basis is the down basis. The weak-scale CKM product exceeds the bound by a factor 4.36. With the profile fixed by down Yukawas, arbitrary unitary misalignment still requires a middle matrix with singular-value spread at least 6.97. A single exceptional heavy mass admits an exact reconstruction with minimum spread 9.87 at $M_Z$. The universal seesaw and rank-one matrix calculation are established. The charged-current test and the sharp numerical repair are specific applications. A canonical microscopic calculation of the heavy splitting and orientation stays open. [Derivation](papers/FLAVOUR-MEDIATOR-CKM.md) · [PDF](papers/FLAVOUR-MEDIATOR-CKM.pdf) · [Reproduce](scripts/verify_flavour_mediator.py) |
 
-## Where 313 MeV comes from · 27 November 2026
+## Where 313 MeV comes from · revised 3 December 2026
 
 | Test | Evidence and status |
 |---|---|
+| A second Higgs response of a radiative lepton mass | Fraser and Ma derived the one-loop mass and single-Higgs vertex. With one mixing channel and fixed diagonal scalar masses, a positive loop variance bounds the two-Higgs vertex by $\eta_f>3d+2d^2$ for $d=\kappa_f-1>0$. At the illustrative input $\kappa_f=1.10$, equal unmixed scalar and fermion masses give $\eta_f=0.350595$. This tests one mass-generation mechanism. The 313 MeV normalization remains open. [Derivation](papers/313-MEV-SCALE.md#one-and-two-soft-higgs-insertions-on-a-radiative-lepton-mass) · [Calculation](scripts/verify_313_higgs.py) |
 | A lepton-scale static intercept for the heavy baryon–meson gap | With 2026 hadron masses the charm gap is 313.224 MeV and the bottom gap is 306.116 MeV. Fixing the intercept to the charged-lepton normalization and fitting one inverse-mass term at charm overshoots bottom by 7.50 MeV. A specified intermediate lattice mass tests the curvature of the surviving fit. The spectroscopy is established. The scale mechanism remains open. The note also derives the light-baryon weighting effect, the inverse seesaw, the Alphaology comparisons, and the tin, iron–nickel and free-particle controls. Repository checks only. [Full note](papers/313-MEV-SCALE.md) · [Printable PDF](papers/313-MEV-SCALE.pdf) · [Inputs and calculations](sources/313-mev/README.md) |
 
 | November 18 result | Basis and priority |
