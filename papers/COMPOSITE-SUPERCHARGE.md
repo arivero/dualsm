@@ -33,7 +33,7 @@ Thus the electric generator lies in the flavour algebra $\mathfrak{su}(16)$. The
 
 With the visible couplings initially zero, the established supersymmetric confining description has precisely the mesons $M^{IJ}=J_{AB}P^{IA}P^{JB}=-M^{JI}$ at the origin. In the original holomorphic normalization $[M]=2$,
 $$
-W_{\rm dyn}=-\frac{{\rm Pf}\,M}{2^5\Lambda_h^{13}} .
+W_{\rm dyn}=-\frac{\mathrm{Pf}\,M}{2^5\Lambda_h^{13}} .
 $$
 The Pfaffian is degree eight in $M$, its first derivatives degree seven. All 120 complex components are massless at the undeformed origin in this description. The flavour symmetry is unbroken there. These are the $120=\Lambda^2\mathbf{16}$ and its antichiral conjugate in the original orthogonal branching. The hypercolour dynamics has the continuous flavour symmetry $SU(16)$ before gauging and deformations. An $SO(32)$ gauge symmetry or conserved $SO(32)$ current would be an additional claim. [Intriligator and Pouliot, Eq. (8) and the anomaly match immediately following it](https://arxiv.org/pdf/hep-th/9505006#page=6)
 
