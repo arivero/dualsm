@@ -6,6 +6,8 @@ The [papers](papers/index.md) and [lectures](lectures/index.md) test proposed re
 
 A confining $\mathcal N=1$ symplectic parent constructs the three symmetric up-up colour antitriplets as meson fields. Its conserved supercharge acts on the composite scalars and produces explicit composite spinors carrying the same visible charges. The fixed electroweak embedding relates the three leading normalized Higgs responses to a rank-one neutral-current projector. This assumes microscopic supersymmetry, additional hypercoloured matter and the stated mass deformations. The observed lepton poles and emergence of this charge from ordinary QCD remain open. [Derivation](papers/COMPOSITE-SUPERCHARGE.md) · [PDF](papers/COMPOSITE-SUPERCHARGE.pdf)
 
+With a 125 GeV Higgs aligned with the vacuum, the section 5 charge-$4/3$ Dirac triplets contribute four heavy-quark units to the gluon amplitude. Keeping the top and W loops in the reference gives $\kappa_g=4.8742$ and $\kappa_\gamma=-3.3785$. Their magnitudes are incompatible with the ATLAS effective-coupling fit under its no-new-decays assumption. Two degenerate unmixed complex scalar partners per Dirac state raise $\kappa_g$ to $6.8113$. For a partner with a Higgs-independent soft mass its one-quarter weight is multiplied by $m_i^2/(m_i^2+m_{\rm soft}^2)$. The alternative with all constituents weak singlets admits a Higgs-independent vectorlike exotic mass. Its weak current and its couplings to elementary spectators require separate inputs. [Reproduce the amplitudes](scripts/charge_four_thirds_higgs.py) · [ATLAS fit in PDG Table 11.5](https://pdg.lbl.gov/2025/reviews/rpp2025-rev-higgs-boson.pdf#page=33)
+
 ## The three charge-four-thirds directions · 3 December 2026
 
 | Result | Evidence and status |
