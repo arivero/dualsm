@@ -1,7 +1,7 @@
 ---
 title: A supercharge for the symmetric diquark multiplet
 subtitle: Five visible flavour charges in a confining supersymmetric gauge theory
-date: 3 December 2026
+date: 3 December 2026, revised 9 December 2026
 ---
 
 This construction uses a supersymmetric parent chosen to realize the five-flavour scalar classification. It supplies a conserved four-dimensional supercharge, a composite scalar on which it acts, and a composite spinor of the same colour and charge. The spinor consists of one scalar constituent and one fermionic constituent. In the same theory, a neutral scalar density has the proposed neutral spinor as its supersymmetry variation. Both relations follow from a single local current. Identifying either spinor with a particle in Nature requires further dynamics.
@@ -165,3 +165,40 @@ $$
 The term $m_c Z C$ descends from a renormalizable coupling to the two microscopic constituents. One chiral field $(-\mu C+m_cf)/\sqrt{\mu^2+m_c^2}$ remains light before electroweak breaking. Its scalar and fermion have the same composite fraction $\mu^2/(\mu^2+m_c^2)$. This reconstructs a light chiral representation without fitting a mass. The mixing $\mu/m_c$, physical pole identification, all three families and their Yukawa matrices require further inputs. The full set of flips in this example changes the exotic sector of §4 and the three-partner mass matrix of §5.
 
 The $255$ of $SU(16)$ in the orthogonal classification has a different realization. Before gauging and deformations the traceless bilinears $P^\dagger e^{V_h}t^A P$ are bottoms of real flavour-current multiplets. At the symmetric point an $SU(16)$ adjoint cannot create a single confined $120$ from the vacuum. A lepton identification in the colour-singlet meson channels needs a measured fermion pole, its weak representation and a current matrix element with the proposed scalar in the same theory. Applying a soft deformation to reach ordinary QCD also requires tracking the supercurrent divergence and the two independent translation contacts along that deformation. The construction provides no controlled path to the observed quarks or leptons. [Original question about the physical fermions, §VIII](https://arxiv.org/html/2407.05397v3#S8) · [The archived chirality problem](https://github.com/arivero/particles/blob/9ed60afbd9de4e95e8c755d03a7871f4350c32bc/index.md#symmetry-group)
+
+## 7. Spectator decays in the weak-singlet assignment
+
+Take all sixteen constituents to be weak singlets with $Y=Q$. The mixed hypercolour anomaly fixes $Q(E)=-1$ as in section 2. This gives conjugate weak-singlet exotic representations $S_a=(\bar{\mathbf3},\mathbf1)_{4/3}$ and $T_a=(\mathbf3,\mathbf1)_{-4/3}$, $a=1,2,3$. A Higgs-independent $MST$ mass is then allowed. The neutral junction in the $SO(32)$ charge census uses a different electric generator. The weak-singlet assignment requires a separate origin for the ordinary weak current.
+
+**Which scalar can decay?** Allow elementary left-chiral antiquark and antilepton superfields. With colour contracted to a singlet, the renormalizable spectator terms of interest are
+$$
+W_{\rm spec}=\tfrac12\lambda_{a,pq}S_a U^c_p U^c_q+
+                       \kappa_{a,il}T_a D^c_i E^c_l .
+$$
+These can descend from four-superfield monomials $(PP)_S U^c U^c/M_*$ and $(PP)_T D^c E^c/M_*$, giving dimensionless confined couplings of order $\Lambda_h/M_*$ times independent Wilson coefficients in a fixed composite normalization. The gauge interactions alone do not supply those coefficients. Colour antisymmetry and commuting chiral superfields give $\lambda_{a,pq}=-\lambda_{a,qp}$ for **each** $a$. The microscopic label $a=uu,uc,cc$ is symmetric in the constituent indices. It imposes no further antisymmetry between $a$ and the elementary spectator flavours $p,q$. [Scalar-diquark couplings](https://arxiv.org/abs/2006.13385) · [Leptoquark couplings](https://arxiv.org/abs/1603.04993)
+
+For example, suppose only $uc$ is accessible, set the other portals to zero, and remove the common phase-space and colour factors. The tree decay matrix on the degenerate scalar subspace is $\Gamma_{ab}\propto\lambda_{a,uc}^*\lambda_{b,uc}$. Its rank is one for a nonzero coupling vector. Two independent linear combinations decouple from this channel. With distinct masses, all three mass eigenstates can have a nonzero $uc$ vertex. A state is exactly dark to all allowed two-quark channels only when it is a mass eigenvector in the common kernel of the corresponding coupling rows. For $uc,ut,ct$ open the matrix can have rank three. Consequently no identical-flavour $uu$ production vertex exists in this operator, and a lifetime or single-production bound needs the actual mass basis and an allowed coupling. Exact $SU(2)$ on the two constituent up flavours and the same spectator doublet is a stronger hypothesis: the constituent symmetric pair is a triplet and the spectator $uc$ exterior square is a singlet, so that portal needs a flavour spurion.
+
+A single vectorlike messenger gives a microscopic example. Take $X$ in the representation of $S$ and $\bar X$ in its conjugate, both hypercolour singlets. With $(PP)_{S,a}$ denoting the hypercolour- and colour-contracted constituent pair, use
+$$
+ W_{\rm mess}=M_X X\bar X+h_a\bar X(PP)_{S,a}
+                  +\tfrac12 y_{pq}X U^c_p U^c_q .
+$$
+Eliminating $X,\bar X$ gives $\lambda_{a,pq}=-(\Lambda_h/M_X)h_a y_{pq}$ in the holomorphic meson normalization. Independent invertible wavefunction changes preserve the rank. Even with all three spectator pairs available this single messenger gives one decay direction. Flavour-dependent masses can still mix it with the other directions.
+
+One explicit selection rule retains this portal while forbidding the $TD^cE^c$ vertex. On ordinary MSSM fields use twice the conventional baryon-triality charge $2(B-2Y)$ modulo three. On all new weak-singlet fields, their flips and the messengers, use $-3Y$ modulo three. These are integers on the stated field content. The new sector's phase is a hypercharge rotation there, so each gauge-invariant interaction confined to that sector respects it, and its mixed hypercolour anomaly vanishes by $\mathrm{tr}_V Y=0$. The charges of $(S,T,U^c,D^c,E^c)$ are $(2,1,2,1,2)$ modulo three. The diquark vertex has charge zero and the leptoquark vertex has charge one. For the ordinary Higgs VEVs a common hypercharge gauge rotation compensates their phases. The selection rule on gauge-invariant operators is unchanged. This construction imposes the discrete symmetry and assumes additional condensates preserve it. [Baryon triality in the MSSM](https://arxiv.org/abs/hep-ph/0512163)
+
+**A second test of the portals.** For one supersymmetric massive pair, eliminating $S,T$ gives $W_{\rm eff}=-(\lambda_{pq}\kappa_{il}/2M)(U^c_p U^c_q)(D^c_i E^c_l)$. The operator carries $\Delta B=\Delta L=-1$ and preserves $B-L$. Either portal can separately respect a suitable baryon assignment; the two together with $MST$ cannot. A nucleon amplitude further needs the specified flavour rotations and supersymmetric dressing. This supersymmetric elimination assumes the complete pair is heavy.
+
+There is a different tree test when a scalar is retained. Give the pair equal diagonal scalar masses squared $D=|M|^2+m_0^2$ and a holomorphic soft bilinear of magnitude $|b|<D$. In the $(S,T^*)$ scalar basis, $m_\pm^2=D\pm|b|$, while the fermions still have mass $|M|$. At momenta small compared with **both** scalar masses, the magnitude of the off-diagonal scalar propagator is
+$$
+ |(M_{\rm sc}^{-2})_{12}|=\frac{|b|}{m_+^2m_-^2}
+ =\tfrac12\left(\frac1{m_-^2}-\frac1{m_+^2}\right).
+$$
+It multiplies the product of the two spectator Yukawa vertices in a four-fermion amplitude, with their colour and flavour contractions. Tuning a light scalar by increasing $|b|$ simultaneously increases this contribution at fixed portal couplings. It vanishes at $b=0$. No universal nucleon lifetime follows from the tuned masses alone.
+
+For reference use $\beta(g_s)=-b_0 g_s^3/(16\pi^2)$ and start with six Dirac quarks, $b_0=7$. Each extra Dirac colour fundamental subtracts $2/3$, and each complex scalar fundamental subtracts $1/6$. Three light scalar eigenstates give $13/2$; retaining the three Dirac partners as well gives $9/2$; adding the other three scalars gives $4$. Three Dirac partners alone give $5$. In a fully supersymmetric spectrum the MSSM value $3$ falls to zero on adding three new vectorlike fundamental chiral pairs. Adding an entire independent $\mathbf{120}\oplus\overline{\mathbf{120}}$ instead subtracts $70$ if all components are active and additional to the MSSM.
+
+In a nonlinearly realized low-energy theory, $X^2=0$, $F_X\ne0$ and $X\bar X\nabla_\alpha S=0$ can remove the independent exotic fermion. In the Goldstino frame $G=0$, $X\bar X$ selects only $\nabla_\alpha S|$, leaving the scalar and its auxiliary field. Imposing $X\nabla_\alpha S=0$ also sets the scalar covariant derivative to zero in this frame. Gauging the ultraviolet theory still requires cancellation of all chiral gauge anomalies; a constraint on an infrared variable supplies no compensating ultraviolet fermion. [Dall’Agata, Dudas and Farakos, Eq. (17)](https://arxiv.org/abs/1603.03416)
+
+The weak-singlet portal, soft splitting and constrained-field comparisons adapt §§5 and 7 of the supplied December 2026 manuscript *Flavor–Color Kähler Cosets, Constrained Superfields, and the Supersymmetric Bootstrap in the Broken Electroweak Infrared* by the Carbon–Neon–Fable–Astra Collaboration. The decay-rank and scalar-propagator tests above specify what would establish a protected exotic mass eigenstate.
