@@ -2,6 +2,14 @@
 
 The [papers](papers/index.md) and [lectures](lectures/index.md) test proposed relations among gauge duality, flavour masses and generation number. Extending supersymmetric duality to nonsupersymmetric QCD is conjectural.
 
+## Weak-singlet decay tests · 11 December 2026
+
+With one messenger the ratio of two phase-space-corrected spectator widths is the same on every scalar with both channels open. A single charge-two spurion generically gives widths quadratic in the breaking away from level crossings. An additional unbroken reflection protects the odd eigenstate. A minimal soft mixing term also predicts the relative widths of the two even states from the three masses. [Derivation](papers/WEAK-SINGLET-WIDTHS.md) · [PDF](papers/WEAK-SINGLET-WIDTHS.pdf) · [Reproducer](scripts/weak_singlet_widths.py)
+
+| Result | Evidence and status |
+|---|---|
+| Weak-singlet portal after flavour breaking | The kinetic and mass matrices enter the same first-order width coefficient. Rotations alone permit both amplitudes. The reflection and the minimal soft texture are separate model inputs. The channel ratio follows from the one-messenger hypothesis. The tests remain conditional until the matching or independent widths are available. |
+
 ## A supercharge for a symmetric composite multiplet · 3 December 2026
 
 A confining $\mathcal N=1$ symplectic parent constructs the three symmetric up-up colour antitriplets as meson fields. Its conserved supercharge acts on the composite scalars and produces explicit composite spinors carrying the same visible charges. The fixed electroweak embedding relates the three leading normalized Higgs responses to a rank-one neutral-current projector. This assumes microscopic supersymmetry, additional hypercoloured matter and the stated mass deformations. The observed lepton poles and emergence of this charge from ordinary QCD remain open. [Derivation](papers/COMPOSITE-SUPERCHARGE.md) · [PDF](papers/COMPOSITE-SUPERCHARGE.pdf)
