@@ -2,6 +2,14 @@
 
 The [papers](papers/index.md) and [lectures](lectures/index.md) test proposed relations among gauge duality, flavour masses and generation number. Extending supersymmetric duality to nonsupersymmetric QCD is conjectural.
 
+## Mild SUSY breaking at finite mediator mass · 12 December 2026
+
+This scout tests the two light scalar poles before eliminating the symmetric messenger. The [classification in physres2](https://github.com/arivero/physres2/blob/aa30e3065b73cd5b2c26e030123e1e409973f6a5/results/mild-susy/README.md) fixes the response of a closed triplet. Keeping the heavy state gives a second test on the light trace. [Derivation](papers/SOFT-MEDIATOR.md) · [PDF](papers/SOFT-MEDIATOR.pdf) · [Variable mass and breaking inputs](scripts/soft_mediator.py)
+
+| Result | Evidence and status |
+|---|---|
+| A common fractional splitting through the messenger | Within the real symmetric quadratic ansatz, preserving each light trace and one signed fractional response selects $B=b A^2$. A source on the heavy entry instead predicts a second-order loss from the light trace. Direct spectral checks are internal to the model. The magnetic breaking operator and its kinetic normalization remain open in [issue 8](https://github.com/arivero/dualsm/issues/8). |
+
 ## A common source for the square and its inverse · 11 December 2026
 
 This scout gives the flavour charge an independent definition through a scalar response. A quadratic fermion mass and a common source in a quartic potential give $m_i g_i^2\propto F^2$. The full scalar propagator cancels the explicit axial scale at zero momentum. [Derivation](papers/SQUARED-CHARGE-RESPONSE.md) · [PDF](papers/SQUARED-CHARGE-RESPONSE.pdf) · [Scalar checks](scripts/squared_charge_response.py)
