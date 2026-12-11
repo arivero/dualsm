@@ -2,13 +2,21 @@
 
 The [papers](papers/index.md) and [lectures](lectures/index.md) test proposed relations among gauge duality, flavour masses and generation number. Extending supersymmetric duality to nonsupersymmetric QCD is conjectural.
 
+## A spectator-dependent weak current · 11 December 2026
+
+This scout binds the five endpoint labels on a common static colour line with an extra symplectic index. It separates the measured one-body overlap from a transition through the excited constituent. [Derivation](papers/BOUND-PAIR-CURRENT.md) · [PDF](papers/BOUND-PAIR-CURRENT.pdf) · [Spectrum and currents](scripts/bound_pair_current.py) · [Three-point test](scripts/endpoint_three_point.py)
+
+| Result | Evidence and status |
+|---|---|
+| A squared charge in the interaction energy | A single scalar exchange gives three independent residual transitions in the selected frames. The normalized zero-momentum current is reduced by the excitation gap divided by the gap plus binding. Three mixed-flavour readings predicted the three diagonal bindings in a registered internal test. A second exchange failed that test. The square and inverse hypotheses have opposite null-ratio signs. The absolute scale, chiral gauge realization and a conserved odd charge remain open. |
+
 ## Five endpoints and the missing top direction · 11 December 2026
 
 This scout constructs a weak current on the symmetric diquark and traceless meson labels. The kernel of the two retained up rows of the charged current gives a distinguished down direction. A single mass-squared insertion specifies a candidate up partner. [Construction](papers/FIVE-ENDPOINT-CURRENT.md) · [PDF](papers/FIVE-ENDPOINT-CURRENT.pdf) · [Generator tests](scripts/endpoint_weak_action.py)
 
 | Result | Evidence and status |
 |---|---|
-| Weak interactions of three paired columns | Acting on each endpoint independently gives rank one between the specified columns. The proposed collective action gives rank three in both sectors with three exotic weak singlets. Doublet mixing realizes reduced currents and ties the missing strength to a soft Higgs derivative. Deriving these interactions in a binding theory remains open. |
+| Weak interactions of three paired columns | Acting on each endpoint independently gives rank one between the specified columns. The proposed collective action gives rank three in both sectors with three exotic weak singlets. Doublet mixing realizes reduced currents and ties the missing strength to a soft Higgs derivative. The binding test above gives a smaller induced current. A saturated interaction on the observed fields remains open. |
 
 ## Charm in the Higgs and weak currents · 11 December 2026
 
