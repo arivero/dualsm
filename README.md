@@ -2,6 +2,12 @@
 
 The [papers](papers/index.md) and [lectures](lectures/index.md) test proposed relations among gauge duality, flavour masses and generation number. Extending supersymmetric duality to nonsupersymmetric QCD is conjectural.
 
+## Charm in the Higgs and weak currents · 11 December 2026
+
+| Result | Evidence and status |
+|---|---|
+| A common doublet space and a symmetric mediator | The aligned Higgs and axial Z responses are equal at tree level. The light left-handed charged-current deficit is half the Higgs deficit up to a nonnegative heavy leakage of fourth order. The registered leakage test gave 16.00003 on halving the VEV-to-messenger ratio. A finite quark refit moved the charm/top deficit ratio by more than a factor of two. The absolute scale and orientation remain inputs. [Calculation](papers/CHARM-AXIAL-CURRENT.md) · [PDF](papers/CHARM-AXIAL-CURRENT.pdf) · [Tests](scripts/charm_axial_current.py) |
+
 ## Weak-singlet decay tests · 11 December 2026
 
 With one messenger the ratio of two phase-space-corrected spectator widths is the same on every scalar with both channels open. A single charge-two spurion generically gives widths quadratic in the breaking away from level crossings. An additional unbroken reflection protects the odd eigenstate. A minimal soft mixing term also predicts the relative widths of the two even states from the three masses. [Derivation](papers/WEAK-SINGLET-WIDTHS.md) · [PDF](papers/WEAK-SINGLET-WIDTHS.pdf) · [Reproducer](scripts/weak_singlet_widths.py)
