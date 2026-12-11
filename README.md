@@ -2,6 +2,14 @@
 
 The [papers](papers/index.md) and [lectures](lectures/index.md) test proposed relations among gauge duality, flavour masses and generation number. Extending supersymmetric duality to nonsupersymmetric QCD is conjectural.
 
+## Five endpoints and the missing top direction · 11 December 2026
+
+This scout constructs a weak current on the symmetric diquark and traceless meson labels. The kernel of the two retained up rows of the charged current gives a distinguished down direction. A single mass-squared insertion specifies a candidate up partner. [Construction](papers/FIVE-ENDPOINT-CURRENT.md) · [PDF](papers/FIVE-ENDPOINT-CURRENT.pdf) · [Generator tests](scripts/endpoint_weak_action.py)
+
+| Result | Evidence and status |
+|---|---|
+| Weak interactions of three paired columns | Acting on each endpoint independently gives rank one between the specified columns. The proposed collective action gives rank three in both sectors with three exotic weak singlets. Doublet mixing realizes reduced currents and ties the missing strength to a soft Higgs derivative. Deriving these interactions in a binding theory remains open. |
+
 ## Charm in the Higgs and weak currents · 11 December 2026
 
 | Result | Evidence and status |
