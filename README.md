@@ -2,6 +2,14 @@
 
 The [papers](papers/index.md) and [lectures](lectures/index.md) test proposed relations among gauge duality, flavour masses and generation number. Extending supersymmetric duality to nonsupersymmetric QCD is conjectural.
 
+## A common source for the square and its inverse · 11 December 2026
+
+This scout gives the flavour charge an independent definition through a scalar response. A quadratic fermion mass and a common source in a quartic potential give $m_i g_i^2\propto F^2$. The full scalar propagator cancels the explicit axial scale at zero momentum. [Derivation](papers/SQUARED-CHARGE-RESPONSE.md) · [PDF](papers/SQUARED-CHARGE-RESPONSE.pdf) · [Scalar checks](scripts/squared_charge_response.py)
+
+| Result | Evidence and status |
+|---|---|
+| A second observable at fixed masses | Two signed vertices of a mixed scalar pole predict its third. Two zero-momentum exchange measurements determine four more in the same model. A quadratic deformation changes the normalized second derivative even with the three masses unchanged. The physical pion normalization, quartic dominance and the value of the Koide ratio remain open. |
+
 ## A spectator-dependent weak current · 11 December 2026
 
 This scout binds the five endpoint labels on a common static colour line with an extra symplectic index. It separates the measured one-body overlap from a transition through the excited constituent. [Derivation](papers/BOUND-PAIR-CURRENT.md) · [PDF](papers/BOUND-PAIR-CURRENT.pdf) · [Spectrum and currents](scripts/bound_pair_current.py) · [Three-point test](scripts/endpoint_three_point.py)
