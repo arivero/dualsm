@@ -2,6 +2,15 @@
 
 The [papers](papers/index.md) and [lectures](lectures/index.md) test proposed relations among gauge duality, flavour masses and generation number. Extending supersymmetric duality to nonsupersymmetric QCD is conjectural.
 
+## When does a weak loop have a fixed sign?
+
+[Isospin and the one-loop T parameter](papers/WEAK-T-POSITIVITY.md) · [PDF](papers/WEAK-T-POSITIVITY.pdf) · [Three calculation methods](scripts/weak_isospin_positivity.py)
+
+| Result | Evidence and status |
+|---|---|
+| Positive weak response for adjacent hypercharges | The general mass sums and the positive numerical scan of two multiplets are in [Albergaria, Jurčiukonis and Lavoura](https://arxiv.org/abs/2312.09099). The new candidate is an analytic proof using isospin components of the propagator. It handles arbitrary copies and phases, characterizes equality, and gives a negative example with three hypercharges. Priority beyond the checked literature is unverified. |
+| Composite interpretation | The result tests local matched multiplets such as those in [the chiral pair model](https://github.com/arivero/physres2/blob/1116208b43b3d7bd4e57ff7b412dfa7eaa4de03c/results/chiral-pairs/README.md). An interacting continuum still needs current and contact matching. |
+
 ## Scalar and fermion responses of the kaon current
 
 [The weak-current calculation](papers/KAON-CURRENT.md) · [PDF](papers/KAON-CURRENT.pdf) · [Kinetic metric](scripts/kaon_current.py) · [Heavy poles and loop matching](scripts/kaon_mediators.py) · [Stationary vacua in PhysRes2](https://github.com/arivero/physres2/blob/b42076669e66471cb5517f9566531455e44a581b/results/axial-vacuum/README.md)
