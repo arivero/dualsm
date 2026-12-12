@@ -2,6 +2,15 @@
 
 The [papers](papers/index.md) and [lectures](lectures/index.md) test proposed relations among gauge duality, flavour masses and generation number. Extending supersymmetric duality to nonsupersymmetric QCD is conjectural.
 
+## Which cancellations survive if strings bind the pairs?
+
+[Measured endpoints and a complete shifted tower](papers/STRING-THRESHOLDS.md) · [PDF](papers/STRING-THRESHOLDS.pdf) · [Calculation](scripts/string_thresholds.py) · [Projected open strings in PhysRes2](https://github.com/arivero/physres2/blob/0152f651636e43c49c7916fd9791ad55171d6844/results/string-endpoints/README.md)
+
+| Result | Evidence and status |
+|---|---|
+| A common shift of the towers | Poisson summation cancels the local term. The lowest modes still obey a half-period inequality on a flat torus. All six assignments of the four lighter charged mesons to the muon and tau fail it. A common shift and a separate endpoint term can fit that rectangle, but both withheld neutral masses fail the proposed extension. |
+| A cancellation with the measured masses | [The joint pole calculation](https://github.com/arivero/physres2/blob/bdad0c613f6b4ebe5b8c8a706e07ec6fdd261854/results/pole-loops/README.md) removes both field-dependent divergences in a local source model. At least 19.79 percent of the coupling norm squared goes off diagonal for four states. Its origin in the strong or string dynamics remains open. |
+
 ## Limits of the single-Higgs cancellation
 
 [Mixed octet response and a custodial comparison](papers/OCTET-RESPONSE.md) · [PDF](papers/OCTET-RESPONSE.pdf) · [Unequal-mass and weak-current checks](scripts/octet_thresholds.py)
