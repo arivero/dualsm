@@ -4,6 +4,15 @@
 
 The [papers](papers/index.md) and [lectures](lectures/index.md) test proposed relations among gauge duality, flavour masses and generation number. Extending supersymmetric duality to nonsupersymmetric QCD is conjectural.
 
+## A moving spinor on an electric string
+
+[Transport of the normalized profile](papers/ADJOINT-TRANSPORT.md) · [PDF](papers/ADJOINT-TRANSPORT.pdf) · [Checks](scripts/adjoint_transport.py)
+
+| Result | Scope |
+|---|---|
+| A velocity field fixed by the orbital | In a one-dimensional model exact transport requires motion in the string interior. A kinetic interaction constructed from the cumulative probability pairs the whole longitudinal band. The flow method is established. The application and endpoint error bound are conditional. |
+| What remains | The origin of the rest offset cancellation, the second scalar and a local supercharge in the microscopic theory remain open. The physical identification is unchanged. |
+
 ## Can composite squarks and sleptons cancel loops?
 
 [Interactive calculation](https://arivero.github.io/physres2/loops.html) · [Joint guide with PhysRes2](https://github.com/arivero/physres2/blob/176a273db6aa2788e78e4a3f2b3819dd6737d72b/README.md) · [Original QCD string proposal](https://vixra.org/abs/1102.0034)
