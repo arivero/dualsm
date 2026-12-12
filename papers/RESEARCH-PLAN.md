@@ -6,6 +6,8 @@ The open-string endpoint labels, geometric flavour triplet and Koide mass matrix
 
 For [mild SUSY breaking](SOFT-MEDIATOR.md) in the same mediator, vary one auxiliary source with the fermion masses fixed. Measure the signed scalar squared-mass difference and the second derivative of the pair mean. Test a common fraction on the light and heavy states before reducing the block. The independent physical input to seek is the projected source in the canonical magnetic theory.
 
+For the [physical pole response](MESON-POLE-RESPONSE.md), measure the mass slope and cross-ratio curvature on the same mass-deformed five-flavour branch. A separate construction can select one up endpoint by fixing its diagonal meson. Test the charged fractions and the lightest baryon gap under one common source. [Three charged pairs and a direct mass test in the companion construction](https://github.com/arivero/physres2/blob/940d25a4ac07c8d24cb9d46859d0b1114e5b664d/results/charged-mesons/README.md)
+
 For [radiative lepton masses](RADIATIVE-DIPOLE.md), look for a common diagonal trace and ordered charged-pair determinants before fitting dipoles. Determine whether a symmetry fixes equal diagonal entries across families and a common Yukawa product. Test the magnetic and Higgs vertices using the same mixed propagator.
 
 ## Paper 1: Sp(1) Seiberg Duality as an Alternative UV Completion of the Electroweak Sector

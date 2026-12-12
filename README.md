@@ -2,6 +2,15 @@
 
 The [papers](papers/index.md) and [lectures](lectures/index.md) test proposed relations among gauge duality, flavour masses and generation number. Extending supersymmetric duality to nonsupersymmetric QCD is conjectural.
 
+## Scalar splittings from the supersymmetric spectrum · 12 December 2026
+
+At an isolated chiral pole, differentiating the physical mass with respect to a supersymmetric coupling predicts the first scalar gap for its auxiliary source. Both mixed multiplets of Farrar, Gabadadze and Schwetz give the predicted gap. [Derivation](papers/MESON-POLE-RESPONSE.md) · [PDF](papers/MESON-POLE-RESPONSE.pdf) · [Pole checks](scripts/meson_pole_response.py) · [Complex sources](scripts/meson_complex_source.py)
+
+| Result | Evidence and status |
+|---|---|
+| A test of Koide-preserving rescalings | The chiral algebra and the two-multiplet spectrum are established. The projected derivative gives a necessary relation between two independent pole measurements for an analytic real mass source near flavour symmetry, $C=A^2$. The four-flavour infrared limit fails the test. Complex phases evade it near symmetry. The interacting five-flavour coefficients and the flavour dynamics remain open. |
+| Three charged pairs versus all six pairs | In the four-flavour product spectrum, complementary triangle inequalities give the exact minimum spread of the six fractional responses. Restricting to one charged row allows a real source for any shape and predicts the leading response of a neutral baryon. The comparison with the lepton hierarchy is conditional on the product spectrum. |
+
 ## Can three charged pairs determine a neutral mass? · 12 December 2026
 
 This scout uses three copies of a radiative mass loop with a common Yukawa product. For fixed charged scalar spectra, fitting the electron and tau leaves an interval for the muon mass. An admissible muon mass determines the neutral mass uniquely. [Proof](papers/RADIATIVE-DIPOLE.md) · [PDF](papers/RADIATIVE-DIPOLE.pdf) · [Reconstruction](scripts/radiative_dipole.py)
