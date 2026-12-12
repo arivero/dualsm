@@ -2,6 +2,18 @@
 
 The [papers](papers/index.md) and [lectures](lectures/index.md) test proposed relations among gauge duality, flavour masses and generation number. Extending supersymmetric duality to nonsupersymmetric QCD is conjectural.
 
+## Can composite squarks and sleptons cancel loops?
+
+[Interactive calculation](https://arivero.github.io/physres2/loops.html) · [Joint guide with PhysRes2](https://github.com/arivero/physres2/blob/176a273db6aa2788e78e4a3f2b3819dd6737d72b/README.md) · [Original QCD string proposal](https://vixra.org/abs/1102.0034)
+
+Diquarks and mesons can cancel fermion loops when the couplings follow from the same supermultiplets. The [explicit three-family example](https://github.com/arivero/physres2/blob/1116208b43b3d7bd4e57ff7b412dfa7eaa4de03c/results/chiral-pairs/README.md) fails the local weak-width test. The next question is which cancellations the physical hadrons retain.
+
+| Independent test | What it can decide |
+|---|---|
+| [Charm masses and the low-momentum integral](https://github.com/arivero/physres2/blob/d1b3313c47977fe1bbdd28b107f621f2d4fc7fef/results/charm-response/README.md) | The light-meson Higgs slopes are too small for the four-pole example. Adding radial modes still requires a curvature test. [PhysRes2 #10](https://github.com/arivero/physres2/issues/10) tracks the full source derivatives. |
+| [Scalar and fermion weak responses](papers/WEAK-T-POSITIVITY.md) | Two adjacent hypercharges give a one-loop sign constraint even when the Higgs divergence cancels. [DualSM #14](https://github.com/arivero/dualsm/issues/14) asks what survives once the binding contribution to the current is included. |
+| [Strings as the binding interaction](https://github.com/arivero/physres2/blob/0152f651636e43c49c7916fd9791ad55171d6844/results/string-endpoints/README.md) | A softly broken open sector can retain cancellation at every momentum along a displacement. [PhysRes2 #11](https://github.com/arivero/physres2/issues/11) asks for one unbroken colour group and the same cancellation in a physical vacuum. |
+
 ## Which cancellations survive if strings bind the pairs?
 
 [Measured endpoints and a complete shifted tower](papers/STRING-THRESHOLDS.md) · [PDF](papers/STRING-THRESHOLDS.pdf) · [Calculation](scripts/string_thresholds.py) · [Projected open strings in PhysRes2](https://github.com/arivero/physres2/blob/0152f651636e43c49c7916fd9791ad55171d6844/results/string-endpoints/README.md)
