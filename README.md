@@ -2,6 +2,14 @@
 
 The [papers](papers/index.md) and [lectures](lectures/index.md) test proposed relations among gauge duality, flavour masses and generation number. Extending supersymmetric duality to nonsupersymmetric QCD is conjectural.
 
+## Can three charged pairs determine a neutral mass? · 12 December 2026
+
+This scout uses three copies of a radiative mass loop with a common Yukawa product. For fixed charged scalar spectra, fitting the electron and tau leaves an interval for the muon mass. An admissible muon mass determines the neutral mass uniquely. [Proof](papers/RADIATIVE-DIPOLE.md) · [PDF](papers/RADIATIVE-DIPOLE.pdf) · [Reconstruction](scripts/radiative_dipole.py)
+
+| Result | Evidence and status |
+|---|---|
+| Inverse problem for the mass loop | The mass and dipole kernels are established. The monotone inversion permits unknown unequal diagonal masses and gives a test with no additional free dipole coefficient. Synthetic reconstruction and rejection checks are internal to the assumed one-loop model. Its flavour origin and independent scalar spectroscopy remain open. |
+
 ## Mild SUSY breaking at finite mediator mass · 12 December 2026
 
 This scout tests the two light scalar poles before eliminating the symmetric messenger. The [classification in physres2](https://github.com/arivero/physres2/blob/aa30e3065b73cd5b2c26e030123e1e409973f6a5/results/mild-susy/README.md) fixes the response of a closed triplet. Keeping the heavy state gives a second test on the light trace. [Derivation](papers/SOFT-MEDIATOR.md) · [PDF](papers/SOFT-MEDIATOR.pdf) · [Variable mass and breaking inputs](scripts/soft_mediator.py)

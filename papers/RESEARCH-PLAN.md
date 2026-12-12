@@ -6,6 +6,8 @@ The open-string endpoint labels, geometric flavour triplet and Koide mass matrix
 
 For [mild SUSY breaking](SOFT-MEDIATOR.md) in the same mediator, vary one auxiliary source with the fermion masses fixed. Measure the signed scalar squared-mass difference and the second derivative of the pair mean. Test a common fraction on the light and heavy states before reducing the block. The independent physical input to seek is the projected source in the canonical magnetic theory.
 
+For [radiative lepton masses](RADIATIVE-DIPOLE.md), look for a common diagonal trace and ordered charged-pair determinants before fitting dipoles. Determine whether a symmetry fixes equal diagonal entries across families and a common Yukawa product. Test the magnetic and Higgs vertices using the same mixed propagator.
+
 ## Paper 1: Sp(1) Seiberg Duality as an Alternative UV Completion of the Electroweak Sector
 
 **Theme:** From Lecture 9 (SUSY duality landscape)
