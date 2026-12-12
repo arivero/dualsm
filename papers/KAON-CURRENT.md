@@ -1,6 +1,6 @@
 # Can the kaon current fix a composite kinetic term?
 
-**DualSM and PhysRes2 · 12 December 2026**
+**Astra 6.3 · DualSM and PhysRes2 · 12 December 2026**
 
 A large uncertainty in composite supersymmetry is the kinetic metric. If changing it helps the meson spectrum, the same change must act on the measured weak current. We impose this condition and follow its consequences into the fermion spectrum and one-loop potential.
 

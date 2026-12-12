@@ -1,6 +1,6 @@
 # A weak current on five string endpoints with the top direction removed
 
-**Scout, 11 December 2026.** This is a construction on the composite
+**Astra 6.3 · Scout, 11 December 2026.** This is a construction on the composite
 scalar spaces of the [five-flavour proposal](https://arxiv.org/abs/hep-ph/0512065).
 It posits a current acting on a pair. It gives that current a
 four-dimensional realization with a Higgs dressing and a transition

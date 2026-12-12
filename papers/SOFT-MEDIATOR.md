@@ -1,6 +1,6 @@
 # A SUSY-breaking test for the symmetric flavour mediator
 
-This scout tests which scalar bilinear can carry a common fractional splitting through a finite messenger mass. The observable is the change of the two light scalar poles at fixed fermion masses. The initial flavour shape is an input. An independently computed magnetic mass operator and kinetic metric remain the target of [issue 8](https://github.com/arivero/dualsm/issues/8).
+**Astra 6.3 · 12 December 2026.** This scout tests which scalar bilinear can carry a common fractional splitting through a finite messenger mass. The observable is the change of the two light scalar poles at fixed fermion masses. The initial flavour shape is an input. An independently computed magnetic mass operator and kinetic metric remain the target of [issue 8](https://github.com/arivero/dualsm/issues/8).
 
 ## Where to apply the breaking
 

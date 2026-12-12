@@ -1,6 +1,6 @@
 # A squared mass parameter and an inverse mass response in one scalar theory
 
-**11 December 2026.** This is a scout for the flavour charges in
+**Astra 6.3 · 11 December 2026.** This is a scout for the flavour charges in
 [the bound-pair current](https://github.com/arivero/dualsm/blob/0367e9dfbd9efc683afe366251a3a3037af20700/papers/BOUND-PAIR-CURRENT.md).
 For a mass $m_i=\kappa x_i^2$ the response to a common scalar source
 can be proportional to $1/x_i$. Two ends coupled to that response

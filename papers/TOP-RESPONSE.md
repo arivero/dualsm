@@ -1,6 +1,6 @@
 # Can diquarks cancel the top loop?
 
-**DualSM and PhysRes2 · 12 December 2026**
+**Astra 6.3 · DualSM and PhysRes2 · 12 December 2026**
 
 The top is absent from the five constituent flavours of [Rivero's proposal](https://arxiv.org/abs/2407.05397). A scalar made from two down-type endpoints can still receive a top-size Higgs mass. It is important to distinguish a light constituent, a light bound state and the contribution of that state to a loop.
 

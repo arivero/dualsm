@@ -1,6 +1,6 @@
 # Inferring a squared flavour charge from the weak current of a bound pair
 
-**11 December 2026.** This is a scout in a binding theory with five
+**Astra 6.3 · 11 December 2026.** This is a scout in a binding theory with five
 light endpoint labels, a static colour junction and a specified weak
 current. One neutral scalar exchange makes the three projected weak
 transitions independent. Three mixed-flavour transitions then predict

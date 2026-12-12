@@ -1,6 +1,6 @@
 # Can a string tower cancel loops and fit the meson splittings?
 
-**DualSM and PhysRes2 · 12 December 2026**
+**Astra 6.3 · DualSM and PhysRes2 · 12 December 2026**
 
 A complete tower can cancel the ultraviolet contribution of a boson and a fermion whose lowest masses differ. The Poisson sum makes the cancellation explicit. The same translation responsible for the cancellation also limits the possible splittings. This gives a test of the measured mesons and leptons.
 

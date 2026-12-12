@@ -1,6 +1,6 @@
 # Which weak currents survive the hypercharge pairing table?
 
-**12 December 2026.** This scout reconstructs a count by Mitchell Porter and tests two ways of taking a light sector. Reducing the endpoints first predicts an inclusive ratio $4:3:5$ for three weak transitions. Selecting pairs after forming the enlarged representation can instead give $3:0:3$. We give an explicit selection. Its spectral origin is open.
+**Astra 6.3 · 12 December 2026.** This scout reconstructs a count by Mitchell Porter and tests two ways of taking a light sector. Reducing the endpoints first predicts an inclusive ratio $4:3:5$ for three weak transitions. Selecting pairs after forming the enlarged representation can instead give $3:0:3$. We give an explicit selection. Its spectral origin is open.
 
 ## The four sheets
 

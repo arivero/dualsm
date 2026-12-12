@@ -1,6 +1,6 @@
 # Can three Higgs amplitudes hide the same composite sector?
 
-**DualSM · 12 December 2026**
+**Astra 6.3 · DualSM · 12 December 2026**
 
 This scout uses the heavy colour multiplets already required in [a chiral pair model](https://github.com/arivero/physres2/blob/1116208b43b3d7bd4e57ff7b412dfa7eaa4de03c/results/chiral-pairs/README.md). Two scalar top partners can cancel a quadratic divergence while contributing to Higgs production. We ask how far the compensating loops of [the charged octet](TOP-RESPONSE.md) can conceal this contribution.
 

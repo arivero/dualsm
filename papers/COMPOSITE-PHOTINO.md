@@ -1,6 +1,6 @@
 # A photino test for mesons as sleptons
 
-**DualSM and PhysRes2 · 12 December 2026**
+**Astra 6.3 · DualSM and PhysRes2 · 12 December 2026**
 
 If supersymmetry reaches the electromagnetic current at hadronic energies, the same coupling has to pass three tests. It can generate a charged-lepton mass, contribute to a magnetic moment and open a two-body meson decay. We calculate all three with the observed spectrum. The results constrain **one specific realization** of [Rivero's proposal](https://arxiv.org/abs/0910.4793). The quarks and leptons can themselves be bound states or string excitations.
 

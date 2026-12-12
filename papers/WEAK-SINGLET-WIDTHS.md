@@ -1,6 +1,6 @@
 # Flavour breaking and spectator widths of the charge-four-thirds singlets
 
-**11 December 2026.** Vary one constituent flavour spurion at fixed
+**Astra 6.3 · 11 December 2026.** Vary one constituent flavour spurion at fixed
 hypercolour scale, spectator couplings and unbroken scalar mass gaps.
 The observable is the tree-level two-quark partial width of a scalar
 mass eigenstate in the weak-singlet assignment of

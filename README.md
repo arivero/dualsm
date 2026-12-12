@@ -16,6 +16,15 @@ Diquarks and mesons can cancel fermion loops when the couplings follow from the 
 | [Scalar and fermion weak responses](papers/WEAK-T-POSITIVITY.md) | Two adjacent hypercharges give a one-loop sign constraint even when the Higgs divergence cancels. [DualSM #14](https://github.com/arivero/dualsm/issues/14) asks what survives once the binding contribution to the current is included. |
 | [Strings as the binding interaction](https://github.com/arivero/physres2/blob/0152f651636e43c49c7916fd9791ad55171d6844/results/string-endpoints/README.md) | A softly broken open sector can retain cancellation at every momentum along a displacement. [PhysRes2 #11](https://github.com/arivero/physres2/issues/11) asks for one unbroken colour group and the same cancellation in a physical vacuum. |
 
+## Can the top partners disappear from the gluon amplitude?
+
+[Finite-momentum bound](papers/SINGLE-YUKAWA.md) · [PDF](papers/SINGLE-YUKAWA.pdf) · [Symbolic and numerical checks](scripts/single_yukawa.py) · [Two selected diquark channels](https://github.com/arivero/physres2/blob/20b7e7699e0a6cef0dd8d22f3e1269a434b188bc/results/top-source/README.md)
+
+| Result | Evidence and scope |
+|---|---|
+| One Yukawa direction | The zero-momentum determinant relation is known. A compression inequality controls the finite one-loop triangle even with signed mass derivatives and arbitrarily many finite mediators. Exact local pairing gives 1.453–1.521 times the top-only gluon amplitude at the Higgs mass. |
+| Another independent interaction | A fitted three-state model hides that excess. Under the coupling assumptions of §§6–7, matching requires an additional mass below 1.275 TeV and changes the low-energy two-Higgs term. Whether an observed confined sector realizes either set of vertices remains open. |
+
 ## Which cancellations survive if strings bind the pairs?
 
 [Measured endpoints and a complete shifted tower](papers/STRING-THRESHOLDS.md) · [PDF](papers/STRING-THRESHOLDS.pdf) · [Calculation](scripts/string_thresholds.py) · [Projected open strings in PhysRes2](https://github.com/arivero/physres2/blob/0152f651636e43c49c7916fd9791ad55171d6844/results/string-endpoints/README.md)

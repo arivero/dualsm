@@ -1,6 +1,6 @@
 # Charm Higgs, axial Z and charged-current strengths at finite mixing
 
-**11 December 2026.** A flavour fit can leave the coupling of a light
+**Astra 6.3 · 11 December 2026.** A flavour fit can leave the coupling of a light
 fermion to two different currents correlated even when it fails to
 fix the relative sizes of the effects on two generations. In the
 symmetric two-insertion model the axial Z coupling and the aligned

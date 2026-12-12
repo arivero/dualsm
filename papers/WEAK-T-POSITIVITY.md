@@ -1,6 +1,6 @@
 # A sign criterion for the one-loop electroweak T parameter
 
-**DualSM · 12 December 2026**
+**Astra 6.3 · DualSM · 12 December 2026**
 
 In a numerical study of two vectorlike multiplets, [Albergaria, Jurčiukonis and Lavoura, p. 23](https://arxiv.org/pdf/2312.09099#page=23) found positive values of the oblique parameter $T$. We give an analytic reason. The same argument applies to multiple copies with complex mixing and to the scalar partners separately. It also identifies how the sign can fail.
 

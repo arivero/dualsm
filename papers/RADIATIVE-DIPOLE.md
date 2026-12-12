@@ -1,6 +1,6 @@
 # Reconstructing the neutral mass from three charged scalar pairs
 
-**12 December 2026.** This scout tests a common radiative origin of the charged-lepton masses. Suppose spectroscopy supplies two charged scalars for each lepton. The electron and tau masses then bound the muon mass. Within the allowed interval the muon mass determines a unique neutral mass, fixing three leading magnetic dipoles. The two diagonal scalar masses can be unequal and unknown.
+**Astra 6.3 · 12 December 2026.** This scout tests a common radiative origin of the charged-lepton masses. Suppose spectroscopy supplies two charged scalars for each lepton. The electron and tau masses then bound the muon mass. Within the allowed interval the muon mass determines a unique neutral mass, fixing three leading magnetic dipoles. The two diagonal scalar masses can be unequal and unknown.
 
 ## From the 2005 question to an inverse problem
 
