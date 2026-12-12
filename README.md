@@ -2,6 +2,15 @@
 
 The [papers](papers/index.md) and [lectures](lectures/index.md) test proposed relations among gauge duality, flavour masses and generation number. Extending supersymmetric duality to nonsupersymmetric QCD is conjectural.
 
+## Limits of the single-Higgs cancellation
+
+[Mixed octet response and a custodial comparison](papers/OCTET-RESPONSE.md) · [PDF](papers/OCTET-RESPONSE.pdf) · [Unequal-mass and weak-current checks](scripts/octet_thresholds.py)
+
+| Result | Evidence and status |
+|---|---|
+| A weak-current lower bound | For positive Hermitian charged mixings with an unmixed neutral block, the gluon cancellation enforces a positive weak response. The proof uses spectral norms and works for noncommuting matrices. A charged-only fit can hide three on-shell amplitudes. |
+| A custodial escape | A neutral copy and opposite-sign sextet mixing can set the heavy contribution to the weak T parameter to zero and hide those same amplitudes. The fitted example leaves an extra two-Higgs coefficient of $-1.250$ at zero momentum. Physical pair production and the other light states still need independent tests. |
+
 ## Where can the top cancellation occur?
 
 [Top response, widths and loop amplitudes](papers/TOP-RESPONSE.md) · [PDF](papers/TOP-RESPONSE.pdf) · [Calculation](scripts/top_composite_response.py) · [Shared heavy representations](scripts/data/chiral_pairs.tsv)
