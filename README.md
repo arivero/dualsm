@@ -2,6 +2,15 @@
 
 The [papers](papers/index.md) and [lectures](lectures/index.md) test proposed relations among gauge duality, flavour masses and generation number. Extending supersymmetric duality to nonsupersymmetric QCD is conjectural.
 
+## Where can the top cancellation occur?
+
+[Top response, widths and loop amplitudes](papers/TOP-RESPONSE.md) · [PDF](papers/TOP-RESPONSE.pdf) · [Calculation](scripts/top_composite_response.py) · [Shared heavy representations](scripts/data/chiral_pairs.tsv)
+
+| Result | Evidence and status |
+|---|---|
+| Light or top-scale diquarks | The trace condition is known. Its application to six independent local triplets below 10 GeV would require at least 18.38 GeV of extra Higgs width. A confined continuum instead needs a matched inclusive spectral density. Near-degenerate top partners evade this decay test and add about half the top amplitude to the gluon vertex. |
+| A cancellation within the lifted pair sector | The standard colour and electric indices single out a charged octet for a common-sign compensation of both gluon and photon amplitudes. An explicit fit at the Higgs pole leaves a predicted absorptive contribution above the top-scalar threshold. This applies to the specified coloured sector only. |
+
 ## When does a weak loop have a fixed sign?
 
 [Isospin and the one-loop T parameter](papers/WEAK-T-POSITIVITY.md) · [PDF](papers/WEAK-T-POSITIVITY.pdf) · [Three calculation methods](scripts/weak_isospin_positivity.py)
