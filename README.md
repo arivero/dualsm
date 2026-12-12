@@ -2,6 +2,14 @@
 
 The [papers](papers/index.md) and [lectures](lectures/index.md) test proposed relations among gauge duality, flavour masses and generation number. Extending supersymmetric duality to nonsupersymmetric QCD is conjectural.
 
+## Baryon-charged supercurrents and flavour · 12 December 2026
+
+Two charges exchanged by charge conjugation can evade the unique-charge argument. A [comparison with PionGap](papers/paper-3-emergent-susy-lattice/SUMMARY.md#two-charges-exchanged-by-charge-conjugation) tests this possibility in the symmetric and broken chiral phases. The [one-flavour interval](papers/paper-3-emergent-susy-lattice/FERMION-WARD.md#an-interacting-test-with-a-known-answer) gives a positive example on an isolated band and an independent gauge probe outside it.
+
+| Result | Evidence and status |
+|---|---|
+| Extended supercharges in the five- and seven-flavour tests | Absence of the cubic flavour anomaly in an ordinary four-dimensional $\mathcal N=2$ current and the hypermultiplet Wess–Zumino restriction are established results. The application to the chiral factors, explicit five-pion projection and twist comparison narrow the two-charge route under their respective hypotheses. A single supercharge with an added adjoint and a symmetry confined to a band remain open. [Derivation](https://github.com/arivero/piongap/blob/70ea9d5d72bbd206fec80edc87571d7f3d87fd94/papers/charged-supercurrents/paper.md) · [PDF](https://github.com/arivero/piongap/blob/70ea9d5d72bbd206fec80edc87571d7f3d87fd94/papers/charged-supercurrents/paper.pdf) |
+
 ## Scalar splittings from the supersymmetric spectrum · 12 December 2026
 
 At an isolated chiral pole, differentiating the physical mass with respect to a supersymmetric coupling predicts the first scalar gap for its auxiliary source. Both mixed multiplets of Farrar, Gabadadze and Schwetz give the predicted gap. [Derivation](papers/MESON-POLE-RESPONSE.md) · [PDF](papers/MESON-POLE-RESPONSE.pdf) · [Pole checks](scripts/meson_pole_response.py) · [Complex sources](scripts/meson_complex_source.py)
