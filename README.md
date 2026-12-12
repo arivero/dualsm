@@ -2,6 +2,16 @@
 
 The [papers](papers/index.md) and [lectures](lectures/index.md) test proposed relations among gauge duality, flavour masses and generation number. Extending supersymmetric duality to nonsupersymmetric QCD is conjectural.
 
+## Do measured mesons support supersymmetric gauge cancellations?
+
+[The photino test](papers/COMPOSITE-PHOTINO.md) · [PDF](papers/COMPOSITE-PHOTINO.pdf) · [Mass, lifetime and moment calculation](scripts/composite_photino.py) · [Shared data](scripts/data/charged.tsv) · [PhysRes2 derivation and cancellation review](https://github.com/arivero/physres2/blob/c912868242428a54e6343d9aaf822bed1741305b/results/cancellations/README.md)
+
+| Result | Evidence and status |
+|---|---|
+| A local electromagnetic supermultiplet with the six charged mesons | The measured $B_c$ width allows less than $8.8\times10^{-11}$ of the photino weight below 1 GeV for a complete gauge row. Orthogonality cancels the divergent radiative mass. The finite part has norm at most 3.644 MeV for a normalized neutral tower. This eliminates the single gauge mechanism as the source of all charged-lepton masses and tests the assumed vertices. |
+| Two families with a 500 MeV photino | This scout fits the muon mixing and cancels a logarithmic gauge tadpole. It leaves a finite threshold and two possible extra tau moments near $-0.0005$. Equal chiral diagonals fail the combined electric and magnetic dipole tests below 1 GeV. A symmetry producing the required chiral splitting, the electron sector and the actual composite current remain open. |
+| Next physical input | Measure the fermionic transition with its residue fixed by the same current as the photon, or derive the explicit breaking introduced by gauging an emergent strong-sector symmetry. The separate [common radiative Yukawa question](https://github.com/arivero/dualsm/issues/12) remains open. |
+
 ## Hypercharge pairing and the weak current · 12 December 2026
 
 [Porter’s four sheets and the representation test](papers/PORTER-WEAK-PAIRS.md) · [PDF](papers/PORTER-WEAK-PAIRS.pdf) · [Exact checks](scripts/porter_weak_pairs.py)
