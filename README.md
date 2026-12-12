@@ -2,6 +2,15 @@
 
 The [papers](papers/index.md) and [lectures](lectures/index.md) test proposed relations among gauge duality, flavour masses and generation number. Extending supersymmetric duality to nonsupersymmetric QCD is conjectural.
 
+## Hypercharge pairing and the weak current · 12 December 2026
+
+[Porter’s four sheets and the representation test](papers/PORTER-WEAK-PAIRS.md) · [PDF](papers/PORTER-WEAK-PAIRS.pdf) · [Exact checks](scripts/porter_weak_pairs.py)
+
+| Result | Evidence and status |
+|---|---|
+| Weak weights of the paired endpoints | Both routes to the same down-type weight contribute six in the handwritten triangle. The sum is twelve. Completing the weak multiplets separates three triplet entries from nine singlets for the specified dressing. This is a label count. |
+| Inclusive strengths in the 15 and 24 | An additive five-endpoint current predicts $4:3:5$ for complete charge bands in common normalization. A projection from ten labels gives $3:0:3$. The sharp distance eliminates the additive five-label explanation of this target. Deriving the light pair projection and its pole residues from binding remains open. |
+
 ## Baryon-charged supercurrents and flavour · 12 December 2026
 
 Two charges exchanged by charge conjugation can evade the unique-charge argument. A [comparison with PionGap](papers/paper-3-emergent-susy-lattice/SUMMARY.md#two-charges-exchanged-by-charge-conjugation) tests this possibility in the symmetric and broken chiral phases. The [one-flavour interval](papers/paper-3-emergent-susy-lattice/FERMION-WARD.md#an-interacting-test-with-a-known-answer) gives a positive example on an isolated band and an independent gauge probe outside it.
