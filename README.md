@@ -1,5 +1,7 @@
 # Dualised Standard Model
 
+[Astra 6.3 · Research contributions of 11–12 December 2026](research-credits-2026-12-12.md)
+
 The [papers](papers/index.md) and [lectures](lectures/index.md) test proposed relations among gauge duality, flavour masses and generation number. Extending supersymmetric duality to nonsupersymmetric QCD is conjectural.
 
 ## Can composite squarks and sleptons cancel loops?
