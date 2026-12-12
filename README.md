@@ -2,6 +2,16 @@
 
 The [papers](papers/index.md) and [lectures](lectures/index.md) test proposed relations among gauge duality, flavour masses and generation number. Extending supersymmetric duality to nonsupersymmetric QCD is conjectural.
 
+## Scalar and fermion responses of the kaon current
+
+[The weak-current calculation](papers/KAON-CURRENT.md) · [PDF](papers/KAON-CURRENT.pdf) · [Kinetic metric](scripts/kaon_current.py) · [Heavy poles and loop matching](scripts/kaon_mediators.py) · [Stationary vacua in PhysRes2](https://github.com/arivero/physres2/blob/b42076669e66471cb5517f9566531455e44a581b/results/axial-vacuum/README.md)
+
+| Result | Evidence and status |
+|---|---|
+| A chiral orbit with a single strange scalar | The measured zero-transfer overlap gives a conditional scalar slope of 0.01318, near KTeV's dispersive fit. The curvature is high and the vector slope is absent. This calculation uses flavour symmetry only. The physical spectrum includes a continuum. |
+| A supersymmetric cofactor metric | Including the Kähler connection predicts a charged fermion ratio of 1.64 in the constrained model. This rules out direct identification with two observed charged leptons. A tower of the specified nonets above 1 GeV cannot dilute the kaon gauge strength below 98% or explain the full measured deficit at weak coupling. |
+| Loop cancellation | An explicit heavy multiplet restores the quadratic cancellation lost by extending its low-energy kinetic term to arbitrarily high momenta. Its logarithmic threshold remains. Transfer to physical composites requires matching the full current and source. |
+
 ## Do measured mesons support supersymmetric gauge cancellations?
 
 [The photino test](papers/COMPOSITE-PHOTINO.md) · [PDF](papers/COMPOSITE-PHOTINO.pdf) · [Mass, lifetime and moment calculation](scripts/composite_photino.py) · [Shared data](scripts/data/charged.tsv) · [PhysRes2 derivation and cancellation review](https://github.com/arivero/physres2/blob/c912868242428a54e6343d9aaf822bed1741305b/results/cancellations/README.md)
