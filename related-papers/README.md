@@ -7,6 +7,8 @@ last version are included.
 
 **Goldstino correction, 24 November 2026.** The last version of *A Tale of Two Tuples* now includes the corrected source and PDF. At a stationary F-breaking vacuum the Goldstino stays massless. The deformed model also has two supersymmetric vacua. The March versions of *From mesinos and quarkinos to the Standard Model* retain the earlier inference that lifting a flavour seed must be nonperturbative. A smooth flavour deformation is possible. [Corrected original manuscript](https://github.com/arivero/physres2/blob/6027cdc/sbootstrap_v4d.tex) · [Vacuum calculation and explicit deformation](../papers/COMPOSITE-FLAVOUR-MATCHING.md#a-correction-to-the-parallel-oraifeartaigh-example)
 
+**Code, 13 December 2026.** Four phys4 papers cite code that lived only in the private phys4 repository. Copies of that code and data are in [`code/`](code/README.md).
+
 | Date | File | Title | Source |
 |------|------|-------|--------|
 | 2026-03-03 | phys3_sbootstrap_v4.tex | A Tale of Two Tuples: Seed Triples, Signed Charges, ... [base wave] | phys3 |
