@@ -3,11 +3,14 @@
 look_elsewhere_fast.py — Vectorized Monte Carlo for look-elsewhere effect.
 
 For each trial: draw 9 random masses log-uniform in [y_e, y_b],
-compute K for all C(9,3)×4 = 336 direct + 336 inverse = 672 tuples,
-find the best |K - 2/3|.
+compute K for all C(9,3)×4 = 336 direct + 336 inverse = 672
+correlated evaluations, and find the best |K - 2/3|. Equal direct
+and inverse marginal distributions do not make the searches redundant.
 """
+import json
 import numpy as np
 from itertools import combinations
+from pathlib import Path
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
@@ -78,11 +81,12 @@ print(f"SM best |K - 2/3|: {sm_best:.2e} = {sm_best_pct:.4f}%")
 
 # === Monte Carlo ===
 N_trials = 1_000_000
-rng = np.random.default_rng(42)
+seed = 42
+rng = np.random.default_rng(seed)
 batch_size = 10000
 
 print(f"\nDrawing 9 masses log-uniform in [y_e, y_b] = [10^{log_min:.2f}, 10^{log_max:.2f}]")
-print(f"Testing C(9,3)×4 direct + C(9,3)×4 inverse = 672 Koide tuples per trial")
+print(f"Testing C(9,3)×4 direct + C(9,3)×4 inverse = 672 correlated evaluations per mass set")
 print(f"Trials: {N_trials:,}")
 print("=" * 60)
 
@@ -106,16 +110,71 @@ all_best_dir_pct = all_best_dir / (2/3) * 100
 all_best_inv_pct = all_best_inv / (2/3) * 100
 
 # Statistics
-print(f"\nMedian best |δ|: {np.median(all_best_pct):.2f}%")
-print(f"Min best |δ|:    {np.min(all_best_pct):.4f}%")
+print(f"\nMedian best |ε|: {np.median(all_best_pct):.2f}%")
+print(f"Min best |ε|:    {np.min(all_best_pct):.4f}%")
 print(f"SM result:       {sm_best_pct:.4f}%")
 
-print(f"\nCDF of best |δ|% (direct + inverse, 672 trials per set):")
+print(f"\nCDF of best |ε|% (direct-or-inverse union, 672 evaluations per mass set):")
 print(f"  {'threshold':>12s}  {'P(best < thresh)':>18s}  {'1/P':>10s}")
-for t in [0.0003, 0.001, 0.01, 0.05, 0.1, 0.2, 0.5, 1.0, 2.0, 5.0]:
+for t in [0.0003, 0.001, 0.01, 0.05, 0.1, 0.17, 0.2, 0.5, 1.0, 2.0, 5.0]:
     p = np.mean(all_best_pct < t)
     inv = f"{1/p:.0f}" if p > 0 else "inf"
     print(f"  {t:>11.4f}%  {p:>18.6f}  {inv:>10s}")
+
+# Count paired events on each mass set; no independence assumption is used.
+summary = {
+    'script': 'look_elsewhere_fast.py',
+    'numpy_version': np.__version__,
+    'n_trials': N_trials,
+    'rng': {
+        'api': 'numpy.random.default_rng',
+        'seed': seed,
+        'bit_generator': type(rng.bit_generator).__name__,
+    },
+    'sampling': {
+        'distribution': 'independent log-uniform masses',
+        'mass_count': 9,
+        'lower_bound': y_e,
+        'upper_bound': y_b,
+        'batch_size': batch_size,
+    },
+    'statistic': 'min(abs(K - 2/3) / (2/3))',
+    'evaluations_per_trial': {
+        'direct': n_triples * n_signs,
+        'inverse': n_triples * n_signs,
+        'combined': 2 * n_triples * n_signs,
+        'independence_assumed': False,
+    },
+    'threshold_comparison': 'strictly less than',
+    'results': [],
+}
+print("\nPaired direct/inverse event counts:")
+print(f"  {'threshold':>12s}  {'direct':>10s}  {'inverse':>10s}  {'intersection':>12s}  {'union':>10s}")
+for t in [0.0003, 0.001, 0.17]:
+    direct = all_best_dir_pct < t
+    inverse = all_best_inv_pct < t
+    counts = {
+        'direct': int(np.count_nonzero(direct)),
+        'inverse': int(np.count_nonzero(inverse)),
+        'intersection': int(np.count_nonzero(direct & inverse)),
+        'union': int(np.count_nonzero(direct | inverse)),
+    }
+    probabilities = {f'p_{name}': count / N_trials for name, count in counts.items()}
+    p = probabilities['p_union']
+    summary['results'].append({
+        'threshold_percent': t,
+        'threshold_relative': t / 100,
+        **counts,
+        **probabilities,
+        'reciprocal_p_union': 1 / p if p else None,
+        'p_union_standard_error': float(np.sqrt(p * (1 - p) / N_trials)),
+    })
+    print(f"  {t:>11.4f}%  {counts['direct']:>10d}  {counts['inverse']:>10d}  "
+          f"{counts['intersection']:>12d}  {counts['union']:>10d}")
+Path('data').mkdir(exist_ok=True)
+Path('data/look_elsewhere_summary.json').write_text(
+    json.dumps(summary, indent=2) + '\n', encoding='utf-8')
+print("Saved data/look_elsewhere_summary.json")
 
 # === Plot ===
 fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(14, 5.5))
@@ -123,9 +182,9 @@ fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(14, 5.5))
 # Panel 1: Histogram — separate direct (blue) and inverse (red)
 bins = np.logspace(-3.5, 2.5, 80)
 ax1.hist(all_best_dir_pct, bins=bins, color='#2166ac', edgecolor='white',
-         alpha=0.45, linewidth=0.3, label=f'Direct K(m) [336 per trial]')
+         alpha=0.45, linewidth=0.3, label='Direct K(m) [336 evaluations/set]')
 ax1.hist(all_best_inv_pct, bins=bins, color='#d73027', edgecolor='white',
-         alpha=0.45, linewidth=0.3, label=f'Inverse K(1/m) [336 per trial]')
+         alpha=0.45, linewidth=0.3, label='Inverse K(1/m) [336 evaluations/set]')
 ax1.set_xscale('log')
 
 ax1.axvline(0.0003, color='#d73027', linewidth=2.5, linestyle='-',
@@ -135,10 +194,10 @@ ax1.axvline(0.17, color='#2166ac', linewidth=2.5, linestyle='-',
 ax1.axvline(0.001, color='#2166ac', linewidth=2, linestyle='--',
             label=r"K(e,$\mu$,$\tau$) pole = 0.001%", zorder=10)
 
-ax1.set_xlabel(r'Best $|\delta|$ (%) from 336 Koide tests', fontsize=12)
+ax1.set_xlabel(r'Best $|\epsilon|$ (%) within each search', fontsize=12)
 ax1.set_ylabel('Count', fontsize=12)
-ax1.set_title(f'Look-elsewhere histogram ({N_trials//1000}k trials)', fontsize=13)
-ax1.legend(fontsize=9, loc='upper left')
+ax1.set_title(f'Direct and inverse marginals ({N_trials//1000}k mass sets)', fontsize=13)
+ax1.legend(fontsize=9, loc='upper left', framealpha=0.95).set_zorder(20)
 ax1.set_xlim(1e-4, 300)
 
 # Panel 2: CDF
@@ -154,18 +213,19 @@ ax2.axvline(0.17, color='#2166ac', linewidth=2.5, linestyle='-',
 ax2.axvline(0.001, color='#2166ac', linewidth=2, linestyle='--',
             label=r"K(e,$\mu$,$\tau$) pole", zorder=10)
 
-ax2.set_xlabel(r'Best $|\delta|$ (%)', fontsize=12)
-ax2.set_ylabel(r'P(best $|\delta|$ < threshold)', fontsize=12)
-ax2.set_title('CDF: probability of accidental Koide', fontsize=13)
+ax2.set_xlabel(r'Best $|\epsilon|$ (%) over both searches', fontsize=12)
+ax2.set_ylabel(r'P(direct or inverse best $|\epsilon|$ < threshold)', fontsize=12)
+ax2.set_title('CDF for the direct-or-inverse union', fontsize=13)
 ax2.legend(fontsize=9, loc='lower right')
 ax2.set_xlim(1e-4, 300)
 ax2.set_ylim(0, 1)
 ax2.axhline(0.05, color='gray', linestyle=':', alpha=0.5)
-ax2.text(200, 0.055, '5%', fontsize=9, color='gray')
+ax2.text(0.02, 0.055, '5%', fontsize=9, color='gray',
+         transform=ax2.get_yaxis_transform(), ha='left', va='bottom')
 
 plt.suptitle(
     f'9 random masses log-uniform in [$y_e$, $y_b$], '
-    f'all C(9,3)$\\times$4 signs, direct + inverse',
+    f'336 direct + 336 inverse correlated evaluations per set',
     fontsize=13, y=1.01)
 plt.tight_layout()
 plt.savefig('figures/look_elsewhere.pdf', dpi=300, bbox_inches='tight')

@@ -9,6 +9,8 @@ last version are included.
 
 **Code, 13 December 2026.** Four phys4 papers cite code that lived only in the private phys4 repository. Copies of that code and data are in [`code/`](code/README.md).
 
+**Koide Monte Carlo correction, 14 December 2026.** The [source](phys4_koide_rg.tex) and [PDF](pdf/phys4_koide_rg.pdf) now distinguish equal direct/inverse marginal distributions from the combined success probability over 672 correlated evaluations. The original seed and sampling bounds reproduce 1 in 539 at the 0.0003% threshold; at the quoted 0.001% pole-mass benchmark the corrected value is 1 in 163. The TeX thanks Alexander Petrenko for his emails and independent reproduction. [Reproduction details](code/phys4-koide-rg/README.md#monte-carlo-reproduction) · [March deposit: ai.viXra:2603.0048v1](https://ai.vixra.org/abs/2603.0048). This correction concerns the statistical presentation and does not change the status of the proposed physical mechanisms.
+
 | Date | File | Title | Source |
 |------|------|-------|--------|
 | 2026-03-03 | phys3_sbootstrap_v4.tex | A Tale of Two Tuples: Seed Triples, Signed Charges, ... [base wave] | phys3 |

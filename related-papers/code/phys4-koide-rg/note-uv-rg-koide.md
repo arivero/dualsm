@@ -247,52 +247,62 @@ that Koide-type relations are NOT numerological accidents.
 
 ## Section D: Look elsewhere — random mass ensembles
 
-### Question
-If we draw 9 "quark masses" from a reasonable distribution, how often
-does ANY triple satisfy $|\rho - 1| < \epsilon$?
+### Corrected specification (14 December 2026)
 
-### Method
-1. Draw 9 masses from $\log_{10}(m) \sim \text{Uniform}(-6, 0)$
-   (spanning the Yukawa range $10^{-6}$ to $1$, six decades).
-2. Form all $\binom{9}{3} = 84$ triples.
-3. For each triple, compute $\rho$ for all 4 sign patterns.
-4. Record $\rho_{\rm min} = \min |\rho - 1|$ across all 336 evaluations.
-5. Repeat $N = 10^6$ times.
-6. Plot the CDF of $\rho_{\rm min}$.
+Following Alexander Petrenko's emails of 13–14 December, the manuscript
+now distinguishes equal direct/inverse marginal distributions from the
+probability of success in either search. The original implementation
+already computes that union correctly. The reproducible configuration
+below replaces the earlier exploratory estimates in this section.
 
-### Variants
-- **Uniform in log**: $\log m \sim U(-6, 0)$
-- **Hierarchical**: $m_i = 10^{-6 + 6(i-1)/8}$ with Gaussian jitter
-- **PDG-like**: Fix the rough hierarchy, jitter by ±30%
+1. Draw nine independent log-uniform masses in
+   `[2.777e-6, 1.630e-2]`, the chosen electron-to-bottom interval.
+2. Form all $\binom{9}{3}=84$ triples and four sign patterns.
+3. Evaluate the 336 direct and 336 inverse candidates on the **same** mass set.
+4. Record the direct and inverse minima of
+   $\epsilon=|K-2/3|/(2/3)=|\rho-1|/2$, and their combined minimum.
+5. Repeat for 1,000,000 sets using NumPy `default_rng(42)`, in batches of 10,000.
 
-### Monte Carlo results ($10^6$ trials)
+The 672 candidate evaluations are correlated. For a common threshold,
+if $A$ and $B$ are the direct and inverse success events, the inversion
+symmetry gives $P(A)=P(B)$ but not $A=B$. The combined probability is
+$P(A\cup B)=P(A)+P(B)-P(A\cap B)$. Finite-sample marginal counts need
+not be identical.
 
-Four mass distributions tested (results consistent across all):
+### Reproduced counts
 
-| Distribution | Median best $|\delta|$ | $P(|\delta| < 0.17\%)$ | $P(|\delta| < 0.0003\%)$ |
-|---|---|---|---|
-| log-uniform $[-6,0]$ | 0.12% | 60% | **0.18%** |
-| log-uniform $[-5,-1]$ | 0.11% | 64% | 0.19% |
-| SM-like (±1 dex) | 0.13% | 59% | 0.17% |
-| SM-like (±0.3 dex) | 0.12% | 64% | 0.18% |
+Thresholds are percentages of $\epsilon$, not of $|\rho-1|$.
 
-Each trial: 9 random masses → all $C(9,3) \times 4 = 336$ triples
-(direct) + 336 (inverse) = 672 Koide evaluations → record best.
+| Threshold (%) | Direct | Inverse | Both | Union | Union probability | Approximate 1/P |
+|---|---:|---:|---:|---:|---:|---:|
+| 0.0003 | 927 | 929 | 2 | 1854 | 0.001854 | 539 |
+| 0.001 | 3005 | 3134 | 11 | 6128 | 0.006128 | 163 |
+| 0.17 | 401153 | 400844 | 170749 | 631248 | 0.631248 | 1.58 |
+
+These are the output of `look_elsewhere_fast.py`, with configuration and
+counts saved in `data/look_elsewhere_summary.json`. The scoring function,
+seed and sampling bounds are unchanged from the original calculation.
 
 ### Interpretation
 
-- **$K(e,\mu,\tau)$ at 0.17%**: individually NOT significant (60%
-  probability). With 672 trials, finding one tuple this good is expected.
-- **$K^{-1}(d,s,b)$ at 0.0003%**: individually significant. Only 0.18%
-  of random mass sets produce anything this good = **1-in-560 event**
-  ($\approx 3.1\sigma$) even with full look-elsewhere correction.
-- **Joint probability**: $K(e,\mu,\tau)$ and $K^{-1}(d,s,b)$ use
-  COMPLETELY DISJOINT mass sets (leptons vs down quarks). Finding
-  good Koide relations in BOTH independent sectors simultaneously
-  reduces to $P_{\rm joint} \sim P_1 \times P_2$. For the actual SM
-  we have the additional fact that both relations have structural
-  explanations (s-confinement + adjugate mechanism), which random
-  masses do not.
+The quoted inverse down-quark threshold of 0.0003% retains the original
+combined-search frequency of approximately 1 in 539. At the quoted
+charged-lepton pole-mass benchmark of 0.001%, the frequency is approximately
+1 in 163; the manuscript's previous assignment of 1 in 539 to this threshold
+was incorrect. The pole-mass benchmark is retained from the March analysis,
+not recalculated from a new mass-input set. At 0.17%, about 63.1% of mass
+sets contain a candidate at least this accurate.
+
+These probabilities are conditional on the specified null model and fixed
+thresholds. They account for the signed-triple and direct/inverse searches,
+not a search over RG scales or propagation of mass-input uncertainties.
+They do not establish the proposed physical mechanisms.
+
+The separate `joint_probability.py` calculation uses disjoint draws of
+three lepton and six quark masses. The union of direct and inverse searches
+on a common mass set must not be confused with the intersection of success
+events in those independently drawn sectors. The full joint-sector and RG
+calculations were not rerun as part of this correction.
 
 ---
 

@@ -18,4 +18,6 @@ The scripts need Python 3 with NumPy, SciPy and Matplotlib. `test_rundec.py` als
 
 ## Status
 
-Archived research code, unreviewed. Nobody has re-run it since the copy. The results and their novelty status are those of the citing papers. The Koide-RG note itself describes `phys4-koide-rg/` as a reference dataset for a planned upload.
+The direct/inverse Monte Carlo in `phys4-koide-rg/look_elsewhere_fast.py` was reproduced on 14 December 2026 with the original sampling bounds and seed, following Alexander Petrenko's emails of 13--14 December. The scoring function is unchanged; the script now also reports the separate, intersection and union counts and saves them in `data/look_elsewhere_summary.json`. The TeX, PDF and statistical presentation have been corrected accordingly. The remaining RG and joint-sector calculations have not been independently revalidated as part of this correction, and their research status is unchanged.
+
+The March manuscript was deposited as [ai.viXra:2603.0048v1](https://ai.vixra.org/abs/2603.0048) on 11 March 2026. Its Zenodo DOI was a placeholder; the current manuscript links to the public code here. The corrected repository version is dated 14 December 2026.
