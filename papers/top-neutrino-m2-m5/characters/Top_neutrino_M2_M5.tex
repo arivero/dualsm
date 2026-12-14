@@ -1,0 +1,550 @@
+% Standalone source. Build twice with pdfLaTeX, with no external data files.
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{mathpazo}
+\renewcommand{\ttdefault}{lmtt}
+\usepackage[scaled=.90]{helvet}
+\usepackage{amsmath,amssymb,booktabs,xcolor,geometry,fancyhdr,microtype}
+\geometry{left=25mm,right=25mm,top=24mm,bottom=24mm,headheight=23pt,headsep=13pt,footskip=29pt}
+\definecolor{ink}{HTML}{182C3E}
+\definecolor{sea}{HTML}{006B66}
+\definecolor{muted}{HTML}{455B6B}
+\definecolor{rail}{HTML}{ADC8C6}
+\definecolor{paper}{HTML}{ECF5F3}
+\usepackage[colorlinks=true,urlcolor=sea,citecolor=sea,linkcolor=sea,bookmarksopen=true,
+pdftitle={The top quark and the neutrinos through the M2/M5 index},
+pdfsubject={Finite-rank characters, Majorana pairing and the two 84s}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\bfseries\color{sea}M2\,/\,M5\quad\textcolor{muted}{\mdseries Protected indices and fermion masses}}
+\fancyhead[R]{\sffamily\small\color{muted}14 December 2026}
+\fancyfoot[L]{\sffamily\small\color{muted}The top quark and the neutrinos}
+\fancyfoot[R]{\sffamily\bfseries\color{sea}\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rail}\leaders\hrule height .55pt\hfill}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.7pt plus 1pt minus 1pt}
+\setlength{\abovedisplayskip}{6pt plus 1pt minus 2pt}
+\setlength{\belowdisplayskip}{6pt plus 1pt minus 2pt}
+\setlength{\abovedisplayshortskip}{4pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\setlength{\emergencystretch}{1.35em}
+\linespread{1.10}
+\raggedbottom
+\newcommand{\sect}[2]{\pdfbookmark[1]{#2}{s#1}\noindent{\color{sea}\sffamily\bfseries\small #1\hspace{9pt}}\textcolor{ink}{\sffamily\bfseries\fontsize{18.5}{21}\selectfont #2}\par\vspace{2pt}}
+\newcommand{\subh}[1]{\par\addvspace{5pt}{\color{sea}\sffamily\bfseries #1}\par\nobreak\vspace{-2pt}}
+\newcommand{\focus}[1]{\par\begingroup\setlength{\fboxsep}{9pt}\noindent\colorbox{paper}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\color{ink}#1}}\par\endgroup}
+\newcommand{\tagb}[1]{\textbf{\textcolor{sea}{#1}}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\refn}[1]{\hyperlink{bib#1}{[#1]}}
+\newcommand{\entry}[2]{\par\noindent\hangindent=24pt\hangafter=1\makebox[24pt][l]{\hypertarget{bib#1}{\color{sea}\sffamily\bfseries [#1]}}#2\par}
+\newcommand{\su}{\mathrm{SU}}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\CP}{\mathbb{CP}}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\E}{\mathcal E}
+\newcommand{\A}{\mathcal A}
+\newcommand{\B}{\mathcal B}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\PE}{\operatorname{PE}}
+\newcommand{\PL}{\operatorname{PL}}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\vt}{\mathbf{3}}
+\newcommand{\vb}{\overline{\mathbf{3}}}
+\newcommand{\sext}{\mathbf{6}}
+\newcommand{\sq}[2]{[#1]_{#2}}
+\newcommand{\Mtwo}{I_{2,n}}
+\newcommand{\Mfive}{I_{5,m}}
+\newcommand{\Ltwo}{L_{2,n}}
+\newcommand{\Lfive}{L_{5,m}}
+\newcommand{\ord}{\mathcal O}
+\newcommand{\ghbase}{https://github.com/arivero/conneskk/blob/978ec172e28b55483858d51aeaa25bca7125cd4e}
+\begin{document}
+\color{ink}
+\pdfbookmark[1]{The question}{opening}
+{\sffamily\bfseries\color{ink}\fontsize{25}{28}\selectfont
+The top quark and the neutrinos\\[2pt]through the M2/M5 index\par}
+\vspace{3pt}
+{\sffamily\large\color{sea}A finite-rank test of the two \(84+12\) decompositions\par}
+\vspace{6pt}
+
+\focus{\textbf{Result.} A common generating function supplies more than a count.
+After division by the free multiplets, the M2 triplets at first order and the
+M5 anti-triplets at second order are dual as graded \(\su(3)\) characters
+at equal rank, with opposite index signs. The same calculation locates the
+symmetric tensor needed for a Majorana coupling. Neither the colour assignment
+nor a four-dimensional mass term follows.}
+
+\subh{What the proposed duality has to explain}
+Rivero's proposal \refn{1} asks whether two symmetries can protect all Dirac
+masses except the top and all Majorana masses except the neutrinos. Include
+three right-handed neutrinos and count the two chiralities and their charge
+conjugates in the finite complex Hilbert space. One colour of a Dirac field
+then occupies four slots. Write \(T\) for the top in three colours and \(N_\nu\)
+for the three complete neutrino species. The common subspace \(K\) contains
+five quark flavours and the three charged leptons. Thus
+\begin{equation}
+ \HH_F=K\oplus T\oplus N_\nu,\qquad
+ 96=72+12+12,\qquad
+ F_T=K\oplus N_\nu,\quad F_\nu=K\oplus T .
+\end{equation}
+Both complements have dimension 84. Under a fixed colour group \refn{2},
+\begin{equation}
+ F_T=10(\vt+\vb)+24\,\mathbf1,\qquad
+ F_\nu=12(\vt+\vb)+12\,\mathbf1 .
+\end{equation}
+There is no colour-equivariant isomorphism between them. Can a triplet
+change its \emph{role} between two descriptions?
+
+\subh{What can change roles}
+A choice of M5 giant graviton singles out one of four complex planes
+transverse to the M2. Rotations of the other three become spatial rotations
+on the M5 \refn{3}. The same three weights therefore have different geometric meanings. Throughout this note \(V=\vt\) denotes their representation.
+The identifications of \(V\) with colour in one description and its dual
+with a family space in the other are hypotheses.
+
+\subh{The test in one line}
+With \(j>0\) the fluctuation charge, the two statements to distinguish are
+\[
+  \underbrace{\vt_{+j}\ \longleftrightarrow\ -\vb_{-j}}_{\text{signed index coefficients}}
+  \qquad\qquad
+  \underbrace{\sext_{+2j}\otimes\Sym^2(\vb_{-j})\ \supset\ \mathbf1_0}_{\text{candidate Majorana contraction}} .
+\]
+The minus sign is a signed multiplicity in the plethystic logarithm.
+The subscript has no established relation to electric charge. We derive the first
+statement and the rank conditions for the second on pp.~2--4. Rebuilding
+an 84 as an exterior power fails the electric-charge test on p.~6.
+A mass for \(\nu_R\) alone lifts only six of the twelve neutral slots.
+
+\newpage
+\sect{01}{Two operations on one generating function}
+Write \(\Mtwo\) and \(\Mfive\) for the superconformal indices of the level-one ABJM theory on \(n\) M2-branes and the type
+\(A_{m-1}\) theory on \(m\) M5-branes including its free tensor, respectively. These are traces over BPS states
+weighted by \((-1)^F\) and commuting fugacities. Use
+Okazaki's variables \refn{6} with the fourth plane singled out,
+\begin{equation}
+ (x_1,x_2,x_3,x_4)=(p_1,p_2,p_3,s),\quad
+ q=s p_1p_2p_3,\quad (u_1,u_2)=(u,q),\quad u=s^{-1}.
+\end{equation}
+Thus \(u_1u_2=p_1p_2p_3\). The \(p_i\) are transverse weights on the M2 and
+rotation weights of \(S^5\subset\CC^3\) on the M5. Powers of \(u\) subtract
+from the charge of the maximal giant. We compare fluctuations with the
+classical factor \(s^{mn}\) stripped off. The two ranks are independent.
+
+\subh{Which statement needs a conjecture?}
+Chen et al. \refn{4} proposed extracting the M5 index by a residue of the
+grand canonical M2 index. Hristov and Hristov--Marto \refn{5} studied the
+exchange of worldvolume and transverse data using equivariant integration.
+In December, Okazaki \refn{6} proposed a common expectation value over plane
+partitions. Bullimore and Mouland \refn{7} proposed a nested-diagram formula.
+They prove the single-brane case and several limits. The generic interacting
+index remains conjectural.
+
+In the notation of \refn{6}, Eqs.~(5.6)--(5.9), let \(I_\pi\) be the
+monomial ideal of a plane partition and \(t=(p_1,p_2,s)\). The proposed
+common function has the form
+\[
+ \Xi(\lambda)=
+ \big\langle\PE[\lambda(1-t_1t_2t_3)\,\mathrm{ch}\, I_\pi]\big\rangle_{t,q},
+ \qquad
+ [\lambda^n]\Xi=\Mtwo,\quad
+ \Xi(u^m)=\frac{\Mfive}{I_{5,\infty}} .
+\]
+The brackets average over plane partitions with normalized K-theoretic
+Donaldson--Thomas weights. The last equality uses the M5 expansion
+region and a relabelling of its two R-symmetry weights.
+
+\subh{A limit that can be calculated exactly}
+Set \(p_3=0\), \(p_1=a\), \(p_2=b\), and define
+\(\PE[f]=\exp\big(\sum_{\ell\ge1} f(x^\ell)/\ell\big)\), with every
+fugacity raised to \(\ell\). By \refn{6}, Eqs.~(2.15), (3.4), the M2
+symmetric product limit is
+\begin{equation}
+ g=\frac{1-a\,b\,s}{(1-a)(1-b)(1-s)},\qquad
+ Z(\lambda)=\PE[\lambda g]=\sum_{n\ge0}\lambda^n \Mtwo\big|_{p_3=0}.
+\end{equation}
+The terms of \(g\) independent of \(a,b\)
+give the factors \((1-\lambda s^j)^{-1}\), \(j\ge0\). Remove the pole at
+\(\lambda=s^{-m}\), then divide by the analogous expression at \(m=0\).
+Cancelling the common pole factor gives
+\begin{align}
+ R_m
+ &=\frac{\displaystyle\lim_{\lambda\to s^{-m}}(1-\lambda s^m)Z(\lambda)}
+         {\displaystyle\lim_{\lambda\to1}(1-\lambda)Z(\lambda)}
+   =\PE[(s^{-m}-1)g]\notag\\
+ &=\PE\left[\frac{u-ab}{(1-a)(1-b)}
+              \sum_{j=0}^{m-1}u^j\right].
+\end{align}
+This algebraic identity uses continuation of the finitely many inverted
+factors. \(R_m\) is the refined twisted expression of \refn{6}, Eq.~(2.43),
+and the zero-instanton part of \refn{7}, Prop.~3.14. The identities below
+hold for these expressions independently of the generic formula.
+Their interpretation as the physical M5 index uses this identification.
+
+\newpage
+\sect{02}{The finite-rank character calculation}
+
+Let \(p_i=r z_i\), \(z_1z_2z_3=1\). Write \(V=\sum_i z_i\),
+\(W=\Lambda^2 V=\sum_{i<j}z_i z_j\) and \(P=\Sym^2 V=\sum_{i\le j}z_i z_j\)
+for characters as well as modules. Let \(e_i(p)\) denote the elementary
+symmetric polynomials, so \(e_2(p)=r^2 W\). For \(\su(3)\), \(W=V^\vee=\vb\)
+and \(P=\sext\). Put \([d]_x=1+x+\cdots+x^{d-1}\), \([0]_x=0\).
+Let \(L=\PL I\) be the inverse of \(\PE\). This is a signed series.
+At finite rank negative terms can also encode relations.
+
+\subh{Proposition 1. The first two degrees}
+For the coefficient and normalized pole expressions on p.~2 the
+symmetric lifts through degree two are
+\begin{align}
+ [r]\Ltwo &= [n]_s V, &
+ [r^2]\Ltwo &= [n]_s\big((1-s^{n-1})P-sW\big),\label{eq:m2}\\
+ [r]\Lfive &= u[m]_u V, &
+ [r^2]\Lfive &= [m]_u\big(uP-W\big).\label{eq:m5}
+\end{align}
+A symmetric power series regular in the three \(p_i\) is fixed to this
+order by a single coordinate plane. Indeed a symmetric difference vanishing
+at \(p_3=0\) is divisible by \(p_1p_2p_3\). Thus any such full index with
+the stated limits must have these coefficients. This argument makes
+no assumption about the term proportional to \(p_1p_2p_3\).
+
+\subh{Derivation}
+Taking \(\PL\) of (5) immediately gives (\ref{eq:m5}), since the degree-two
+part of \(1/[(1-a)(1-b)]\) is \(a^2+ab+b^2\). On the M2 side, take the
+coefficient in \(\lambda\) \emph{before} applying \(\PL\). Set
+\(H_n=\prod_{j=1}^n(1-s^j)^{-1}\), \(A=1-s^n\), \(B=A(1-s^{n-1})\).
+Equation (4) gives
+\begin{align}
+ \frac{\Mtwo|_{p_3=0}}{H_n}
+   &=1+K_1+K_2+O((a,b)^3),\quad K_1=[n]_s(a+b),\notag\\
+ K_2&=A\left(\frac{a^2+b^2}{1-s}+ab\right)
+ +B\left(\frac{a^2+b^2}{(1-s)(1-s^2)}+\frac{ab}{(1-s)^2}\right).
+\end{align}
+The two terms use \(H_{n-1}/H_n=A\) and \(H_{n-2}/H_n=B\),
+with \(H_{-1}=0\). The quadratic part of the logarithm is
+\begin{equation}
+ K_2-\tfrac12 K_1^2-\tfrac12[n]_{s^2}(a^2+b^2).
+\end{equation}
+The last term comes from the second Adams operation. The coefficient of
+\(a^2\) is \([n]_s(1-s^{n-1})\), and that of \(ab\) differs from it by
+\(-s[n]_s\). Since \(r^2P\) restricts to \(a^2+ab+b^2\)
+and \(r^2W\) to \(ab\), this proves (\ref{eq:m2}).
+
+\subh{Single branes and the large-rank limit}
+For \(n=m=1\) the known free letters \refn{6}, \refn{7} give a direct check,
+\[
+ L_{2,1}=\frac{s+e_1-s e_2-e_3}{1-s e_3},
+ \qquad L_{5,1}=\frac{u+s e_3-e_2+e_3}{\prod_{i=1}^{3}(1-p_i)} .
+\]
+The negative \(W\) terms at degree two differ by one factor of \(s\).
+At fixed charge the quadratic answers tend to \((P-sW)/(1-s)\)
+and \((uP-W)/(1-u)\). At \(u=s^{-1}\) they are opposite rational
+functions, as required by \refn{6}, Eq.~(4.19). Their series are expanded
+on opposite sides of the unit circle.
+
+\newpage
+\sect{03}{What survives the free multiplets?}
+
+Remove the centre of mass by setting
+\(\widehat L_{i,d}=\PL(I_{i,d}/I_{i,1})=L_{i,d}-L_{i,1}\)
+for \(i=2,5\) \refn{7}, \refn{8}. At order \(r^2\), the M2 sextet
+is unchanged. The \(W\) terms on M2 and M5 become, respectively,
+\begin{equation}
+ -\sum_{j=2}^{n}s^j W,\qquad
+ -\sum_{j=1}^{m-1}u^j W .
+\end{equation}
+In particular the zero-charge pair \(P\) and \(-W\) at
+\(n\ge2\) loses its M5 member. That member came from the free tensor.
+
+\subh{Corollary 1. A graded dual pair}
+Extract the \(V\) part at order \(r\) on M2 and reverse the sign of the
+\(W\) part at order \(r^2\) on M5. At equal cutoff \(n=m=d\), they give
+\begin{equation}
+ \A_d=\bigoplus_{j=1}^{d-1}s^j V,\qquad
+ \B_d=\bigoplus_{j=1}^{d-1}s^{-j}W,\qquad
+ \boxed{\B_d\simeq\A_d^\vee\quad\text{for }\su(3)\times U(1)_s.}
+\end{equation}
+For unequal ranks the relation holds on the common grades.
+The signed M5 term at \(u^j\) occurs in the half-BPS multiplet
+\(\mathcal D[j+1,0]\) of \refn{7}, Eq.~(2.9). Expanding its numerator
+at fixed \(u\) gives \(u^{j+1}-e_2(p)u^j+O(r^3)\).
+The accompanying \(P\) term from a scalar in the denominator expansion
+counts spacetime derivatives. The duality in (11) changes degree and sign.
+It does not identify a pair of elementary fermions.
+
+\subh{Corollary 2. A charge test for a symmetric mass}
+Two M5 modes \(s^{-j}W\) require a tensor \(s^{2j}\Sym^2 W^\vee\)
+if the common fluctuation charge is conserved. For \(\su(3)\) this is
+\(s^{2j}P\). The M2 coefficient of \(P\) is positive exactly in grades
+\(0,\ldots,n-2\). Hence for a positive term in the plethystic logarithm
+the conditions are
+\begin{equation}
+ j\ge1,\qquad m\ge j+1,\qquad n\ge 2j+2 .
+\end{equation}
+
+\begin{center}\small
+\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}cllc@{}}
+\toprule
+\(j\) & M5 term & M2 tensor & Least \((n,m)\)\\
+\midrule
+1 & \(-s^{-1}\vb\) & \(s^2\sext\) & \((4,2)\)\\
+2 & \(-s^{-2}\vb\) & \(s^4\sext\) & \((6,3)\)\\
+3 & \(-s^{-3}\vb\) & \(s^6\sext\) & \((8,4)\)\\
+\bottomrule
+\end{tabular*}
+\end{center}
+If one also asks for a negative M2 anti-triplet of the same absolute charge,
+(10) first allows \(j=2\). The thresholds concern signed coefficients.
+Composite tensors can exist below them. No rank here counts Standard
+Model generations, and the two indices supply no mixed interaction vertex.
+
+\subh{The three-brane case}
+For \(n=m=3\), (11) has two paired grades, \(j=1,2\). But the M2 sextet
+polynomial is \(1+s-s^3-s^4\), with no \(s^2\) term. A three-brane
+interpretation therefore cannot use an independent positive sextet at the
+lowest matched charge. Equal ranks are optional throughout.
+
+\newpage
+\sect{04}{A geometric realization of the pairing}
+
+There is an intrinsic source for the three labels in the M5 calculation.
+Take the Hopf quotient of the angular \(S^5\) and write
+\(X=\PP(V^\vee)=\CP^2\), with \(H^0(\OO(1))=V\).
+The use of \(\CP^2\) in M5 reductions is established \refn{9}.
+Here we give a realization of a character on that space. A physical
+compactification would also have to specify its fields and twist.
+
+\subh{Why the quotient bundle occurs}
+The Euler sequence gives, for \(d\ge1\),
+\begin{equation}
+ H^0(X,\Omega^1(d))=
+ \ker\big(V\otimes\Sym^{d-1} V\longrightarrow\Sym^d V\big).
+\end{equation}
+The map multiplies polynomials and is onto. Summing the characters gives
+\begin{equation}
+ \sum_{d\ge1} r^d\,\mathrm{ch}\, H^0(X,\Omega^1(d))
+ =1+\frac{e_1(p)-1}{\prod_i(1-p_i)}
+ =\frac{e_2(p)-e_3(p)}{\prod_i(1-p_i)} .
+\end{equation}
+Its negative is precisely the part of the free tensor letter independent
+of the scalar numerator \(u_1+u_2\) \refn{7}. The first nonzero space,
+at \(d=2\), has basis \(Z_i\,\dd Z_j-Z_j\,\dd Z_i\), \(i<j\).
+It is \(W=\Lambda^2 V\). The higher Casimirs repeat this lowest
+character with the weights in (10).
+
+Let \(Q\) be the rank-two quotient of \(V^\vee\otimes\OO\) by \(\OO(-1)\).
+Since \(\Omega^1(1)=Q^\vee\) and \(\det Q=(\det V)^\vee\otimes\OO(1)\),
+\begin{equation}
+ \E=\Omega^1(2)\simeq Q\otimes\det V,\qquad
+ H^0(\E)\simeq V^\vee\otimes\det V .
+\end{equation}
+This recovers, for \(\su(3)\), the same bundle \(Q\) whose unit sphere
+bundle \(S(Q)\) occurs in the seven-dimensional construction \refn{2}.
+The Hopf \(S^5\) and \(S(Q)\) are different total spaces.
+
+\subh{The missing weight}
+The M2 sextet has a model as \(H^0(X,\OO(2))=\Sym^2 V\). If a
+four-dimensional Weyl field \(\psi\) carries \(W\), then the Lorentz
+contraction \(\epsilon_{\alpha\beta}\psi_i^\alpha\psi_j^\beta\)
+is symmetric in \(i,j\). The unique \(\su(3)\) contraction with
+\(S\in\Sym^2 V\) is induced by
+\begin{equation}
+ \Sym^2 V\otimes\Sym^2(\Lambda^2 V)\longrightarrow(\det V)^2 .
+\end{equation}
+This follows twice from \(V\otimes\Lambda^2 V\to\det V\) and Schur's
+lemma. The \(s\)-weights cancel for the choice on p.~4. The central
+\(U(3)\) weight is still \(r^6\). A fully equivariant scalar needs a
+compensating weight or a reduction to \(\su(3)\).
+
+\subh{A constraint on localization}
+If mass is induced by evaluation at one point \(x\) of \(X\), the map
+\(E_x:H^0(\E)\to \E_x\) is onto and has a one-dimensional kernel by
+the quotient sequence. Every local bilinear \(E_x^{\mathsf T} B_x E_x\)
+has rank at most two. Two distinct points suffice in principle.
+Suppress the determinant factor and take the two kernel lines to be
+the first and second coordinate axes. The two forms can then be
+\(\mathrm{diag}(0,1,1)\) and \(\mathrm{diag}(1,0,1)\), whose sum is
+invertible. This statement assumes point evaluation without derivatives.
+
+\newpage
+\sect{05}{The 84 and the electric-charge obstruction}
+
+A direct way to try to recover the two 84s is now available. If \(d=4\)
+in (11), both \(\A_4\) and \(\B_4\) have dimension nine. In the ordinary
+representation ring, after removing the overall index sign,
+\begin{equation}
+ \Lambda^3\B_4\simeq\Lambda^6\A_4\otimes(\det\A_4)^{-1},
+ \qquad \dim\Lambda^3\A_4=\dim\Lambda^3\B_4=84 .
+\end{equation}
+For \(\su(3)\times U(1)_s\), \(\det\A_4=s^{18}\). The exterior power is a
+trial construction. It is not imposed by the index. Every vector of
+\(\A_4\) has triality one, so \(\Lambda^3\A_4\) has triality zero.
+Forgetting \(s\) gives \(10\,\mathbf1+8\,\mathbf8+\mathbf{10}\).
+The dual gives the conjugate representation. Neither accommodates the
+colour triplets in (2).
+
+\subh{Proposition 2. A stronger test using only additive charge}
+Assign any nine real weights \(q_i\). Suppose every sum of three distinct
+slots lies in \(\tfrac13\mathbb Z\), as would be necessary for the proposed
+electric charges. Then the 84 triples cannot contain exactly 12 or exactly
+6 integral charges. This also applies to the 84 sixfold sums.
+
+\textit{Proof.} Compare two triples sharing two slots. Then
+\(q_i-q_j\in\tfrac13\mathbb Z\) for every \(i,j\), so
+\(q_i=c+a_i/3\), \(a_i\in\mathbb Z\), and \(9c\in\mathbb Z\).
+The integral triples have \(\sum a_i\equiv-9c\bmod3\). Write
+\(A,B,C\) for the multiplicities of residues \(0,1,2\). The three
+possible counts are
+\begin{align}
+ D_0&=\binom A3+\binom B3+\binom C3+ABC,\notag\\
+ D_1&=B\binom A2+C\binom B2+A\binom C2,\qquad
+ D_2=C\binom A2+A\binom B2+B\binom C2 .
+\end{align}
+For \(A+B+C=9\), these take values in the following set, obtained by
+the twelve unordered partitions into three nonnegative parts,
+\[
+ \{0,7,14,18,21,24,25,26,27,28,29,30,31,32,33,35,40,42,45,56,84\}.
+\]
+Permuting residues leaves \(D_0\) fixed and can exchange \(D_1,D_2\).
+Complementation permutes the classes for sixfold sums. Equivalently,
+one can start with sixfold sums and repeat the differences argument.\hfill\(\square\)
+
+\subh{A correction to the original example}
+In units \(2/3\), the nine weights of \refn{1} are
+\((-k,-1,-1,-1,0,1,1,1,k)\). Centering the three grades of \(\A_4\)
+at zero gives precisely the \(k=0\) pattern, with three copies of
+each weight. Taking triples gives
+\begin{center}\small
+\begin{tabular*}{.90\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+Charge in units of \(2/3\) & \(-3\) & \(-2\) & \(-1\) & \(0\) & \(1\) & \(2\) & \(3\)\\
+\midrule
+Multiplicity & \textbf{1}&9&18&\textbf{28}&18&9&\textbf{1}\\
+\bottomrule
+\end{tabular*}
+\end{center}
+Integral charges occupy \(1+28+1=30\) slots. Thus \(k=0\) yields
+\(30+54\), correcting the suggested \(12+72\) split. For integer
+\(k\) divisible by three the same count holds. Otherwise
+\(D_0(1,4,4)=24\) does reproduce \(24+60\).
+The obstruction concerns an additive action on nine weights only.
+
+\newpage
+\sect{06}{From a sextet to a mass matrix}
+
+\subh{Can the symmetric tensor have full rank?}
+The square of a single triplet has rank at most one. A distinct sextet
+can do better. On the symmetric-product branch of the level-one M2
+theory \refn{8} use centred coordinates \((v_a,t_a)\in V\oplus\CC\),
+with \(\sum_a v_a=\sum_a t_a=0\) and respective weights \(r,s\).
+Consider the permutation invariants
+\begin{equation}
+ B_j=\sum_a t_a^j v_a,\qquad
+ S_{2j}=\sum_a t_a^{2j} v_a v_a^{\mathsf T}.
+\end{equation}
+They have exactly the triplet and sextet weights above. Choose
+\(v_1=(1,1,1)\), \(v_2=(1,-1,-1)\), \(v_3=(-1,1,-1)\),
+\(v_4=(-1,-1,1)\) and
+\(t=(1,1,-1,-1)\). Then \(S_{2j}=4I_3\) for every \(j\). Extra zero
+slots preserve this example. For \(n\le3\), centring forces
+\(\rk S_{2j}\le n-1\). Thus four is the sharp minimum for full rank
+in this construction. In the example \(S_{2j}\) is independent of the
+choice of signs of the nonzero \(t_a\), while \(B_jB_j^{\mathsf T}\)
+always has rank at most one.
+
+The threshold \(2j+2\) in (12) has a second explanation. Restrict to
+\(v_a=t_a v\) for fixed \(v\). A component of \(S_{2j}\) becomes a nonzero
+multiple of the power sum \(\sum_a t_a^{2j+2}\). On the centred locus,
+power sums of degrees \(2,\ldots,n\) freely generate the symmetric
+polynomials by Newton's identities. Hence for \(n\ge2j+2\) that component
+cannot be a polynomial in lower-degree permutation invariants. This check
+concerns the scalar moduli and supplies no expectation value.
+
+\subh{The four-dimensional test}
+Suppose \(t_L,t^c\) carry \(V,V^\vee\) under colour and
+\(\nu_L,\nu^c\) carry \(V,V^\vee\) under a family group. The top Dirac
+pairing is the invariant evaluation. A Majorana pairing needs the
+symmetric tensor of (16). A nonzero value in a colour sextet would break
+colour. The change to a family representation is essential.
+
+After electroweak breaking, set the neutrino Dirac block to zero and
+take \(M_L=g_L\bar S,\ M_R=g_R S\), with \(S\) dimensionless and
+singular values \(\sigma_i\). For all other masses zero the two finite
+heat traces at \(\tau>0\) are
+\begin{align}
+ K_T(\tau)&=84+12e^{-\tau |m_t|^2},\notag\\
+ K_\nu(\tau)&=84+2\sum_{i=1}^{3}
+ \left(e^{-\tau |g_L|^2\sigma_i^2}+e^{-\tau |g_R|^2\sigma_i^2}\right).
+\end{align}
+A full-rank right-handed mass by itself leaves 90 zero slots. Both
+Majorana blocks of full rank leave 84. Equality of the traces for every
+\(\tau\) requires all six masses to equal \(|m_t|\), by uniqueness of the
+finite exponential sum. The original protection hypothesis needs only
+the rank statement.
+
+\subh{A distinction from the composite proposal}
+In the sBootstrap interpretation \refn{10}, a baryon is a candidate for
+a sterile fermion multiplet. In undeformed \(\su(3)\) SQCD at
+\(N_f=N_c=3\), the baryon is a flavour singlet, since
+\(\Lambda^3\vt=\mathbf1\). The quantum constraint is
+\(\det M-B\widetilde B=\Lambda^6\). It provides neither a triplet of
+baryons nor a Majorana mass by itself. The triplet in (11) has an
+independent angular origin.
+
+\newpage
+\sect{07}{What the calculation establishes}
+
+\focus{The index exchange supplies a graded dual triplet and a candidate
+symmetric coupling. A four-dimensional interpretation still needs an
+operation that turns angular momentum into family multiplicity, keeps
+physical colour unbroken and selects a single up-type Yukawa direction.}
+
+In particular the family assignment on p.~7 also allows the invariant
+Dirac pairing \(\nu^c(L\cdot H)\). Forbidding it requires a selection
+rule beyond this \(\su(3)\). Before electroweak breaking the left-handed
+Majorana term needs the gauge-invariant completion \((L\cdot H)^2\)
+or its equivalent, and the Majorana terms require lepton-number violation.
+Neither index gives these selection rules, a mixed operator product, a
+map on the common 72 states, or a mass relation. The eleven-dimensional
+\(C_3,C_6\) describe the same 84 real on-shell polarizations in dual
+variables. Counting complex internal fermion slots is a separate operation.
+
+\subh{Independent checks}
+The accompanying Python script expands (4) as an Euler product for
+\(n=1,\ldots,9\) through \(s^{20}\) and total \(a,b\) degree two. It also
+evaluates the nested diagrams of \refn{7} through \(r^3\) at three rational
+choices of \((z_i,u)\) for every \(m=1,\ldots,9\). The residual cubic term
+after subtraction of the Casimir characters is
+\(u^{m+1}[m-1]_u\), in agreement with \refn{7}, Eq.~(3.27) at
+\(z_1z_2z_3=1\). These checks address the algebra of the proposed formulas.
+The script also enumerates all 55 ordered residue counts in (18).
+
+\subh{Sources and scope}
+\begingroup\small\setlength{\parskip}{3.8pt}
+\entry{1}{A. Rivero, \href{https://arivero.github.io/blog/recopilando-y-poniendo-orden-en-84/}{\emph{Recopilando y poniendo orden en 84}} (2014).
+\emph{An interpretation of scalars in SO(32)}, \arx{2407.05397v3}, p.~3 and footnote~2.}
+\entry{2}{\href{\ghbase/paper/generations_note.tex}{\emph{The two families of 84 and the number of generations}},
+\href{\ghbase/lemmas/34_colour_family_exchange.md}{Lemma 34} and the
+\href{\ghbase/historical/transcripts/Connes_Electrodynamics_ModelMd.txt}{quotient bundle construction},
+\texttt{arivero/conneskk}, revision \texttt{978ec172e28b}.}
+\entry{3}{R. Arai, S. Fujiwara, Y. Imamura, T. Mori and D. Yokoyama,
+\emph{Finite-N corrections to the M-brane indices}, \arx{2007.05213}, Sections 2--3.}
+\entry{4}{H.-Y. Chen, N. Dorey, S. Moriyama, R. Mouland and C. \c{S}anl{\i},
+\emph{An M2/M5 duality from the giant graviton expansion}, \arx{2601.17114}, Eq.~(1.4).}
+\entry{5}{K. Hristov, \arx{2604.06343}, on equivariant volumes.
+K. Hristov and P. V. Marto, \arx{2608.14932}, on the anomaly interpretation.}
+\entry{6}{T. Okazaki, \emph{The 6d (2,0) index from M2-branes}, \arx{2612.01663v1},
+Eqs.~(2.15), (2.43), (3.1)--(3.4), (4.19), (5.6)--(5.9).}
+\entry{7}{M. Bullimore and R. Mouland, \emph{The Exact M5-brane Superconformal Index},
+\arx{2612.04211}, Eqs.~(3), (8), and \emph{The Exact M5-brane Index I},
+\arx{2612.04212}, Prop.~2.5, Prop.~3.14 and Eq.~(3.27).}
+\entry{8}{O. Aharony, O. Bergman, D. L. Jafferis and J. Maldacena, \arx{0806.1218}, Section 2.3.
+D. Bashkirov and A. Kapustin, \arx{1007.4861}, on the level-one free sector.}
+\entry{9}{H.-C. Kim and K. Lee, \arx{1210.0853}. H.-C. Kim, S. Kim, S.-S. Kim and K. Lee,
+\arx{1307.7660}. For the Euler sequence and cohomology see the Stacks Project,
+\href{https://stacks.math.columbia.edu/tag/0FMG}{0FMG} and \href{https://stacks.math.columbia.edu/tag/01XS}{01XS}.}
+\entry{10}{\href{https://github.com/arivero/dualsm/blob/c3667f5cbe75639af7612fff272dfcce74e436c1/related-papers/phys4_mtheory_duality.tex}{\emph{Dirac--Majorana duality from the M-theory lift of the sBootstrap}}, working draft.
+N. Seiberg, \mbox{\arx{hep-th/9402044}}, Section 4, Eq.~(4.1).}
+\endgroup
+\end{document}

@@ -4,6 +4,15 @@
 
 The [papers](papers/index.md) and [lectures](lectures/index.md) test proposed relations among gauge duality, flavour masses and generation number. Extending supersymmetric duality to nonsupersymmetric QCD is conjectural.
 
+## The top quark and the neutrinos in the M2/M5 index
+
+[Notes and reproducible calculations](papers/top-neutrino-m2-m5/README.md) · [Finite-rank characters](papers/top-neutrino-m2-m5/characters/Top_neutrino_M2_M5.pdf) · [The D₇ reflection and the Pfaffian](papers/top-neutrino-m2-m5/pfaffian/D7_Pfaffian.pdf)
+
+| Result | Scope |
+|---|---|
+| Two 84-dimensional kernels | A separate background and an assumed coupling select either exceptional 12. The Hessian of a single invariant adjoint potential obeys a sum rule that excludes this splitting at the stated background. |
+| Protected characters | The grade-six match in the type-D₇ calculation depends on the charge convention. The physical exchange still requires a map between the colour and family assignments and a derivation of the coupling. |
+
 ## A moving spinor on an electric string
 
 [Transport of the normalized profile](papers/ADJOINT-TRANSPORT.md) · [PDF](papers/ADJOINT-TRANSPORT.pdf) · [Checks](scripts/adjoint_transport.py)

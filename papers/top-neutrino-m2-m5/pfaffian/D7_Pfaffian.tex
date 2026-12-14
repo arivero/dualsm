@@ -1,0 +1,327 @@
+% Standalone source. Build twice with pdfLaTeX, with no external data files.
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{mathpazo}
+\renewcommand{\ttdefault}{lmtt}
+\usepackage[scaled=.90]{helvet}
+\usepackage{amsmath,amssymb,booktabs,xcolor,geometry,fancyhdr,microtype}
+\geometry{left=25mm,right=25mm,top=24mm,bottom=24mm,headheight=23pt,headsep=13pt,footskip=29pt}
+\definecolor{ink}{HTML}{182C3E}
+\definecolor{sea}{HTML}{006B66}
+\definecolor{muted}{HTML}{455B6B}
+\definecolor{rail}{HTML}{ADC8C6}
+\definecolor{paper}{HTML}{ECF5F3}
+\usepackage[colorlinks=true,urlcolor=sea,citecolor=sea,linkcolor=sea,bookmarksopen=true,
+pdftitle={The D7 reflection and the Pfaffian},
+pdfsubject={An addendum on charge selection in the M2 and M5 indices}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\bfseries\color{sea}M2\,/\,M5\quad\textcolor{muted}{\mdseries The top quark and the neutrinos}}
+\fancyhead[R]{\sffamily\small\color{muted}14 December 2026}
+\fancyfoot[L]{\sffamily\small\color{muted}The D7 reflection and the Pfaffian}
+\fancyfoot[R]{\sffamily\bfseries\color{sea}\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rail}\leaders\hrule height .55pt\hfill}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.7pt plus 1pt minus 1pt}
+\setlength{\abovedisplayskip}{6pt plus 1pt minus 2pt}
+\setlength{\belowdisplayskip}{6pt plus 1pt minus 2pt}
+\setlength{\abovedisplayshortskip}{4pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\setlength{\emergencystretch}{1.35em}
+\linespread{1.10}
+\raggedbottom
+\newcommand{\sect}[2]{\pdfbookmark[1]{#2}{s#1}\noindent{\color{sea}\sffamily\bfseries\small #1\hspace{9pt}}\textcolor{ink}{\sffamily\bfseries\fontsize{18.5}{21}\selectfont #2}\par\vspace{2pt}}
+\newcommand{\subh}[1]{\par\addvspace{5pt}{\color{sea}\sffamily\bfseries #1}\par\nobreak\vspace{-2pt}}
+\newcommand{\focus}[1]{\par\begingroup\setlength{\fboxsep}{9pt}\noindent\colorbox{paper}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\color{ink}#1}}\par\endgroup}
+\newcommand{\tagb}[1]{\textbf{\textcolor{sea}{#1}}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\refn}[1]{\hyperlink{bib#1}{[#1]}}
+\newcommand{\entry}[2]{\par\noindent\hangindent=24pt\hangafter=1\makebox[24pt][l]{\hypertarget{bib#1}{\color{sea}\sffamily\bfseries [#1]}}#2\par}
+\newcommand{\su}{\mathrm{SU}}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\CP}{\mathbb{CP}}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\E}{\mathcal E}
+\newcommand{\A}{\mathcal A}
+\newcommand{\B}{\mathcal B}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\PE}{\operatorname{PE}}
+\newcommand{\PL}{\operatorname{PL}}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\vt}{\mathbf{3}}
+\newcommand{\vb}{\overline{\mathbf{3}}}
+\newcommand{\sext}{\mathbf{6}}
+\newcommand{\sq}[2]{[#1]_{#2}}
+\newcommand{\Mtwo}{I_{2,n}}
+\newcommand{\Mfive}{I_{5,m}}
+\newcommand{\Ltwo}{L_{2,n}}
+\newcommand{\Lfive}{L_{5,m}}
+\newcommand{\ord}{\mathcal O}
+
+\newcommand{\ad}{\operatorname{ad}}
+\newcommand{\Pf}{\operatorname{Pf}}
+\newcommand{\so}{\mathfrak{so}}
+\newcommand{\RP}{\mathbb{RP}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\ch}{\operatorname{ch}}
+\newcommand{\ok}{\href{https://arxiv.org/abs/2612.01663v1}{Okazaki}}
+\newcommand{\Dj}{\mathcal J}
+\begin{document}
+\color{ink}
+\pdfbookmark[1]{The reflection and its two projectors}{opening}
+{\sffamily\bfseries\color{ink}\fontsize{24}{27}\selectfont
+The \(D_7\) reflection and the Pfaffian\par}
+\vspace{2pt}
+{\sffamily\large\color{sea}The two 84s and a charge test for the wrapped M2/M5 index\par}
+\vspace{6pt}
+\focus{\textbf{Result.} The Pfaffian distinguishes the two exceptional 12s. A single-adjoint invariant potential cannot lift just one of them while leaving their common 30 massless. With an independent background, an explicit rank-twelve quadratic form does so. The same Pfaffian selects \(j=6\) in the unprojected type-\(D_7\) brane character test.}
+
+The proposed exchange compares one Dirac quark in three colours with three active and three sterile neutrinos. Each exception accounts for twelve slots in the particle and charge-conjugate count. We test the geometry first, then the mass operator and the index. The real dimensions in the geometry are independent of any fermion interpretation.
+
+\subh{A rank-twelve background}
+Let \(J_i\) generate rotations in the \(i\)-th of seven oriented orthogonal planes in \(\R^{14}\), with block \(\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)\).
+Set \(X=\sum_{i=1}^{6}J_i\), \(Y=J_7\), \(J_\pm=X\pm Y\).
+Reflection of the last coordinate induces the diagram automorphism \(\tau\) of \(\so(14)\). It fixes \(X\) and reverses \(Y\).
+For \(C_\pm=\{Z\in\so(14): ZJ_\pm=-J_\pm Z\}\), put
+\(H=-i\ad_X,\ K=-i\ad_Y\) on the complexified algebra. Then
+\begin{equation}
+ P_\pm=\tfrac14(H\pm K)^2,\qquad
+ \boxed{\Delta=P_+-P_-=HK,\quad \Delta^2=K^2.}
+\end{equation}
+Indeed, \(-\ad_{J_\pm}^2\) is four on \(C_\pm\) and zero on the centralizer. For a root \(\alpha=\pm e_i\pm e_j\), its \((H,K)\) weights are \((\sum_{i\le6}\alpha_i,\alpha_7)\). On roots with \(K\ne0\), both weights are \(\pm1\). This proves (1) and gives the real dimensions below.
+\begin{center}\small
+\begin{tabular*}{.97\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Subspace & Both & \(C_+\) only & \(C_-\) only & Neither\\
+\midrule
+Dimension in \(\so(14)\) & 30 &12&12&37\\
+Eigenvalue of \(\Delta\) &0&1&\(-1\)&0\\
+\bottomrule
+\end{tabular*}
+\end{center}
+The two tangent spaces have dimension 42 each. Their sum has dimension 54.
+Adding the same independent 42-dimensional space \(C_0\) to each, with trivial \(\tau\)-action, gives the two 84s, intersection 72 and linear span 96 of the companion note. We extend \(\Delta\) by zero on \(C_0\).
+
+\subh{Why the Pfaffian enters}
+Use \(\langle A,B\rangle=-\Tr(AB)/2\) and \(\Pf(\sum x_iJ_i)=\prod_i x_i\).
+At \(X\), varying the last block is the only first-order contribution to the Pfaffian. Thus
+\begin{equation}
+ \nabla\Pf(X)=Y,\qquad \Delta=-\ad_X\ad_{\nabla\Pf(X)} .
+\end{equation}
+Every \(SO(14)\)-invariant polynomial odd under \(\tau\) is divisible by \(\Pf\).
+On the Cartan it is odd in each coordinate by permutation symmetry, hence divisible by \(\prod x_i\). The quotient is symmetric in the squares and extends by the characteristic polynomial. Its value at \(X\) multiplies the gradient in (2). The odd invariant of lowest degree is therefore unique up to scale.
+
+\vfill
+{\small\textcolor{muted}{This addendum combines the coset construction of \emph{Top--neutrino complementarity and recent M2/M5 results}, Sec.~3, with the character test of \emph{The top quark and the neutrinos through the M2/M5 index}, Eqs.~(11)--(12). Both working notes are dated 14 December 2026.}}
+
+\newpage
+\sect{01}{A mass operator and a restriction}
+
+\subh{The Pfaffian Hessian}
+Write \(\mathcal E=\mathrm{im}\,\Delta^2\) for the off-diagonal 24 in
+\(\R^{12}\oplus\R^2\). Write \(J=\sum_{i\le6}J_i|_{\R^{12}}\).
+A vector \(Z\in\mathcal E\) has upper right block \(B=(v,w)\) and lower left block \(-B^{\mathsf T}\). Equation (1) gives \(\Delta B=JBJ_0\), with \(J_0\) the two-by-two rotation block. Block elimination of the Pfaffian gives
+\[
+ \Pf(X+tZ)=\Pf(J)\Pf(t^2 B^{\mathsf T}J^{-1}B)
+ =-t^2 v^{\mathsf T}Jw=\tfrac12 t^2\langle Z,\Delta Z\rangle .
+\]
+Thus the restricted Hessian has eigenvalues \(+1,-1\), twelve of each. Its singular values on the two exceptions are identical. On the full adjoint, expanding also in the diagonal blocks gives
+\[
+  \operatorname{Hess}_X\Pf=\Delta+X\otimes Y+Y\otimes X ,
+  \qquad (A\otimes B)Z=A\langle B,Z\rangle .
+\]
+The two extra terms come from the variation of the twelve-dimensional Pfaffian times the variation of the last block. They vanish on \(C_++C_-\).
+
+\subh{A sum rule for every invariant potential}
+Let \(F\) be any twice differentiable \(SO(14)\)-invariant function on the real adjoint. The centralizer \(U(6)\times SO(2)\) of \(X\) fixes its gradient, so \(\nabla F(X)=aX+bY\). Differentiating equivariance gives
+\[
+ (\operatorname{Hess}_X F)[A,X]=[A,\nabla F(X)] .
+\]
+On the common 30 take \(A\) in \(\so(12)\), so \([A,Y]=0\). On the 24, take \(A\) with upper right block \(JB\), giving \([A,X]=Z\) and \([A,Y]=\Delta Z\). Both spaces are tangent to the adjoint orbit. Their Hessian eigenvalues therefore satisfy
+\[
+ \lambda_{30}=a,\qquad \lambda_+=a+b,\qquad\lambda_-=a-b,
+ \qquad\boxed{2\lambda_{30}=\lambda_++\lambda_- .}
+\]
+Keeping the 30 and either 12 in the kernel forces the other 12 into it as well. At a stationary point all three vanish. This statement concerns the Hessian of a single adjoint potential with the indicated invariant metric.
+
+\subh{An explicit construction with an independent field}
+Take \(X\) as a dimensionless background of the normalization on p.~1 and \(Z\) as a separate adjoint field. With \(Y=\nabla\Pf(X)\) define
+\[
+ D_\pm Z=\tfrac12[J_\pm,[Y,Z]],\qquad
+ \mathcal B_\pm(Z)=\tfrac M2\langle D_\pm Z,D_\pm Z\rangle .
+\]
+Since \(H,K\) commute, \(D_\pm=\mp(\Delta^2\pm\Delta)/2\) and \(D_\pm^{\mathsf T}D_\pm=P_\pm K^2\).
+Consequently \(\mathcal B_\pm\) has Hessian \(M\) times a rank-twelve orthogonal projector. The reflection exchanges the two forms. On \(C_0\oplus(C_++C_-)\), setting the coupling on \(C_0\) to zero gives kernels \(C_0\oplus C_\mp\) of dimension 84. On the full adjoint alone the kernel has dimension 79.
+
+The coupling is invariant under simultaneous \(SO(14)\) rotations of both fields. Its factorized form is an assumption. A general \(\alpha\Delta^2+\beta\Delta\) has rank twelve only if \(\alpha=\pm\beta\ne0\). The construction supplies a symmetric matrix after complex bilinear extension. A fermionic interpretation still needs a Weyl space and gauge action.
+
+\newpage
+\sect{02}{What the reflection actually measures}
+
+The exceptional projectors are \(E_\pm=(\Delta^2\pm\Delta)/2\).
+They select the two columns of dimension 12 on p.~1. The reflection projectors on the enlarged space are \(Q_\pm=(1\pm S)/2\), with \(S=1_{C_0}\oplus\tau\). Since \(S\Delta S=-\Delta\),
+\begin{equation}
+ Q_\pm\Delta Q_\pm=0,\qquad
+ Q_\pm E_+ Q_\pm= Q_\pm E_- Q_\pm=\tfrac12 Q_\pm\Delta^2 Q_\pm .
+\end{equation}
+This strengthens the dimension check. The two exceptional projectors have identical matrix elements between any two states of the same parity. Their difference acts between opposite parities. It is an isometry between the two parity spaces inside the exceptional 24, since \(\Delta^2=1\) there.
+
+On the enlarged space the exact source traces are
+\[
+ \Tr e^{i\theta\Delta}=72+24\cos\theta,\qquad
+ \Tr S e^{i\theta\Delta}=72 .
+\]
+Indeed \(S\) exchanges the two nonzero eigenspaces of \(\Delta\), so they contribute only off the diagonal in the second trace. Even the whole second function is blind to the sign of the splitting.
+
+\subh{An observable at a maximal defect}
+The maximal \(D_7\) defect in the proposed chiral limit of \ok, Eqs.~(3.67)--(3.69), has the adjoint character at current grade one. Restrict its flavour fugacities to the two circles generated by \(H,K\). The root count gives
+\begin{align}
+ \chi(x,y)&=37+15(x^2+x^{-2})+6(x+x^{-1})(y+y^{-1}),\\
+ (x\partial_x)(y\partial_y)\chi
+ &=\Tr_{\rm ad}\Delta x^H y^K=6(x-x^{-1})(y-y^{-1}).
+\end{align}
+The mixed derivative measures the signed difference with both fugacities retained. At identity it vanishes, while the square of the differential operator gives 24 there. These projectors are exact on the adjoint. Higher current grades have additional weights. The auxiliary \(C_0\) has no derivation from this trace.
+
+\subh{A separate observable in the bulk}
+For the theory without that defect, the same paper gives a \(\tau\)-twined index \(I_\tau\) and the two traces \(I^\pm=(I\pm I_\tau)/2\), Eqs.~(3.62)--(3.63).
+Its M2 formulation uses branes wrapping \(\RP^2\). The poles at
+\(\lambda=\pm s^{-m}\) select opposite signs in the trace. In particular, Eq.~(4.15) uses the sector of parity \((-1)^N\) for \(N\) wrapped M2-branes. Page 4 derives this on a tractable slice. These bulk traces contain no maximal-defect flavour insertion of the form (5).
+
+\subh{The colour test}
+Under the common \(U(6)\times U(1)\), the two real 12s are the underlying real spaces of \(U\otimes L\) and \(U\otimes L^{-1}\), with \(U=\CC^6\) and \(L\) the last line. Every fixed \(SU(3)_c\) in this group acts trivially on \(L\), hence identically on the two 12s up to equivalence. Taking one as a coloured top and the other as six neutral Weyl fields still requires a change of gauge description. This also distinguishes the fundamental of \(U(6)\) from the symmetric sextet of \(SU(3)\) below.
+
+\newpage
+\sect{03}{The two residues on a common slice}
+
+Use \(x=(a,b,0,s)\), \(u=s^{-1}\), with \(u\) the nonzero M5 R-symmetry fugacity, called \(u_2\) in \ok, Sec.~4.3. The third angular weight \(p_3\) vanishes, so both instanton factors in Eq.~(4.13) equal one. Put
+\begin{equation}
+ g=\frac{1-a\,b\,s}{(1-a)(1-b)},\qquad
+ F=\lambda+\frac{\lambda^2 s^2}{1-s^2},\qquad
+ \Xi=\PE[gF]=\sum_{N\ge0}\lambda^N I_N^{\RP^2}.
+\end{equation}
+Here \(\PE[f]=\exp(\sum_{\ell\ge1} f(x^\ell)/\ell)\), raising each fugacity to the indicated power. We work coefficientwise in \(a,b\), starting with \(0<|s|<1\). These algebraic results apply to the proposed indices.
+
+\subh{Exact parity projection}
+Define \(B=\lim_{\lambda\to1}(1-\lambda)\Xi\).
+The \(a,b\)-independent part of \(\Xi\) is
+\begin{equation}
+ Z_0(\lambda)=\frac{1}{1-\lambda}\prod_{k\ge1}\frac{1}{1-\lambda^2s^{2k}} .
+\end{equation}
+For \(\epsilon=\pm1\), cancel the pole at \(\lambda=\epsilon s^{-m}\). The other factor of \(1-\lambda^2s^{2m}\) gives \(1/2\). The normalization at one removes the common infinite tail. This yields
+\begin{align}
+ \frac1B\lim_{\lambda\to\epsilon s^{-m}}(1-\epsilon\lambda s^m)\Xi
+   &=\tfrac12\PE\left[g\left(\epsilon u^m+
+                         \sum_{k=1}^{m-1}u^{2k}\right)\right]
+     =\tfrac12 I_{D_m}(\epsilon).
+\end{align}
+In fact \((u^{2m}-1)s^2/(1-s^2)=1+u^2+\cdots+u^{2m-2}\), and the constant cancels the subtraction from \(\lambda=1\). In (8) \(\epsilon\) is a fugacity, with Adams operation \(\epsilon\mapsto\epsilon^\ell\). Its negative value inserts \(\tau\) on the Pfaffian tower. Finitely many inverted factors are continued as rational functions.
+
+For each fixed monomial in \(a,b\), \(\Xi/Z_0\) is a polynomial in \(\lambda\). On circles \(|\lambda|=|s|^{-L-1/2}\), the first \(L\) quadratic factors in (7) give a bound proportional to \(|s|^{L^2}\), and the remaining product is bounded uniformly. The outer contour therefore vanishes in coefficient extraction. Summing both poles gives
+\begin{equation}
+ \frac{I_N^{\RP^2}}B=1+\sum_{m\ge1}s^{mN}
+ \frac{I_{D_m}(+1)+(-1)^N I_{D_m}(-1)}2 .
+\end{equation}
+This proves the paired-pole formula for (6) on this slice, independently of the generic expansion. For \(m=7\) the sign of the degree-seven term distinguishes \(I\) from \(I_\tau\). At \(a=b=0\) the projected traces obey \(I^- = u^7 I^+\). The odd trace thus starts at a different charge.
+
+\subh{A check in the half-BPS limit}
+For general \(m\), let \(N=2f+\delta\), \(\delta=0,1\). The odd powers of the Pfaffian must contain one unpaired copy. At \(a=b=0\) the projected term and the full sum in (9) reduce to
+\[
+ s^{mN} I_{D_m}^{(-1)^N}
+ =\frac{s^{2fm}}{\prod_{k=1}^m(1-u^{2k})},\qquad
+ \frac{I_N^{\RP^2}}B=\prod_{k=f+1}^\infty(1-s^{2k}) .
+\]
+Inverting the finite denominator and summing gives the product by Euler's identity. Adjacent ranks \(2f\) and \(2f+1\) agree in this limit even though their parity projections differ.
+
+\vfill
+{\small\textcolor{muted}{Index formulas from T. Okazaki, \emph{The 6d (2,0) index from M2-branes}, \href{https://arxiv.org/pdf/2612.01663v1}{arXiv:2612.01663v1}, Eqs.~(3.54)--(3.55), (3.62)--(3.63), (3.67)--(3.69) and (4.11)--(4.15).}}
+
+\newpage
+\sect{04}{The triplet and sextet at fixed M2 number}
+
+Let \(p_i=r z_i\), \(\prod_i z_i=1\), and use \(V=\mathbf3\), \(P=\Sym^2 V=\mathbf6\), \(W=\Lambda^2 V=\bar{\mathbf3}\). We lift \(a,b\) to \(p_1,p_2,p_3\) by symmetry. A symmetric regular series vanishing at \(p_3=0\) is divisible by \(p_1p_2p_3\), so the slice fixes degrees one and two. In particular \(rV,r^2P,r^2W\) restrict to \(a+b,a^2+ab+b^2,ab\). The results are conditional on this regularity for the full indices.
+
+\subh{Wrapped M2 formula}
+Write \(t=s^2\), \(f=\lfloor N/2\rfloor\), \(h=\lceil N/2\rceil\),
+\([d]_t=\sum_{k=0}^{d-1}t^k\). Let \(L_N=\PL I_N^{\RP^2}\), with \(\PL\) the inverse of \(\PE\). Then
+\begin{align}
+ [r]L_N&=[h]_t V,\\
+ [r^2]L_N&=[f]_t(1-t^h)P-s[h]_tW .
+\end{align}
+In particular all triplet powers of \(s\) are even. Dividing by the one-brane answer removes \(V\) at charge zero and \(-sW\) at charge one. It leaves the sextet unchanged. This optional subtraction is immaterial at the charges tested here.
+
+\subh{Derivation}
+By (7), \(H_N=[\lambda^N]Z_0=\prod_{k=1}^{f}(1-t^k)^{-1}\).
+This follows by summing \(t^k/\prod_{j=1}^k(1-t^j)\) for \(0\le k\le f\), a telescoping sum. Denote by \(\langle A\rangle_N\) the coefficient \([\lambda^N](Z_0 A)/H_N\). Set
+\[
+ A_1=\langle F\rangle_N,\quad A_2=\langle F^2\rangle_N,\quad
+ D=\langle F(\lambda^2,t^2)\rangle_N .
+\]
+Here \(F(\lambda,t)=\lambda+\lambda^2t/(1-t)\).
+Since \(g=1+(a+b)+(a^2+ab+b^2)-sab+\cdots\), expansion of (6) gives
+\begin{align}
+ I_N^{\RP^2}/H_N={}&1+rA_1 V+r^2\left[A_1(P-sW)
+       +\tfrac12 A_2 (P+W)+\tfrac12D(P-W)\right]+O(r^3).
+\end{align}
+The second Adams operation sends \(V\) to \(P-W\).
+Using \(\langle\lambda^k\rangle_N=H_{N-k}/H_N\) with negative subscripts zero, one finds
+\begin{align}
+ A_1&=[h]_t,\qquad A_2-D=A_1^2-[h]_{t^2},\notag\\
+ A_1+D-[h]_{t^2}&=[f]_t(1-t^h).
+\end{align}
+For example, \(D=1-t^f+(1-t^f)(1-t^{f-1})t^2/(1-t^2)\).
+Subtracting \(\tfrac12 A_1^2(P+W)+\tfrac12[h]_{t^2}(P-W)\) from the quadratic coefficient proves (11). A negative multiplicity in this logarithm can indicate a relation.
+
+\subh{Equal ranks \(N=m=7\)}
+The coefficient test at the most immediate choice of rank is especially simple. After division by \(I_1^{\RP^2}\), equations (10)--(11) give
+\[
+ [r]\widehat L_7=(s^2+s^4+s^6)V,\qquad
+ [r^2P]\widehat L_7=(1+s^2+s^4)(1-s^8).
+\]
+Here \(\widehat L_7=L_7-L_1\), and \([r^2P]\) extracts the sextet multiplicity. There are nine triplet components. Their exterior cube again has dimension 84 and zero colour triality, since the centre acts by a cube root of unity on every component. The change to type \(D\) does not repair this exterior-power construction.
+
+\newpage
+\sect{05}{The unique charge and its limitation}
+
+For \(D_7\), define \(T(u)=u+u^3+u^5+u^7+u^9+u^{11}\).
+In (8), the exponents of the even trace generators are one below their degrees, while the Pfaffian of degree seven contributes \(u^6\). Thus
+\begin{equation}
+ [r^2W]\PL I_{D_7}= -T(u)-u^6 .
+\end{equation}
+The notation extracts the \(W\) coefficient at degree two. By (10), the only opposite-charge pair of this kind with the wrapped M2 triplets is
+\begin{equation}
+ \boxed{\quad s^6\mathbf3\quad\longleftrightarrow\quad
+            -s^{-6}\overline{\mathbf3}\quad (N\ge7).\quad}
+\end{equation}
+The minus sign in (15) and the odd \(\tau\)-parity have different origins. More generally, odd \(m\) gives the unique grade \(m-1\), while even \(m\) gives none. This mechanism distinguishes odd rank and does not single out seven.
+
+\subh{A conditional Majorana contraction}
+Two copies of \(s^{-6}W\) require \(s^{12}P\) to make a singlet of \(SU(3)\times U(1)_s\). From (11), its coefficient is
+\begin{center}\small
+\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Wrapped M2 number \(N\) & \(1\)--\(6\) & \(7\)--\(12\) & \(13\) & \(14\) and above\\
+\midrule
+\([r^2s^{12}P]L_N\) & 0 & \(-1\) & 0 & 1\\
+\bottomrule
+\end{tabular*}
+\end{center}
+The first positive term occurs at \(N=14\). If the Pfaffian contribution is also required in the odd trace in (9), the first eligible \(N\) is 15. This is a joint test on coefficients with the classical factor \(s^{7N}\) stripped off. It gives no mixed vertex. The original central \(U(3)\) weight \(r^6\) of the contraction also remains uncompensated.
+
+\subh{Absolute and relative charges}
+In the odd trace itself, \([r^2u^6 W]I^-=-1\). To compare excitations above each sector's own lowest term, form \(\PL I^+\) and \(\PL(I^-/u^7)\) instead. Direct projection gives
+\begin{equation}
+ [r^2 W]\PL I^+=-T(u)-u^{13},\qquad
+ [r^2 W]\PL(I^-/u^7)=-T(u)-u^{-1}.
+\end{equation}
+Indeed, an odd \(W\) letter of weight \(-u^6\) must be accompanied by an odd number of Pfaffian scalars \(u^7\) in the even trace and an even number in the odd trace. The common geometric series cancels when dividing by the degree-zero part. The degree-one Pfaffian terms after normalization are \(u^{14}V\) and \(V\), whose symmetric squares contribute only to \(P\).
+Both lists in (16) now contain only odd powers. The matching in (15) belongs to the absolute grading. It cannot be read as an identification of elementary excitations within a fixed parity sector.
+
+\subh{What can be combined}
+Equation (2) uses a degree-six covariant of the Pfaffian. Equation (15) uses the degree-seven Pfaffian multiplet and its degree-two angular term. These are two occurrences of the same invariant. Identifying the maximal-defect flavour action with the bulk angular action is an extra physical assumption. The background and the coupling on p.~2 remain independent inputs.
+
+\vfill
+{\small\textcolor{muted}{The accompanying scripts check all \(91^2\) Pfaffian Hessian entries and both projectors, expand the wrapped product through \(N=18\) and \(s^{36}\), and project both parities for \(4\le m\le9\).}}
+\end{document}
