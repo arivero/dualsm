@@ -40,7 +40,7 @@ The two induced terms are among them.
 An electric baryon maps to $C_5$ times the complementary pair of magnetic doublets, as in the issue. The massive magnetic doublets are $q_u,q_d$ (from $h_2$), $q_c,q_b$ (from $h_1$) and $\tilde q_c,\tilde q_b$ (from $\tilde h$). Up to signs and normalisations the degree-eight terms become
 
 $$
-\mathcal M_{sb}\,C_5^2\sum_{j=u,d,s}c_j\,y_j\,(\tilde q_c\cdot\tilde q_j),
+\mathcal M_{sb}\ C_5^2\sum_{j=u,d,s}c_j\ y_j\ (\tilde q_c\cdot\tilde q_j),
 $$
 
 with three independent coefficients. The flavour charges make the structure diagonal in $j$. Each of the 15 light-field operators of degrees 8, 9 and 12 contains at least two fields from the massive set $\lbrace q_u,q_d,q_c,q_b,\tilde q_c,\tilde q_b,\mathcal M_{sb}\rbrace$. The script checks this for every operator. None of them changes the light superpotential at leading order around a vacuum where the massive fields vanish.
