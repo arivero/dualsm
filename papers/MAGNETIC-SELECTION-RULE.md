@@ -14,29 +14,35 @@ Enumerate all gauge-invariant monomials of singlets (degree one), mesons (two) a
 
 ## 2. The first higher operators
 
-At degree five the rule allows 48 monomials. They are 42 of the form $X\mathcal M\mathcal M'$, four $\mathcal M\widetilde B$ and two $XX'\widetilde B$. Degree six adds two $X\mathcal M_{sb}\widetilde B$ and four $Y\mathcal M\widetilde B$. Each contains a field of a massive $X$–$\mathcal M$ pair. At tree level, eliminating a pair with mass $m_{ij}$ gives $W_{\rm eff}\supset -J_{ij}K_{ij}/m_{ij}$. Here $J$ multiplies the meson and $K$ the singlet linearly, with no other massive field. Through degree six only $ij=cu$ and $dd$ have both:
+At degree five the rule allows 48 monomials. They are 42 of the form $X\mathcal M\mathcal M'$, four $\mathcal M\widetilde B$ and two $XX'\widetilde B$. Degree six adds two $X\mathcal M_{sb}\widetilde B$ and four $Y\mathcal M\widetilde B$. Each contains a field of a massive $(X,\mathcal M)$ pair. At tree level, eliminating a pair with mass $m_{ij}$ gives $W_{\rm eff}\supset -J_{ij}K_{ij}/m_{ij}$. Here $J$ multiplies the meson and $K$ the singlet linearly, with no other massive field. Through degree six only $ij=cu$ and $dd$ have both:
+
 $$
 \mathcal M_{cu}\widetilde B_{usb},\ X_{cu}\mathcal M_{sb}\widetilde B_{cdb}
 \ \longrightarrow\ \mathcal M_{sb}\widetilde B_{usb}\widetilde B_{cdb},\qquad
 \mathcal M_{dd}\widetilde B_{udb},\ X_{dd}\mathcal M_{sb}\widetilde B_{csb}
 \ \longrightarrow\ \mathcal M_{sb}\widetilde B_{udb}\widetilde B_{csb}.
 $$
+
 The lowest induced degree is therefore eight. Higher $J$ or $K$ terms only produce higher degrees.
 
 Restrict to the fields that survive this elimination: $Y_j$, the four active mesons and all baryons. Through degree twelve the allowed monomials beyond the texture occur only at degrees 8 (three), 9 (four) and 12 (eight). The three of degree eight are
+
 $$
 \mathcal M_{sb}\widetilde B_{ucb}\widetilde B_{dsb},\qquad
 \mathcal M_{sb}\widetilde B_{udb}\widetilde B_{csb},\qquad
 \mathcal M_{sb}\widetilde B_{usb}\widetilde B_{cdb}.
 $$
+
 The two induced terms are among them.
 
 ## 3. Magnetic images
 
 An electric baryon maps to $C_5$ times the complementary pair of magnetic doublets, as in the issue. The massive magnetic doublets are $q_u,q_d$ (from $h_2$), $q_c,q_b$ (from $h_1$) and $\tilde q_c,\tilde q_b$ (from $\tilde h$). Up to signs and normalisations the degree-eight terms become
+
 $$
 \mathcal M_{sb}\,C_5^2\sum_{j=u,d,s}c_j\,y_j\,(\tilde q_c\cdot\tilde q_j),
 $$
+
 with three independent coefficients. The flavour charges make the structure diagonal in $j$. Each of the 15 light-field operators of degrees 8, 9 and 12 contains at least two fields from the massive set $\lbrace q_u,q_d,q_c,q_b,\tilde q_c,\tilde q_b,\mathcal M_{sb}\rbrace$. The script checks this for every operator. None of them changes the light superpotential at leading order around a vacuum where the massive fields vanish.
 
 The first light-field effect comes from combining the degree-eight terms with $\mathcal M_{sb}q_s\cdot\tilde q_b/\mu$ and eliminating the pair $\tilde q_c,\tilde q_b$. It is a correction $\propto\mathcal M_{sb}^2\sum_jc_jx_jy_j$ to the spectator mass. It is quadratic in $\mathcal M_{sb}$. It leaves $\mathcal M_{sb}=0$ stationary while the corrected spectator mass stays nonzero. Because the $c_j$ are independent, this combination is not proportional to the quantum constraint.
