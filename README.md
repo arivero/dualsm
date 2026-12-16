@@ -12,6 +12,7 @@ The [papers](papers/index.md) and [lectures](lectures/index.md) test proposed re
 |---|---|
 | Electric gauge spinor | Its Goldstino residue measures a derivative of the vacuum energy. The four-doublet calculation needs a dimensionful meson normalization. The strong Kähler metric remains open. |
 | Charged pion decay | For a distinct massless Goldstino with one unsuppressed partner coupling, even the total pion width requires a breaking scale above 192 GeV. A suppressed projection or a lifted state needs separate matching. |
+| [Selection rule of issue 21](papers/MAGNETIC-SELECTION-RULE.md) · [Enumeration](scripts/magnetic_selection_rule.py) | The anomaly sums and the 28 allowed terms through degree four are confirmed. The first further operators appear at degree five. Through degree twelve none changes the light superpotential at tree level. This is support; the singlets, the heavy-top step and the Kähler metric remain open. Unreviewed. |
 
 ## The top quark and the neutrinos in the M2/M5 index
 
