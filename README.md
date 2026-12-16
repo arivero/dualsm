@@ -4,6 +4,15 @@
 
 The [papers](papers/index.md) and [lectures](lectures/index.md) test proposed relations among gauge duality, flavour masses and generation number. Extending supersymmetric duality to nonsupersymmetric QCD is conjectural.
 
+## Can a hadronic breaking sector produce a light lepton?
+
+[The gauge source and Goldstino response](papers/GOLDSTINO-RESPONSE.md) · [PDF](papers/GOLDSTINO-RESPONSE.pdf) · [Exact checks](scripts/goldstino_response.py) · [Four doublets](https://github.com/arivero/dualsm/issues/21) · [Weak sources](https://github.com/arivero/dualsm/issues/22)
+
+| Result | Scope |
+|---|---|
+| Electric gauge spinor | Its Goldstino residue measures a derivative of the vacuum energy. The four-doublet calculation needs a dimensionful meson normalization. The strong Kähler metric remains open. |
+| Charged pion decay | For a distinct massless Goldstino with one unsuppressed partner coupling, even the total pion width requires a breaking scale above 192 GeV. A suppressed projection or a lifted state needs separate matching. |
+
 ## The top quark and the neutrinos in the M2/M5 index
 
 [Notes and reproducible calculations](papers/top-neutrino-m2-m5/README.md) · [Finite-rank characters](papers/top-neutrino-m2-m5/characters/Top_neutrino_M2_M5.pdf) · [The D₇ reflection and the Pfaffian](papers/top-neutrino-m2-m5/pfaffian/D7_Pfaffian.pdf)
