@@ -53,6 +53,15 @@ Diquarks and mesons can cancel fermion loops when the couplings follow from the 
 | One Yukawa direction | The zero-momentum determinant relation is known. A compression inequality controls the finite one-loop triangle even with signed mass derivatives and arbitrarily many finite mediators. Exact local pairing gives 1.453–1.521 times the top-only gluon amplitude at the Higgs mass. |
 | Another independent interaction | A fitted three-state model hides that excess. Under the coupling assumptions of §§6–7, matching requires an additional mass below 1.275 TeV and changes the low-energy two-Higgs term. Whether an observed confined sector realizes either set of vertices remains open. |
 
+## How strongly does a heavy threshold move the nucleon mass?
+
+[Response of the QCD scale to coloured thresholds](papers/THRESHOLD-RESPONSE.md) · [PDF](papers/THRESHOLD-RESPONSE.pdf) · [Calculation](scripts/threshold_response.py) · [Baryon ratios in PionGap](https://github.com/arivero/piongap/issues/12)
+
+| Result | Evidence and status |
+|---|---|
+| Exponents of the nucleon mass | At fixed high-scale coupling the mass varies as $M_S^{0.39}\mu_A^{0.27}$ for superpartners at $M_S$ and an independent adjoint mass $\mu_A$. The derivative formula is textbook decoupling. The two-loop numbers for this parent are new here and unreviewed. |
+| What separates the candidates | The derivative with respect to $\mu_A$ is zero for a Dirac gluino. The ratios of the responses of nucleon, lambda and sigma are the same for every coloured threshold. Ratios of light quark masses do not respond. |
+
 ## Which cancellations survive if strings bind the pairs?
 
 [Measured endpoints and a complete shifted tower](papers/STRING-THRESHOLDS.md) · [PDF](papers/STRING-THRESHOLDS.pdf) · [Calculation](scripts/string_thresholds.py) · [Projected open strings in PhysRes2](https://github.com/arivero/physres2/blob/0152f651636e43c49c7916fd9791ad55171d6844/results/string-endpoints/README.md)
