@@ -59,8 +59,8 @@ Diquarks and mesons can cancel fermion loops when the couplings follow from the 
 
 | Result | Evidence and status |
 |---|---|
-| Exponents of the nucleon mass | At fixed high-scale coupling the mass varies as $M_S^{0.39}\mu_A^{0.27}$ for superpartners at $M_S$ and an independent adjoint mass $\mu_A$. The derivative formula is textbook decoupling. The two-loop numbers for this parent are new here and unreviewed. |
-| What separates the candidates | The derivative with respect to $\mu_A$ is zero for a Dirac gluino. The ratios of the responses of nucleon, lambda and sigma are the same for every coloured threshold. Ratios of light quark masses do not respond. |
+| Exponents of the nucleon mass | At fixed high-scale coupling the mass varies as $M_S^{0.39}\mu_A^{0.27}$ for superpartners at $M_S$ and an independent adjoint mass $\mu_A$. The derivative formula is textbook decoupling. The two-loop numbers for this parent are new here and checked by a second model. |
+| What separates the candidates | The derivative with respect to $\mu_A$ is zero for a Dirac gluino. At fixed invariant quark masses the ratios of the responses of nucleon, lambda and sigma are the same for every coloured threshold. The ratio $m_s/m_d$ does not respond. |
 
 ## Can a low-energy response count the supersymmetries above colour breaking?
 

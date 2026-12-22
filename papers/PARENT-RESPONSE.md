@@ -7,13 +7,13 @@
 Two theories with a fourth colour, broken at a scale $v$, lead to the same three-colour theory with a baryon and a lepton coordinate. One has a single supersymmetry above $v$, the other has two. They were built in YM-Gap, [*Can one supercharge remove three quarks and create a lepton?*](https://github.com/arivero/ym-gap/blob/5152442cad49de59240b4810a3a68ae34c0f3690/notes/fourth-color.md). A product of chiral fields responds to $v$ with logarithmic slope $-2$ in the first and $0$ in the second. We ask what remains of this difference in normalized quantities.
 
 * **The whole difference survives in one exactly normalized quantity.** It is the central charge $T$ of the domain walls between the three vacua. $T\propto v^{-2/3}$ with one supersymmetry, and $T$ is independent of $v$ with two. The baryon and lepton sources do not enter.
-* **Masses.** With light quarks every three-colour mass varies as $M_V^{\thinspace a}$, where $M_V$ is the mass of the heavy vector. Here $a=-\frac13-0.31\thinspace\alpha/\pi$ with one supersymmetry and $a=0$ with two. A doubling of $v$ lowers the masses by a fifth in the first case only.
+* **Masses.** With light quarks every three-colour mass varies as $M_V^{\thinspace a}$, where $M_V$ is the mass of the heavy vector. Here $a=-\frac13-0.31\thinspace\alpha/\pi$ with one supersymmetry, for a small coupling of the singlet that fixes $v$, and $a=0$ with two. A doubling of $v$ lowers the masses by a fifth in the first case only.
 * **The lepton pole is free.** Its residue contains one entry of the Kähler metric that the chiral product does not fix.
 * **Counting.** Each supersymmetry needs its own fermion in the adjoint representation. The heavy vectors come in multiplets of $8$ states with one supersymmetry and $16$ with two.
 * **Finite adjoint mass.** The chiral product is $\Lambda_3^6$ with a shifted strange mass, exactly and on all twelve vacua. Its slope in $v$ stays zero.
 * **The crossed reaction** leaves a neutral mixing below $3\times10^{-33}$ GeV from the shared scalar. It gives no baryon mass.
 
-The note is unreviewed.
+A review by Claude Fable 5.2 on the same day confirmed the formulas (1), (2) and (4) and the proposition, and added the singlet coupling to (3). There is no external review.
 
 ## 1. The chiral product has no pole
 
@@ -42,7 +42,7 @@ $$
  \left(\frac{T}{6\sqrt3}\right)^3=\left|m_um_dm_s\thinspace\mathcal I\right| .                                        \tag{2}
 $$
 
-$T$ is the energy per area of a saturated wall and a lower bound for every other one. The normalization is fixed by the energy-momentum tensor. The right side of (2) contains neither $h$ nor $y$ nor any kinetic term of the singlets. At fixed ultraviolet sources the slope of $T^3$ is the slope of $\mathcal I$.
+$T$ is the energy per area of a saturated wall and a lower bound for every other one. Its use as an observable assumes that saturated walls exist at the masses considered. The normalization is fixed by the energy-momentum tensor. The right side of (2) contains neither $h$ nor $y$ nor any kinetic term of the singlets. At fixed ultraviolet sources the slope of $T^3$ is the slope of $\mathcal I$.
 
 This also removes an ambiguity of the original test. If one heavy sextet of mass $M_6$ produces both couplings, then $hy\propto v^2/M_6^2$, and the undivided product $\langle\mathfrak BN_u\rangle$ is independent of $v$ in the theory with one supersymmetry as well. $T$ keeps its slope $-2/3$.
 
@@ -63,16 +63,16 @@ The matching with two supersymmetries is the one of [Argyres, Plesser and Seiber
 The slope of a mass at fixed canonical coupling in the ultraviolet follows from [the threshold formula](THRESHOLD-RESPONSE.md#1-the-response-of-the-low-energy-scale). A constant in the matching drops out at two loops. With the [exact beta functions](https://doi.org/10.1016/0550-3213(83)90338-3) and $\alpha$ at the scale $M_V$,
 
 $$
- a=\frac{\partial\log\Lambda_3}{\partial\log M_V}=1-\frac43\left(1+\frac{11}{48}\thinspace\frac{\alpha}{\pi}\right)+\dots=-\frac13-0.31\thinspace\frac\alpha\pi+\dots               \tag{3}
+ a=\frac{\partial\log\Lambda_3}{\partial\log M_V}=1-\frac43\left(1+\frac{11}{48}\thinspace\frac{\alpha}{\pi}+\frac{\lambda_Z^2}{64\pi^2}\right)+\dots=-\frac13-0.31\thinspace\frac\alpha\pi-\frac{\lambda_Z^2}{48\pi^2}+\dots               \tag{3}
 $$
 
-for one supersymmetry. With two supersymmetries and $M_V\gg\mu_A$ the beta function is exact at one loop, both coefficients are $3$, and $a=0$ up to terms of order $\mu_A^2/M_V^2$. A mass $M_H$ of the three-colour theory varies as
+for one supersymmetry. Here $\lambda_Z$ is the coupling of the singlet in $Z(H\bar H-v^2)$, which raises the anomalous dimension of $H$. The derivative is taken with respect to the physical mass $M_V$. The slope $-\frac23$ of $T$ refers to the holomorphic $v$ and is exact. In that variable the slope of the canonical scale is $-\frac13+\frac7{144}\frac\alpha\pi$ at $\lambda_Z=0$. With two supersymmetries and $M_V\gg\mu_A$ the beta function is exact at one loop, both coefficients are $3$, and $a=0$ up to terms of order $\mu_A^2/M_V^2$. A mass $M_H$ of the three-colour theory varies as
 
 $$
  \frac{\partial\log M_H}{\partial\log M_V}=a\thinspace(1-s_H),
 $$
 
-with $s_H$ the fraction due to the quark masses. The two parents are separated as long as $\alpha(M_V)/\pi$ is small against one. **This is the calibrated prediction:** measure one light mass or $T$ at one value of $M_V$. The value at another $M_V$ is then fixed in both theories, with no reference to the lepton.
+with $s_H$ the fraction due to the quark masses. The two parents are separated as long as $\alpha(M_V)/\pi$ and $\lambda_Z^2/16\pi^2$ are small against one. **This is the calibrated prediction:** measure one light mass or $T$ at one value of $M_V$. The value at another $M_V$ is then fixed in both theories, with no reference to the lepton.
 
 ## 5. A finite adjoint mass
 
@@ -102,7 +102,7 @@ The valley of constant energy that the YM-Gap note finds at large fields has an 
 
 The momentum is linear in the electric field, so adding it to $H$ does not change the argument. The statement therefore applies to one spin component of each supersymmetry of the continuum theory.
 
-The rank of the matrix of independent supercurrents on gluonic probes is therefore at most the number of adjoint fermions lighter than the probe. The first parent has one. The second has two, and the divergence of its second current is proportional to $\mu_A$.
+The number of exact supercharges is therefore at most the number of canonical adjoint fermions. For an emergent symmetry the bound applies to the effective theory at the scale of the probe. The first parent has one. The second has two, and the divergence of its second current is proportional to $\mu_A$.
 
 **The heavy vectors.** Seven generators are broken. With one supersymmetry each massive vector has $8$ states. With two, seven hypermultiplets are eaten, $20-13=7$, and each vector has $16$ states: spin one, five scalars and four spinors. An eight-state block with two supersymmetries needs a central charge equal to its mass. This charge vanishes here, since the adjoint expectation value and the active masses are zero. With $\mu_A\neq0$ the sixteen states split into $8+4+4$, with relative distances of order $\mu_A/M_V$. Two independent spinor sources at the mass of the vector then give a matrix of residues of rank two in one case and one in the other.
 

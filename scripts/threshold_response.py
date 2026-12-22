@@ -81,3 +81,23 @@ print("X_Lambda/X_N = %.4f, X_Sigma/X_N = %.4f" % (D["Lambda"][1] / D["N"][1], D
 for b in ("Lambda", "Sigma"):
     print("d log(M_%s/M_N) / d log Lambda_3 = %+.4f" % (b, D[b][1] / D[b][0] - D["N"][1] / D["N"][0]))
 print("d log(M_pi^2/M_N^2) / d log Lambda_3 = %+.3f" % (1 - 2 * D["N"][1] / D["N"][0]))
+
+# three loops with the two-loop decoupling constant 11/72
+const = np.prod([1 + F(11, 72) * (4 * x) ** 2 for x in (xt, xb, xc)])
+print("three loops with the decoupling constant: %.4f" % (chain(3) * float(const)))
+assert abs(chain(3) * float(const) - 0.722) < 1e-3
+
+
+# fixed ultraviolet masses: the light masses rescale with z, gamma = d log m / d log mu = -8 x in QCD, -16 x / 3 in supersymmetric QCD
+def ratios(z_over_a):
+    full = {k: v[1] + z_over_a * (v[0] - v[1]) for k, v in D.items()}
+    return full["Lambda"] / full["N"], full["Sigma"] / full["N"]
+
+
+x_s = run(xt, M["t"], 1e3, 6)
+a_6 = 1 - beta(SQCD6, x_s, 1) / beta(qcd(6), x_s, 1)
+z_s = -16 * x_s / 3 + 8 * x_s * (1 - a_6)
+for name, q in (("charm", -8 * xc), ("bottom", -8 * xb), ("superpartners at 1 TeV", z_s / rows[0][2])):
+    print("fixed ultraviolet masses, %s: z/a = %+.3f, ratios %.3f %.3f" % (name, q, *ratios(q)))
+assert np.allclose(ratios(-8 * xc), (1.060, 1.053), atol=1e-3) and np.allclose(ratios(z_s / rows[0][2]), (1.085, 1.092), atol=1e-3)
+print("all assertions hold")
