@@ -53,6 +53,15 @@ Diquarks and mesons can cancel fermion loops when the couplings follow from the 
 | One Yukawa direction | The zero-momentum determinant relation is known. A compression inequality controls the finite one-loop triangle even with signed mass derivatives and arbitrarily many finite mediators. Exact local pairing gives 1.453–1.521 times the top-only gluon amplitude at the Higgs mass. |
 | Another independent interaction | A fitted three-state model hides that excess. Under the coupling assumptions of §§6–7, matching requires an additional mass below 1.275 TeV and changes the low-energy two-Higgs term. Whether an observed confined sector realizes either set of vertices remains open. |
 
+## Can binding remove the weak strength of charge-4/3 pairs?
+
+[Charge-four-thirds strength](papers/CHARGE-FOUR-THIRDS-STRENGTH.md) · [PDF](papers/CHARGE-FOUR-THIRDS-STRENGTH.pdf) · [Checks](scripts/pair_strengths.py) · [The pairing table](papers/PORTER-WEAK-PAIRS.md)
+
+| Result | Evidence and status |
+|---|---|
+| A sum rule without parameters | For a pair of definite parity the weak lowering minus raising strength is one per charge-4/3 pair, half to each parity. The additive ratio 4:3:5 is 6:3:6 minus the share of the top. Current algebra, new in this use to our knowledge and checked by a second model. |
+| Which binding is excluded | A force that conserves parity cannot leave weak-singlet pairs alone at low energy, since it keeps their left-handed mirrors. Chiral binding remains as a candidate. |
+
 ## Can one current act on both a gluon and a lepton?
 
 [Can one current complete the Ward identities of a gluon and a lepton?](papers/ONE-CURRENT-TWO-PROBES.md) · [PDF](papers/ONE-CURRENT-TWO-PROBES.pdf) · [Checks](scripts/one_current_two_probes.py) · [The two parents](papers/PARENT-RESPONSE.md)
