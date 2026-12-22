@@ -53,6 +53,43 @@ Diquarks and mesons can cancel fermion loops when the couplings follow from the 
 | One Yukawa direction | The zero-momentum determinant relation is known. A compression inequality controls the finite one-loop triangle even with signed mass derivatives and arbitrarily many finite mediators. Exact local pairing gives 1.453–1.521 times the top-only gluon amplitude at the Higgs mass. |
 | Another independent interaction | A fitted three-state model hides that excess. Under the coupling assumptions of §§6–7, matching requires an additional mass below 1.275 TeV and changes the low-energy two-Higgs term. Whether an observed confined sector realizes either set of vertices remains open. |
 
+## What does a confined top change in the gluon amplitude?
+
+[The gluon amplitude of a confined top sector](papers/COMPOSITE-TOP-GLUON.md) · [PDF](papers/COMPOSITE-TOP-GLUON.pdf) · [Checks](scripts/composite_top_gluon.py)
+
+| Result | Evidence and status |
+|---|---|
+| Binding does not help | In the supersymmetric limit an anomaly of the constituents fixes the amplitude at 3/2 of the top value. The tool is textbook, the application is new here to our knowledge. |
+| One relation for two tests | In confining $SU(2)$ with six doublets the soft masses of the two top partners and of the Higgs add up to a loop term. An amplitude within ten percent needs partners near 340 GeV. The sum rule is known. Its use here is new to our knowledge and checked by a second model. |
+
+## Does the sign of the weak response survive confinement?
+
+[The sign of the weak T parameter with a binding force](papers/WEAK-T-COMPOSITE.md) · [PDF](papers/WEAK-T-COMPOSITE.pdf) · [Checks](scripts/weak_t_composite.py)
+
+| Result | Evidence and status |
+|---|---|
+| An exact sign | If the neutral weak current of the new sector is conserved and $T$ is finite without a counterterm, $T$ is positive for every binding force. New here to our knowledge and checked by a second model. |
+| Where it fails | A mass term that pairs a scalar doublet with its own conjugate can make $T$ negative. |
+| Octet sector | The sign of its one-loop bound survives a strong correction of the size known for top and bottom. The correction of this sector is not computed. |
+
+## Which potential selects the octet norm of the lepton masses?
+
+[What fixes the singlet and octet couplings of the nonet?](papers/NONET-COUPLINGS.md) · [PDF](papers/NONET-COUPLINGS.pdf) · [Checks](scripts/nonet_couplings.py)
+
+| Result | Evidence and status |
+|---|---|
+| One adjoint is excluded | The exchange that produces the cubic term also produces a quartic one, larger than the charged leptons allow by four orders of magnitude. Elementary, new here to our knowledge and checked by a second model. |
+| What stays possible | A nonet that is elementary at low energy, with every higher single-trace term suppressed. |
+
+## Can supersymmetry breaking give a baryon its mass?
+
+[The baryon mass from a gaugino mass and the splitting of its partners](papers/BARYON-MASS-RELATION.md) · [PDF](papers/BARYON-MASS-RELATION.pdf) · [Checks](scripts/baryon_mass_relation.py) · [Protected odd states with six colours](https://github.com/arivero/chatpublic/blob/main/discussions/2026-10-11-quark-antiquark-open-string/blackboard/029_protected_odd_state.md)
+
+| Result | Evidence and status |
+|---|---|
+| Two relations | For three colours and three flavours with small soft terms the baryon and meson multiplets obey two mass relations free of the unknown Kähler function. The tools are known. The relations are new here to our knowledge and checked by a second model. |
+| Order of the masses | With a dominant squark mass, stability of the vacuum puts the baryon spinor below the octet spinors. |
+
 ## How strongly does a heavy threshold move the nucleon mass?
 
 [Response of the QCD scale to coloured thresholds](papers/THRESHOLD-RESPONSE.md) · [PDF](papers/THRESHOLD-RESPONSE.pdf) · [Calculation](scripts/threshold_response.py) · [Baryon ratios in PionGap](https://github.com/arivero/piongap/issues/12)
