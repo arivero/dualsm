@@ -53,6 +53,15 @@ Diquarks and mesons can cancel fermion loops when the couplings follow from the 
 | One Yukawa direction | The zero-momentum determinant relation is known. A compression inequality controls the finite one-loop triangle even with signed mass derivatives and arbitrarily many finite mediators. Exact local pairing gives 1.453–1.521 times the top-only gluon amplitude at the Higgs mass. |
 | Another independent interaction | A fitted three-state model hides that excess. Under the coupling assumptions of §§6–7, matching requires an additional mass below 1.275 TeV and changes the low-energy two-Higgs term. Whether an observed confined sector realizes either set of vertices remains open. |
 
+## Can a second fit reverse the order of the lepton dipoles?
+
+[The order of three radiative dipoles](papers/DIPOLE-ORDER.md) · [PDF](papers/DIPOLE-ORDER.pdf) · [Checks](scripts/dipole_order.py) · [The reconstruction it continues](papers/RADIATIVE-DIPOLE.md)
+
+| Result | Evidence and status |
+|---|---|
+| The order is protected | In the three-copy loop the ratio of dipole and squared mass depends on the neutral mass and the charged spectrum only. If the spectra obey three inequalities, the order holds for every common neutral mass. Elementary, new here to our knowledge and checked by a second model. |
+| Softly broken permutation symmetry | It respects the inequalities and predicts a line test for the three charged spectra at leading logarithm. Photon corrections act in the same direction. A reversal needs different neutral masses in the copies. |
+
 ## Which supercharge can survive partial breaking?
 
 [Charge conservation and the partial breaking of two supersymmetries](papers/PARTIAL-BREAKING.md) · [PDF](papers/PARTIAL-BREAKING.pdf) · [Checks](scripts/partial_breaking.py)
