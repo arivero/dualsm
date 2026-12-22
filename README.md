@@ -53,6 +53,15 @@ Diquarks and mesons can cancel fermion loops when the couplings follow from the 
 | One Yukawa direction | The zero-momentum determinant relation is known. A compression inequality controls the finite one-loop triangle even with signed mass derivatives and arbitrarily many finite mediators. Exact local pairing gives 1.453–1.521 times the top-only gluon amplitude at the Higgs mass. |
 | Another independent interaction | A fitted three-state model hides that excess. Under the coupling assumptions of §§6–7, matching requires an additional mass below 1.275 TeV and changes the low-energy two-Higgs term. Whether an observed confined sector realizes either set of vertices remains open. |
 
+## Which supercharge can survive partial breaking?
+
+[Charge conservation and the partial breaking of two supersymmetries](papers/PARTIAL-BREAKING.md) · [PDF](papers/PARTIAL-BREAKING.pdf) · [Checks](scripts/partial_breaking.py)
+
+| Result | Evidence and status |
+|---|---|
+| A charge theorem | If an unbroken charge distinguishes the two supercharges and the abelian vectors are neutral, Fayet–Iliopoulos terms break both supercharges equally or none. Elementary, new here to our knowledge and checked by a second model. |
+| The two candidate pairs | The isospin doublet needs a pair of massless charged vectors and exists only at vanishing electromagnetic coupling. The neutral pair needs a source with $\Delta B=\Delta L=1$. |
+
 ## What does a confined top change in the gluon amplitude?
 
 [The gluon amplitude of a confined top sector](papers/COMPOSITE-TOP-GLUON.md) · [PDF](papers/COMPOSITE-TOP-GLUON.pdf) · [Checks](scripts/composite_top_gluon.py)
