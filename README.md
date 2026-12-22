@@ -53,6 +53,15 @@ Diquarks and mesons can cancel fermion loops when the couplings follow from the 
 | One Yukawa direction | The zero-momentum determinant relation is known. A compression inequality controls the finite one-loop triangle even with signed mass derivatives and arbitrarily many finite mediators. Exact local pairing gives 1.453–1.521 times the top-only gluon amplitude at the Higgs mass. |
 | Another independent interaction | A fitted three-state model hides that excess. Under the coupling assumptions of §§6–7, matching requires an additional mass below 1.275 TeV and changes the low-energy two-Higgs term. Whether an observed confined sector realizes either set of vertices remains open. |
 
+## Can one current act on both a gluon and a lepton?
+
+[Can one current complete the Ward identities of a gluon and a lepton?](papers/ONE-CURRENT-TWO-PROBES.md) · [PDF](papers/ONE-CURRENT-TWO-PROBES.pdf) · [Checks](scripts/one_current_two_probes.py) · [The two parents](papers/PARENT-RESPONSE.md)
+
+| Result | Evidence and status |
+|---|---|
+| Omitted channels in closed form | With soft masses the strength of one supercurrent splits into the gluino and a gluon–gluino pair on the gluon, and into the scalar partner and a blocked pair on the lepton. Both sums are fixed by the translation of the probe. Vanishing gauge coupling, one supersymmetry. Elementary and checked by a second model. |
+| A test for candidate charges | A charge built from matter fields and links contributes nothing to a gluon probe. The meson-to-lepton transition remains open. |
+
 ## Can a second fit reverse the order of the lepton dipoles?
 
 [The order of three radiative dipoles](papers/DIPOLE-ORDER.md) · [PDF](papers/DIPOLE-ORDER.pdf) · [Checks](scripts/dipole_order.py) · [The reconstruction it continues](papers/RADIATIVE-DIPOLE.md)
