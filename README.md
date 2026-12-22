@@ -62,6 +62,15 @@ Diquarks and mesons can cancel fermion loops when the couplings follow from the 
 | Exponents of the nucleon mass | At fixed high-scale coupling the mass varies as $M_S^{0.39}\mu_A^{0.27}$ for superpartners at $M_S$ and an independent adjoint mass $\mu_A$. The derivative formula is textbook decoupling. The two-loop numbers for this parent are new here and unreviewed. |
 | What separates the candidates | The derivative with respect to $\mu_A$ is zero for a Dirac gluino. The ratios of the responses of nucleon, lambda and sigma are the same for every coloured threshold. Ratios of light quark masses do not respond. |
 
+## Can a low-energy response count the supersymmetries above colour breaking?
+
+[Two parents with a fourth colour, compared](papers/PARENT-RESPONSE.md) · [PDF](papers/PARENT-RESPONSE.pdf) · [Checks](scripts/parent_response.py) · [The two constructions in YM-Gap](https://github.com/arivero/ym-gap/blob/main/notes/fourth-color.md)
+
+| Result | Evidence and status |
+|---|---|
+| An exactly normalized test | The central charge of the domain walls varies as $v^{-2/3}$ with one supersymmetry above the breaking scale and is constant with two. Light masses vary as $M_V^{-1/3}$ or stay fixed. The matching is known. Its use as a test is new here to our knowledge and unreviewed. |
+| What stays free | The residue of a lepton pole contains one entry of the Kähler metric that the protected product does not fix. Each exact supersymmetry needs its own adjoint fermion. |
+
 ## Which cancellations survive if strings bind the pairs?
 
 [Measured endpoints and a complete shifted tower](papers/STRING-THRESHOLDS.md) · [PDF](papers/STRING-THRESHOLDS.pdf) · [Calculation](scripts/string_thresholds.py) · [Projected open strings in PhysRes2](https://github.com/arivero/physres2/blob/0152f651636e43c49c7916fd9791ad55171d6844/results/string-endpoints/README.md)
