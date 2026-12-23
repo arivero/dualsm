@@ -102,4 +102,4 @@ A lattice calculation with a static source can use (1) to normalize its currents
 
 **Exit:** narrowed. Binding that conserves parity cannot produce $3:0:3$ among light states, since it keeps the mirror states. The next candidate is chiral binding of a weakly charged constituent with right-handed partners.
 
-**What stays open.** A chiral law with a calculated spectrum, its gap, and the normalized residues for one static source. The [spinor pole of the mixed channel](https://github.com/arivero/physres2/issues/8).
+**What stays open.** A chiral law with a calculated spectrum, its gap, and the normalized residues for one static source. A law of this kind for heavy constituents is in [one Higgs doublet selects three of eight weak pairs](THREE-PAIR-FAMILIES.md). The [spinor pole of the mixed channel](https://github.com/arivero/physres2/issues/8).

@@ -63,6 +63,16 @@ Diquarks and mesons can cancel fermion loops when the couplings follow from the 
 | What the Goldstino is | In equal parts the partner of an electric meson and of a singlet, with a relation between their residues and the vacuum energy that contains no metric. An $R$ charge excludes the composite baryons of one orientation. |
 | Dependence on the top mass | The light superpotential contains the top mass only through the matched colour scale. The breaking scale follows the power 5/16. Broken magnetic vectors are flavour currents, so their mass says nothing about the gluon. |
 
+## Which binding law keeps three of eight weak pairs?
+
+[One Higgs doublet selects three of eight weak pairs](papers/THREE-PAIR-FAMILIES.md) · [PDF](papers/THREE-PAIR-FAMILIES.pdf) · [Checks](scripts/family_pairs.py) · [The strength of the pairs of charge 4/3](papers/CHARGE-FOUR-THIRDS-STRENGTH.md)
+
+| Result | Evidence and status |
+|---|---|
+| Three channels of four | The exchange of one Higgs doublet between two weak doublets and the down singlets it couples to attracts three family channels and repels one. Annihilation into it raises one meson of four. For $n$ doublets the numbers are $n(n+1)/2$ and $n^2-1$, equal for $n=2$ only. First-order calculation with exact matrices. The sign of the exchange is known, the count is new here to our knowledge. |
+| Strengths 3:0:3 | Hypercharge makes the down singlets the lightest. The lightest weakly charged pairs of the ten-label model then have the strengths $3:0:3$ of the full current, exactly before electroweak breaking. The doublet of the top has to be heavier or more weakly coupled. |
+| Limits | The labels are heavy particles of a new confining group with one common mass. The light quarks of QCD stay excluded. One further singlet channel per kind stays light unless a second scalar acts. Checked by a second model. |
+
 ## Can binding remove the weak strength of charge-4/3 pairs?
 
 [Charge-four-thirds strength](papers/CHARGE-FOUR-THIRDS-STRENGTH.md) · [PDF](papers/CHARGE-FOUR-THIRDS-STRENGTH.pdf) · [Checks](scripts/pair_strengths.py) · [The pairing table](papers/PORTER-WEAK-PAIRS.md)
