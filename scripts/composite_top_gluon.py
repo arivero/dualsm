@@ -67,6 +67,21 @@ extra = 5 / (16 * np.pi ** 2) / (2 / 3)                                         
 print("finite Yukawa term: %.3f of |m_H^2|" % extra)
 assert abs(extra - 0.0475) < 1e-3
 
+# rows at the direct limits on scalar tops; pair amplitude at a pair mass of 400 GeV in the low-energy expansion; constituents for m_H^2 = 0
+print("direct limits: b, ratio, two-Higgs, T, |m_H|, tuning, pair rate at 400 GeV, constituents (rms) and splitting for m_H^2 = 0")
+for b in (550.0, 700.0, 1300.0):
+    g1, g2, T, mH, cancel = row(b)
+    pole = 3 * mh ** 2 / (400.0 ** 2 - mh ** 2)
+    x = mt ** 2 / (mt ** 2 + b * b)
+    rate = ((g2 + pole * (1 + x / 2)) / (-1 + pole)) ** 2
+    delta = b * b / 1.5                                                                 # lambda^2/(16 pi^2) sum m_k^2 with lambda = 1
+    rms = np.sqrt(16 * np.pi ** 2 * delta / 6)
+    # five equal masses P,P,P,s,s and one smaller s_3: 5 mP^2 + m3^2 = 6 rms^2, mP^2 - m3^2 = 3 (b^2 - delta)
+    mP2 = (6 * rms ** 2 + 3 * (b * b - delta)) / 6
+    split = 1 - np.sqrt((mP2 - 3 * (b * b - delta)) / mP2)
+    print("%7.0f %8.4f %8.3f %6.3f %6.0f %6.0f %7.3f %7.0f %6.3f" % (b, g1, g2, T, mH, cancel, rate, rms, split))
+    assert g1 < 1.05 and abs(rate - 1) < 0.2 and abs(split - 0.029) < 0.002
+
 # second interaction: product of factors 1 + c_j r^2, slopes x_j with sum -1/3
 r = sp.symbols("r")
 c = sp.symbols("c")

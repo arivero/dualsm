@@ -111,6 +111,7 @@ Diquarks and mesons can cancel fermion loops when the couplings follow from the 
 |---|---|
 | Binding does not help | In the supersymmetric limit an anomaly of the constituents fixes the amplitude at 3/2 of the top value. The tool is textbook, the application is new here to our knowledge. |
 | One relation for two tests | In confining $SU(2)$ with six doublets the soft masses of the two top partners and of the Higgs add up to a loop term. An amplitude within ten percent needs partners near 340 GeV. The sum rule is known. Its use here is new to our knowledge and checked by a second model. |
+| The direct limits | Partners between 550 GeV and 1.3 TeV pass the amplitude and $T$ without adjustment. The Higgs mass parameter then needs a cancellation of one part in 80 to 430. |
 
 ## Does the sign of the weak response survive confinement?
 
@@ -138,6 +139,7 @@ Diquarks and mesons can cancel fermion loops when the couplings follow from the 
 |---|---|---|
 | [#8](https://github.com/arivero/dualsm/issues/8) | A geometry with an elementary nonet, one common trace and two stacks, and the size of its quartic term | [Nonet couplings](papers/NONET-COUPLINGS.md) |
 | [#14](https://github.com/arivero/dualsm/issues/14) | The gluino mass and soft scalar masses in the octet correction. The strong correction to the gluon condition that fixes the mixing | [Weak T](papers/WEAK-T-COMPOSITE.md) |
+| [#15](https://github.com/arivero/dualsm/issues/15) | An origin of the constituent masses that makes them equal within three percent and removes the cancellation in the Higgs mass | [Confined top](papers/COMPOSITE-TOP-GLUON.md) |
 | [#17](https://github.com/arivero/dualsm/issues/17) | A dynamical origin of the two sources and of their angle. A parent whose two supercharges turn into a chiral spectrum | [Partial breaking](papers/PARTIAL-BREAKING.md) |
 | [#23](https://github.com/arivero/dualsm/issues/23) | The energy distribution of the strength on a glueball. A parent with Dirac gaugino masses and exact lepton number | [One current, two probes](papers/ONE-CURRENT-TWO-PROBES.md) |
 

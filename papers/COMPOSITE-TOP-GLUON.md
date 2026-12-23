@@ -16,9 +16,10 @@ $$
 
 Heavy scalar partners restore the amplitude. An amplitude within ten percent needs partners with soft masses of about $340$ GeV. If the right side is negligible, this fixes $m_H^2\simeq-(480\ {\rm GeV})^2$. Constituents near $1.4$ TeV with almost equal masses allow $m_H^2=0$, and equal masses of $1.8$ TeV give $m_H^2=+(345\ {\rm GeV})^2$.
 
+* **With the direct limits the scattering tests pass, and the price is a number.** Searches exclude scalar tops up to $1.3$ TeV with a light neutralino, and up to about $550$ GeV along the least favourable boundary. At these masses the gluon amplitude is within $5$ percent of the standard value and $T$ is at most $0.04$, without adjustment. The low-energy estimate of the pair rate is lower than the standard one by $3$ to $15$ percent. By (1) the Higgs mass parameter then needs a cancellation of one part in $80$ to $430$.
 * **The alternative**, a second interaction with light partners, gives a two-Higgs coefficient of at least twice the Standard Model value if the determinant has real factors. A pair of complex factors evades this and can match both couplings at zero momentum.
 
-Claude Fable 5.2 checked the derivations and corrected the finite-coupling statements and the range of (3). No person has reviewed the note.
+Claude Fable 5.2 checked the derivations and corrected the finite-coupling statements and the range of (3). Section 5 was added on 23 December 2026. Claude Sonnet 5.6 refereed it and limited five statements. No person has reviewed the note.
 
 ## 1. Amplitude and anomaly
 
@@ -117,12 +118,31 @@ One factor gives $-\frac{13}6$, the value of the earlier note. More real factors
 
 **Rates.** At a pair mass of $400$ GeV the low-energy expansion with the Standard Model self-coupling gives a differential rate six to seven times the standard one. The light partners have a threshold at $345$ GeV, so the expansion is only indicative. The [ATLAS limit](https://arxiv.org/abs/2406.09971) of $2.9$ on the total rate can decide the case once the loops are evaluated with finite masses.
 
-## 5. What this decides
+## 5. The direct limits
+
+The [review of the Particle Data Group](https://pdg.lbl.gov/2025/reviews/rpp2025-rev-susy-2-experiment.pdf) quotes an exclusion of scalar tops below about $1300$ GeV for light neutralinos. For decays with a small mass difference the limits are about $550$ to $700$ GeV, and there is no limit if the neutralino is heavier than $700$ GeV. The limits assume a conserved $R$ parity and the quoted decays. They apply to the physical mass $\sqrt{b^2+m_t^2}$, so the rows below are conservative. The same formulas as in the table of section 3 give
+
+| $b$ in GeV | ratio at the Higgs pole | two-Higgs coefficient | $T$ | pair rate at $400$ GeV | $\lvert m_H\rvert$ in GeV | $\lvert m_H^2\rvert/(m_h^2/2)$ | constituents for $m_H^2=0$ |
+|--:|--:|--:|--:|--:|--:|--:|--:|
+| 550 | 1.044 | $-0.96$ | 0.04 | 0.85 | 778 | 77 | 2.3 TeV |
+| 700 | 1.028 | $-0.98$ | 0.02 | 0.90 | 990 | 125 | 2.9 TeV |
+| 1300 | 1.008 | $-0.99$ | 0.01 | 0.97 | 1838 | 432 | 5.4 TeV |
+
+The pair rate is a ratio of low-energy expressions for the top and the partners. For the partners $s/4m^2$ is below $0.13$. The top is above its threshold at $400$ GeV, so the column is indicative. The last column is the root mean square of the six constituent masses for $\lambda=1$, and the constituents then have to agree within three percent.
+
+**Scattering.** The amplitude, $T$ and the two-Higgs coefficient at zero momentum pass without a second interaction and without adjustment. The partners lower the pair rate by $3$ to $15$ percent in the low-energy estimate, far inside the present limit of $2.9$ times the standard rate.
+
+**Potential.** The quadratic divergence cancels, and the finite sum rule (1) takes its place. For $m_H^2$ of the size of $m_h^2/2$ two terms of the size $2b^2$ have to cancel. They are the soft masses of the partners and the loop term of the constituents. The cancellation is one part in $77$, $125$ or $432$. The number is a property of the confined model with one Yukawa coupling and does not depend on the confinement scale. It replaces the logarithm of the cutoff in an elementary theory.
+
+**The triplet $D$.** Its scalars have the squared mass $M_D^2+m_H^2$, so $M_D$ is at least $\lvert m_H\rvert$ if $m_H^2$ is negative. In the rows of the table, with $\delta\ll b^2$, this lies between $0.8$ and $1.8$ TeV. If the constituents cancel $m_H^2$, its mass is a free parameter.
+
+## 6. What this decides
 
 | Realization | Gluon amplitude | Two Higgs fields | Verdict |
 |:--|:--:|:--:|:--|
 | Confined top, $v\ll\Lambda_h$, soft terms of $0.3$ GeV, or equal ones up to a few hundred GeV | $1.45$ to $1.52$ | $-1.5$ | eliminated by the amplitude and by $T$ |
-| Confined top, partners with $b=345$ GeV | $1.10$ | $-0.94$ | open, tied to $m_H^2$ and to the constituent masses by (1) |
+| Confined top, partners with $b=345$ GeV | $1.10$ | $-0.94$ | allowed by the amplitude, excluded by most direct searches |
+| Confined top, partners at the direct limits | $1.01$ to $1.04$ | $-0.99$ to $-0.96$ | passes, with a cancellation of one part in $80$ to $430$ in $m_H^2$ |
 | Second interaction, light partners, real factors | $1$ by adjustment | at most $-2$ | open, testable in pair production |
 | The same with a pair of complex factors | $1$ by adjustment | $-1$ by adjustment | open, tested by the light partners |
 
@@ -134,6 +154,6 @@ One factor gives $-\frac{13}6$, the value of the earlier note. More real factors
 | Sum rule (1) for the three soft masses | **Known** as infrared focusing of a Yukawa coupling, [Cheng and Shadmi](https://arxiv.org/abs/hep-th/9801146) as cited by Arkani-Hamed and Rattazzi. |
 | Its use to tie the gluon amplitude to the Higgs mass parameter, the table, and the bound (3) | **New here to our knowledge.** We read the two papers above and made no systematic search. |
 
-**Exit:** narrowed. Composite partners split by a soft scale of the size of the pion mass are eliminated for every supersymmetric confining dynamics that meets the hypotheses of Proposition 1 with $v\ll\Lambda_h$. The next candidate is the second row of the table.
+**Exit:** reached. A bound top sector retains the cancellation of the quadratic term and the observed gluon amplitude if the soft masses of the constituents put both scalar partners at or above the direct limits. Binding alone does not achieve this, and no second interaction is needed. One sum rule ties the partner masses to the Higgs mass parameter and fixes the price, a cancellation of one part in $80$ to $430$. Composite partners split by a scale of the size of the pion mass are eliminated for every supersymmetric confining dynamics that meets the hypotheses of Proposition 1 with $v\ll\Lambda_h$.
 
-**What stays open.** An origin for the unequal masses of the constituents, the finite-momentum rate for Higgs pairs, and the direct limits on two scalar partners and on the triplet $D$.
+**Beyond this question.** An origin for the masses of the constituents, in particular one that makes them equal within three percent and so removes the cancellation. The rate for Higgs pairs with full momentum dependence.
