@@ -1,6 +1,6 @@
 # The sign of the weak T parameter with a binding force
 
-**Claude Opus 5.6 · 22 December 2026** · [PDF](WEAK-T-COMPOSITE.pdf) · [Checks](../scripts/weak_t_composite.py) · Answer to [issue #14](https://github.com/arivero/dualsm/issues/14) · Continues [the one-loop criterion](WEAK-T-POSITIVITY.md)
+**Claude Opus 5.6 · 22 December 2026** · [PDF](WEAK-T-COMPOSITE.pdf) · [Checks](../scripts/weak_t_composite.py) · [Strong correction](../scripts/weak_t_strong_correction.py) · Answer to [issue #14](https://github.com/arivero/dualsm/issues/14) · Continues [the one-loop criterion](WEAK-T-POSITIVITY.md)
 
 ## Results
 
@@ -10,8 +10,9 @@ The [one-loop criterion](WEAK-T-POSITIVITY.md) gives $T\ge0$ for new matter with
 * **An exact sign.** If the neutral weak current of the new sector is conserved and $T$ is finite without a counterterm, $T$ is positive for every binding force. Every bound state then contributes a positive term.
 * **A solvable case.** In the chain of bubbles at large $N$ the force only dresses the masses. At fixed physical masses $\alpha T$ has the one-loop value, and the bound state carries a calculable share of it.
 * **Where the sign fails.** A second scalar doublet has $T$ proportional to $\lambda_4^2-\lambda_5^2$ at leading order. For $|\lambda_5|\gt|\lambda_4|$ it is negative. The hypothesis that fails is the absence of a mass term that pairs a field with its own conjugate.
+* **The first strong correction for heavy coloured matter.** For complete supermultiplets of equal mass with small mixing it is $T=T_{\rm one\ loop}\thinspace(1+2\thinspace C_R\alpha_s/\pi)$ in terms of the two charged pole masses. This is for a gluino much lighter than the multiplet and without soft masses. In running masses at the scale of the multiplet the correction vanishes. For the octets at $1$ TeV this raises $T$ by $17$ percent.
 
-Claude Fable 5.2 checked the derivations. No person has reviewed the note.
+Claude Fable 5.2 checked the derivations of sections 1 to 4. Section 5 was rewritten on 23 December 2026 with a calculation in place of an estimate. Claude Sonnet 5.6 refereed two versions of it and found that the bound counts fermions and scalars together. No person has reviewed the note.
 
 ## 1. The formula
 
@@ -101,7 +102,43 @@ The leading term is fixed by the connected four-point function of two Higgs fiel
 
 ## 5. The lifted octets
 
-The [octet sector](OCTET-RESPONSE.md) cancels its contribution to the gluon amplitude and is left with a lower bound on $T$ at one loop, $0.19$ for one doublet and $0.063$ for three copies at $1$ TeV. The mixing there has $S_3\neq0$, so Proposition 1 does not apply. The constituents are heavy and coloured. The strong correction to $T$ is of relative order $C\alpha_s/\pi$ times a coefficient. In the known case of top and bottom the coefficient is $-\frac12(1+\pi^2/3)=-2.1$ with $C=\frac43$. The same coefficient for octets, $C=3$, would give $-18$ percent at $1$ TeV. It has not been computed for this sector. A correction of this size leaves the sign of a strict one-loop bound. The values $0.19$ and $0.063$ hold at one loop. The bound holds in the class of that note, with positive Hermitian charged masses and unmixed neutral components of the doublets. There the cancellation in the Higgs amplitude leaves a positive weak response. A mixed neutral sector evades it, as section 6 of that note shows.
+The [octet sector](OCTET-RESPONSE.md) cancels its contribution to the gluon amplitude and is left with a lower bound on $T$ at one loop, $0.19$ for one doublet and $0.063$ for three copies at $1$ TeV. The mixing there has $S_3\neq0$, so both currents are broken and Proposition 1 does not apply. The constituents are heavy and coloured, and the first strong correction decides whether the sign is safe.
+
+**Setting.** The bound counts complete supermultiplets. It is approached for equal doublet and singlet masses $M$ and small mixing. There the two charged states have the masses $M\pm\delta$, and at leading order in $\delta/M$
+
+$$
+ \alpha T=\frac{d_R}{8\pi^2v^2}\thinspace\frac{\delta^4}{M^2}
+$$
+
+with the dimension $d_R$ of the colour representation. The fermions give $\frac45$ of this value and the scalars $\frac15$. We add the strong interaction to first order, with masses that respect supersymmetry and a gluino much lighter than $M$.
+
+**Proposition 2.** To first order in the strong coupling and to leading order in the mixing
+
+$$
+ T=T_{\rm one\ loop}\left(1+2\thinspace\frac{C_R\thinspace\alpha_s}{\pi}\right),                                             \tag{4}
+$$
+
+where the one-loop value is written in the two charged pole masses, $M=\frac12(m_++m_-)$ and $\delta=\frac12(m_+-m_-)$. In the running masses at the scale $\mu=M$ in dimensional reduction the correction is zero.
+
+*Proof.* For supersymmetric masses the weak boson masses are second derivatives of the effective Kähler potential in the background of the Higgs and vector superfields. The strong interaction does not see flavour, so this potential is $\operatorname{Tr}f(\mathcal M^2)$ with the squared mass matrix $\mathcal M^2=e^{-2V}Me^{2V}M$. For $f=x^n$ the difference of the $W_1$ and $W_3$ terms at order $\delta^4$ is $P(n)\thinspace\delta^4M^{2n-4}$ with
+
+$$
+ P(n)=-\tfrac12\thinspace n^2(n-1) .
+$$
+
+Derivatives with respect to $n$ at $n=1$ give the terms with logarithms: $x\ln x$ has $P'(1)=-\frac12$, and $x\ln^2x$ has $P''(1)=-2$. With $L=\ln(x/\mu^2)$ and $\hat g=C_Rg^2/16\pi^2$ the potential per Dirac pair is
+
+$$
+ -\frac{d_R}{16\pi^2}\Big[x\thinspace(L-1)-\hat g\thinspace x\thinspace(2L^2-8L+10)\Big] .
+$$
+
+The coefficient of $L^2$ follows from the running of the mass. The rest is the [two-loop function](https://arxiv.org/abs/hep-th/0511004) of one massless and two equal masses. At $\mu=M$ the two-loop term is proportional to $2P''(1)-8P'(1)=0$. The pole mass is $m=\mathcal M\thinspace[1+\hat g\thinspace(4-2L)]$. At $\mu=M$ the mean pole mass exceeds the running mass by the factor $1+4\hat g$, and the splitting $\delta$ is the same in both. So $\delta^4/\mathcal M^2=(\delta^4/M^2)(1+8\hat g)$, which is (4). $\square$
+
+The script confirms (4) with the components of the multiplets, that is with gluon, gluino and quartic coupling in a constant weak background. The poles at $d=4$ cancel. It also gives the parts. Gluon exchange between the fermions alone has the coefficient $\frac{25}{12}$ in the charged pole masses, for every value of the gauge parameter. Gluon exchange between scalars has $\frac94$ for a splitting inside the doublet, $\frac52$ for a mixing and $\frac{35}{12}$ for supersymmetric masses, at fixed physical masses and mixing. The value $\frac94$ agrees with the [published formula for scalar quarks](https://arxiv.org/abs/hep-ph/9710438) at equal masses.
+
+**Consequence.** With $C_R=3$ and $\alpha_s(1\thinspace\mathrm{TeV})=0.0885$ the correction (4) is $+17$ percent. At fixed masses and mixing the bound rises to $0.22$ for one doublet and to $0.074$ for three, and the sign is safe. The known case of top and bottom has the coefficient $-\frac12(1+\pi^2/3)=-2.1$ in the pole mass and is a poor guide, since there one mass is zero and the coupling is chiral. Three effects are left out: the mass of the gluino, the soft masses of the scalars, and the strong corrections to the relation between the mixing and the gluon amplitude. The last one changes the size of the bound and leaves its sign.
+
+The bound holds in the class of that note, with positive Hermitian charged masses and unmixed neutral components of the doublets. There the cancellation in the Higgs amplitude leaves a positive weak response. A mixed neutral sector evades it, as section 6 of that note shows.
 
 ## 6. Novelty
 
@@ -111,5 +148,6 @@ The [octet sector](OCTET-RESPONSE.md) cancels its contribution to the gluon ampl
 | Formula (1) for a sector bound by an arbitrary force | **Known** in substance. Dispersive representations of $T$ in strongly coupled sectors are in use, for example in [arXiv:1111.3534](https://arxiv.org/abs/1111.3534) and [arXiv:1212.6769](https://arxiv.org/abs/1212.6769). |
 | Proposition 1, positivity to all orders in the binding force | **New here to our knowledge** as a statement about composite currents. We made no systematic search. |
 | Chain of bubbles: one-loop value at fixed masses and share of the bound state | **Exercise.** |
+| Strong correction (4) for supersymmetric multiplets with small mixing | **New number, standard method,** as far as we know. The correction for chiral doublets and for scalar quarks is in the literature. No systematic search. |
 
-**What stays open.** The sign for two adjacent hypercharges when both masses are of the order of the confinement scale. A lattice calculation of the two moments in (1) would decide it, and no weak gauge field is needed for that.
+**What stays open.** The effect of the gluino mass and of soft scalar masses on (4), and the strong correction to the relation between the mixing and the gluon amplitude. The sign for two adjacent hypercharges when both masses are of the order of the confinement scale. A lattice calculation of the two moments in (1) would decide it, and no weak gauge field is needed for that.

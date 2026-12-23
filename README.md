@@ -110,13 +110,13 @@ Diquarks and mesons can cancel fermion loops when the couplings follow from the 
 
 ## Does the sign of the weak response survive confinement?
 
-[The sign of the weak T parameter with a binding force](papers/WEAK-T-COMPOSITE.md) · [PDF](papers/WEAK-T-COMPOSITE.pdf) · [Checks](scripts/weak_t_composite.py)
+[The sign of the weak T parameter with a binding force](papers/WEAK-T-COMPOSITE.md) · [PDF](papers/WEAK-T-COMPOSITE.pdf) · [Checks](scripts/weak_t_composite.py) · [Strong correction](scripts/weak_t_strong_correction.py)
 
 | Result | Evidence and status |
 |---|---|
 | An exact sign | If the neutral weak current of the new sector is conserved and $T$ is finite without a counterterm, $T$ is positive for every binding force. New here to our knowledge and checked by a second model. |
 | Where it fails | A mass term that pairs a scalar doublet with its own conjugate can make $T$ negative. |
-| Octet sector | The sign of its one-loop bound survives a strong correction of the size known for top and bottom. The correction of this sector is not computed. |
+| Octet sector | The first strong correction is $+2C_R\alpha_s/\pi$ in the supersymmetric limit, in terms of pole masses. It raises the lower bound by 17 percent at 1 TeV. The number is new here to our knowledge. Three methods agree. |
 
 ## Which potential selects the octet norm of the lepton masses?
 
