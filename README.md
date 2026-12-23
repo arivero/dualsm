@@ -53,6 +53,16 @@ Diquarks and mesons can cancel fermion loops when the couplings follow from the 
 | One Yukawa direction | The zero-momentum determinant relation is known. A compression inequality controls the finite one-loop triangle even with signed mass derivatives and arbitrarily many finite mediators. Exact local pairing gives 1.453–1.521 times the top-only gluon amplitude at the Higgs mass. |
 | Another independent interaction | A fitted three-state model hides that excess. Under the coupling assumptions of §§6–7, matching requires an additional mass below 1.275 TeV and changes the low-energy two-Higgs term. Whether an observed confined sector realizes either set of vertices remains open. |
 
+## Does the magnetic vacuum behind a heavy top hold?
+
+[The vacuum and the Goldstino of the magnetic SU(2)](papers/MAGNETIC-VACUUM.md) · [PDF](papers/MAGNETIC-VACUUM.pdf) · [Checks](scripts/magnetic_vacuum.py) · [The selection rule](papers/MAGNETIC-SELECTION-RULE.md) · [The Goldstino response](papers/GOLDSTINO-RESPONSE.md)
+
+| Result | Evidence and status |
+|---|---|
+| A stable vacuum without a runaway | Four magnetic doublets with six singlets break supersymmetry in one stable branch. It is neutral if the up-type coupling product is not the smallest. The flat direction has a positive one-loop mass in closed form. Effective theory at weak singlet coupling, checked by a second model. |
+| What the Goldstino is | In equal parts the partner of an electric meson and of a singlet, with a relation between their residues and the vacuum energy that contains no metric. An $R$ charge excludes the composite baryons of one orientation. |
+| Dependence on the top mass | The light superpotential contains the top mass only through the matched colour scale. The breaking scale follows the power 5/16. Broken magnetic vectors are flavour currents, so their mass says nothing about the gluon. |
+
 ## Can binding remove the weak strength of charge-4/3 pairs?
 
 [Charge-four-thirds strength](papers/CHARGE-FOUR-THIRDS-STRENGTH.md) · [PDF](papers/CHARGE-FOUR-THIRDS-STRENGTH.pdf) · [Checks](scripts/pair_strengths.py) · [The pairing table](papers/PORTER-WEAK-PAIRS.md)
