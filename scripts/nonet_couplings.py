@@ -74,4 +74,19 @@ S_, w_, a_, b_, g_ = sp.symbols("S w a b g")
 W_ = a_ / 2 * (S_ ** 2 + w_) + b_ / sp.sqrt(3) * (S_ ** 3 / 3 + S_ * w_) + g_ * (S_ ** 2 + w_) ** 2
 assert sp.simplify(sp.diff(W_, S_) - 2 * S_ * sp.diff(W_, w_) - b_ / sp.sqrt(3) * (w_ - S_ ** 2)) == 0
 print("quartic adjoint coupling: ac/b^2 = 2 - lam mu/kappa^2; functions of tr Y^2 keep w = S^2")
+
+# the determinant, the only dynamical invariant of the light mesons
+h1_, h2_ = sp.symbols("h1 h2")
+H_ = sp.diag(h1_, h2_, -h1_ - h2_)
+norm_ = (H_ * H_).trace()
+assert sp.expand((S_ / sp.sqrt(3) * sp.eye(3) + H_).det() - S_ ** 3 / (3 * sp.sqrt(3)) + S_ * norm_ / (2 * sp.sqrt(3)) - H_.det()) == 0
+ratio_ = (1 / sp.sqrt(3)) / (-1 / (2 * sp.sqrt(3)))
+print("determinant: lambda_S/lambda_H = %s, w/S^2 = %s, quotient %s" % (ratio_, 2 - ratio_, (1 + 2 - ratio_) / 3))
+assert ratio_ == -2
+# decoupling of two heavy flavours: W = tr(m_h Z) - 2 sqrt(det Y det Z) gives det Y = det m_h in units Lambda_5 = 1
+y_, z1_, z2_, m1_, m2_ = sp.symbols("y z1 z2 m1 m2", positive=True)
+W5 = m1_ * z1_ + m2_ * z2_ - 2 * sp.sqrt(y_ * z1_ * z2_)
+sol = sp.solve([sp.diff(W5, z1_)], [y_], dict=True)[0][y_]
+assert sp.simplify(sp.diff(W5, z2_).subs(y_, m1_ * m2_).subs(z2_, m1_ * z1_ / m2_)) == 0 and sp.simplify(sol.subs(z2_, m1_ * z1_ / m2_) - m1_ * m2_) == 0
+print("two heavy flavours: det Y = det m_h Lambda_5^4 = Lambda_3^6")
 print("all assertions hold")

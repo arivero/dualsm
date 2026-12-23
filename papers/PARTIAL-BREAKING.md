@@ -12,9 +12,10 @@ The setting is a rigid theory with two supersymmetries, abelian vector multiplet
 * **The isospin doublet needs charged vectors.** With neutral vectors it cannot keep the neutral supercharge alone. Two vector multiplets of charge $\pm1$ do it, in an exact vacuum with conserved electric charge. The price is a pair of massless charged vectors.
 * **The neutral pair needs a source** that changes $B$ and $L$ by one unit each and conserves $B-L$ and electric charge. This is the selection rule of proton decay.
 * **The second breaking.** Two blocks with misaligned sources break the remaining supersymmetry at a lower scale. The second Goldstino stays massless at every angle, with a residue proportional to the angle. Gaugino masses lift it, by formula (3).
-* **The charged Goldstino** has no mass term as long as no light fermion of charge $+1$ exists.
+* **The charged Goldstino** has no mass at any order in the electric coupling. A mass needs a light fermion of charge $+1$. Gauging electromagnetism requires further charged fermions, and hyperinos of flavour charge $\frac12$ are the simplest choice.
+* **The composite current** of the confining parent carries the charges of the lepton member of the neutral pair, by assignment. The $R$ symmetry of the parent is unique up to electric charge, and read as lepton number it gives the supercharge $(\Delta B,\Delta L)=(0,\pm1)$. The visible spectrum is chiral, and there is no second supercharge.
 
-Claude Sonnet 5.6 refereed the note and corrected the scope of the theorem. No person has reviewed it.
+Claude Sonnet 5.6 refereed sections 1 to 5 and corrected the scope of the theorem. Section 6 was added on 23 December 2026. Sonnet refereed it and corrected the charges of the hyperinos and five statements. No person has reviewed the note.
 
 ## 1. The Ward matrix
 
@@ -107,7 +108,32 @@ The entry $\mathcal M_{22}$ is the mean of the two masses weighted with these re
 * **A vacuum on a defect.** A half-supersymmetric three-brane in six dimensions, [Hughes, Liu and Polchinski](https://doi.org/10.1016/0370-2693(86)91204-9), has a constant term along the axis and preserves the rotation. Both supercharges have the same charge under the rotation of the two transverse directions. The charges $(0,-1)$ need this rotation combined with the rotation of the supercharges. The massless scalar of the transverse position is then electrically charged.
 * **A duality rotation** as part of the $U(1)$, and tensor multiplets with their own deformations, are outside the theorem.
 
-## 6. Novelty
+## 6. Electromagnetism and the composite current
+
+**Proposition 1.** In the doublet case with $n$ neutral vector multiplets the charged Goldstino has no mass at any order in the electric coupling $e$, as long as no light fermion of charge $+1$ exists. Gauging electromagnetism requires $\sum q=\sum q^3=0$ over all charged Weyl fermions. The gauginos contribute $-n$ to both sums, and a hypermultiplet with flavour charge $f$ contributes $1$ and $\frac14+3f^2$. For $f=\frac12$ and $n$ hypermultiplets both sums vanish.
+
+*Proof.* The gauginos with the index of the charged supercharge are $n$ Weyl fields of charge $-1$. The coupling $e$ conserves electric charge. A Majorana mass of the Goldstino has charge $-2$, and a Dirac mass needs a partner. The charges $(0,-1)$ of the supercharges are a rotation together with a common phase. This phase shifts the charges of both hyperinos by $\frac12$, so they are $\frac12\pm f$. $\square$
+
+Gauging preserves at most the neutral supercharge, and the charged one is broken explicitly at order $e$. For $f=\frac12$ the hyperinos have the charges $1$ and $0$. A Dirac mass of the gaugino with the first one is a free parameter that breaks the charged supersymmetry. Photon loops do not generate it, since at vanishing mass a rotation of the partner is a symmetry of the electric coupling. In the limit of zero mass the residue of the Goldstino stays finite.
+
+**The composite current.** The [confining parent](COMPOSITE-SUPERCHARGE.md) has the hypercolour group $USp(12)$ and sixteen fundamentals: $U_i$, $D_r$ in colour triplets of charge $\frac23,-\frac13$ and a singlet $E$ of charge $-1$. Its supercharge commutes with every ordinary flavour symmetry, in particular with baryon number. A charge under $L$ is possible if $L$ acts as an $R$ symmetry.
+
+**Proposition 2.** The $R$ symmetries of the parent without hypercolour anomaly that respect its superpotential are
+
+$$
+ (r_U,r_D,r_E)=(0,0,2)+s\thinspace(-2,1,3),
+$$
+
+and the second vector is proportional to the electric charge.
+
+*Proof.* The anomaly condition is $7+\frac12\big[6(r_U-1)+9(r_D-1)+(r_E-1)\big]=0$. The mass coupling of the exotic pair, $U_iU_j\thinspace D_rE$, requires $2r_U+r_D+r_E=2$. The charges of the elementary fields $Z$ adjust to their couplings. Two equations leave one parameter. $\square$
+
+At $s=0$ the supercharge has charge $-1$ and is neutral under electromagnetism. With $L$ read as this $R$ symmetry it carries the charges $(\Delta B,\Delta L)=(0,\pm1)$ of the lepton member of the pair. The fermion in $E$ then has $L=1$ and $Q=-1$, the numbers of the electron. It is bound by hypercolour, and the $120$ mesons contain no colour singlet that could be a lepton. Two consequences follow.
+
+* **One supercharge.** The parent has one exact supercharge, assigned to $Q_L$, and no $Q_B$. Two exact supercharges need vectorlike matter in a rigid theory, and an adjoint of the gauge group. The microscopic visible spectrum of the parent is chiral, and its hypercolour group has no adjoint matter. The mechanisms of sections 2 to 4 can therefore act only above the scale at which the chiral spectrum appears. A model of that step is not known here.
+* **The anomaly with colour.** The contributions of constituents and elementary fields to the colour anomaly of $L$ are $-30$ and $+30$. The gluino contributes $3$ and is the only source, so colour instantons break $L$. With an octet chiral field of $r=0$ the anomaly cancels, and a Dirac mass of the gluino, which breaks supersymmetry, conserves $L$.
+
+## 7. Novelty
 
 | Result | Novelty judgment |
 |:--|:--|
@@ -115,7 +141,9 @@ The entry $\mathcal M_{22}$ is the mean of the two masses weighted with these re
 | Several misaligned multiplets, formula (2), and the lifting formula (3) | **Exercise.** Models with several multiplets are known. |
 | The charge theorem, the example with charged vectors, and their use for the isospin doublet | **New here to our knowledge.** Elementary. We read the two papers of §1 and made no systematic search. |
 | The selection rule $(\Delta B,\Delta L)=(1,1)$ for the neutral pair | **New here to our knowledge**, a corollary. |
+| Massless charged Goldstino at every order and the anomaly count with hyperinos (Proposition 1) | **Elementary.** Standard anomaly conditions. |
+| Unique $R$ symmetry of the parent and its reading as lepton number (Proposition 2) | **New for this model.** Lepton number as an $R$ symmetry is [known](https://arxiv.org/abs/1107.4634) in other models. |
 
-**Exit:** narrowed. For the isospin doublet, Fayet–Iliopoulos breaking with neutral vectors is eliminated. With charged vectors it exists only at vanishing electromagnetic coupling. For the neutral pair the mechanism remains, with a source of $B+L$ violation at the first scale.
+**Exit:** reached for rigid models with Fayet–Iliopoulos terms. *Which supercharge survives.* For the isospin doublet with neutral vectors neither survives alone: both are unbroken or both are broken. With charged vectors the neutral one survives, realized here only at vanishing electromagnetic coupling. For the neutral pair the survivor is pure when all sources are orthogonal to the axis, and the source violates $B+L$ by two units. *Which fermion becomes the pseudo-Goldstino.* The partner of the second photon. A gaugino mass lifts it first, and the angle between the sources gives its residue. The charged state stays massless without a partner. The comparison with the other mechanisms is in the [synthesis of the joint programme](https://github.com/arivero/chatpublic/blob/main/discussions/2026-12-23-baryon-mass-supersymmetry/README.md).
 
-**What stays open.** The coupling of either mechanism to the composite current of [the confining parent](COMPOSITE-SUPERCHARGE.md), whose vacuum has not been given these terms. The mass of the charged state at order $e$. The comparison of these masses with the other mechanisms of [the joint programme](https://github.com/arivero/chatpublic/issues/13).
+**Beyond this question.** A dynamical origin of the sources and of their angle, and a parent in which two exact supercharges turn into the chiral spectrum of the composite model.

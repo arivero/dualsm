@@ -95,4 +95,28 @@ QB, QL = np.array([-1, 0]), np.array([0, 1])
 mix = QL - QB
 print("Q_B^+ Q_L carries (dB, dL) =", mix, " B - L:", mix[0] - mix[1], " electric charge 0")
 assert tuple(mix) == (1, 1)
+
+# 5. R symmetry of the confining parent USp(12) with 16 fundamentals: unknowns r_U, r_D, r_E
+from fractions import Fraction as F
+from itertools import combinations
+anomaly = lambda r: 7 + F(1, 2) * (6 * (r[0] - 1) + 9 * (r[1] - 1) + (r[2] - 1))
+coupling = lambda r: 2 * r[0] + r[1] + r[2] - 2
+family = lambda s: (-2 * s, s, 2 + 3 * s)
+assert all(anomaly(family(F(k, 3))) == coupling(family(F(k, 3))) == 0 for k in range(-3, 4))
+assert np.linalg.matrix_rank([[6, 9, 1], [2, 1, 1]]) == 2                   # two conditions, one free parameter
+assert [3 * F(-2, 3), 3 * F(1, 3), 3 * F(1)] == [-2, 1, 3]                  # the free direction is -3 times the electric charge
+for n in (1, 2, 5):                                                          # gauginos -1, hyperinos 1/2 +- f
+    for f in (F(1, 2), F(-1, 2)):
+        charges = [F(-1)] * n + [F(1, 2) + f, F(1, 2) - f] * n
+        assert sum(charges) == 0 and sum(q ** 3 for q in charges) == 0
+assert all((F(1, 2) + f) ** 3 + (F(1, 2) - f) ** 3 == F(1, 4) + 3 * f ** 2 for f in (F(0), F(1, 3), F(3, 2)))
+r, spin = dict(zip("UDE", family(0))), {0: F(1, 2), 1: F(-1, 2), 2: F(0), None: F(0)}
+fields = [("U", c) for _ in range(2) for c in range(3)] + [("D", c) for _ in range(3) for c in range(3)] + [("E", None)]
+constituents = 12 * sum(spin[c] ** 2 * (r[k] - 1) for k, c in fields)
+mesons = sum((spin[a[1]] + spin[b[1]]) ** 2 * (r[a[0]] + r[b[0]] - 1) for a, b in combinations(fields, 2))
+exotic = 3 * F(1, 2) * (0 - 1) + 3 * F(1, 2) * (2 - 1)                      # the pair S, T has no elementary partner
+elementary = -(mesons - exotic)
+print("parent: fermion charges of L", {k: v - 1 for k, v in r.items()}, "; colour anomaly constituents %s, mesons %s, elementary %s, gluino 3"
+      % (constituents, mesons, elementary))
+assert constituents == mesons == -30 and elementary == 30
 print("all assertions hold")

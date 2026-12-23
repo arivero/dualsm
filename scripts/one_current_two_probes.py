@@ -87,4 +87,15 @@ for k, M in ((1.0, 0.5), (1.0, 1.0), (0.5, 0.6)):
     assert set(got) == set(want) and all(abs(got[z] - want[z]) < 1e-9 for z in want)
     print("  k = %.1f, M = %.1f: partner channel %.4f, blocked pair %.4f, sum %.6f = 2k, divergence %.1e" % (k, M, want[round(w - k, 6)], want[round(w + k, 6)], sum(got.values()), sum(z ** 2 * u for z, u in got.items())))
     assert abs(sum(got.values()) - 2 * k) < 1e-9 and abs(sum(z ** 2 * u for z, u in got.items())) < 1e-5
+
+# sum rule (5): E + k minus the soft-mass derivative of the energy, checked on a massive gluino; glueball and pion numbers
+for k, m in ((0.7, 1.9), (1.0, 0.3), (2.0, 5.0)):
+    E = np.sqrt(k * k + m * m)
+    channel, step = 2 * k * np.cos(0.5 * np.arccos(k / E)) ** 2, 1e-6
+    derivative = m * (np.sqrt(k * k + (m + step) ** 2) - np.sqrt(k * k + (m - step) ** 2)) / (2 * step)
+    assert abs(channel - (E + k - derivative)) < 1e-8
+for N in (2, 3, 5):
+    assert abs(1 - (2 * N / 3) / (11 * N / 3) - 9 / 11) < 1e-12              # Lambda_L^(11N/3) ~ m^(2N/3) Lambda^(3N)
+G_pi = 0.0922 * 0.13957 ** 2 / 6.9e-3
+print("sum rule: massive gluino, glueball 9/11; G_pi = %.3f GeV^2, residue of pi- for y = 1, M = 1 TeV: %.1e" % (G_pi, G_pi ** 2 / 2 / 1e12))
 print("all assertions hold")

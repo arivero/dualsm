@@ -79,7 +79,9 @@ Diquarks and mesons can cancel fermion loops when the couplings follow from the 
 | Result | Evidence and status |
 |---|---|
 | Omitted channels in closed form | With soft masses the strength of one supercurrent splits into the gluino and a gluon–gluino pair on the gluon, and into the scalar partner and a blocked pair on the lepton. Both sums are fixed by the translation of the probe. Vanishing gauge coupling, one supersymmetry. Elementary and checked by a second model. |
-| A test for candidate charges | A charge built from matter fields and links contributes nothing to a gluon probe. The meson-to-lepton transition remains open. |
+| Every stable one-particle probe | The total strength is the energy plus the momentum minus the soft-mass derivatives of the energy. A glueball at rest with a heavy gluino has $\frac9{11}$ of its mass. Elementary, new here to our knowledge and checked by a second model. |
+| Mesons and leptons | With lepton number as an $R$ symmetry the partner of the lepton doublet mixes with a meson doublet. The pion's share is below $10^{-13}$ for a partner at 1 TeV with unit coupling. |
+| A test for candidate charges | A charge built from matter fields and links contributes nothing to a gluon probe. |
 
 ## Can a second fit reverse the order of the lepton dipoles?
 
@@ -98,6 +100,8 @@ Diquarks and mesons can cancel fermion loops when the couplings follow from the 
 |---|---|
 | A charge theorem | If an unbroken charge distinguishes the two supercharges and the abelian vectors are neutral, Fayet–Iliopoulos terms break both supercharges equally or none. Elementary, new here to our knowledge and checked by a second model. |
 | The two candidate pairs | The isospin doublet needs a pair of massless charged vectors and exists only at vanishing electromagnetic coupling. The neutral pair needs a source with $\Delta B=\Delta L=1$. |
+| The last breaking | The partner of the second photon is the pseudo-Goldstino and a gaugino mass lifts it. The charged state has no mass at any order in the electric coupling. |
+| The composite parent | Its $R$ symmetry is unique up to electric charge. Read as lepton number it gives the supercharge one unit of $L$. New for this model and checked by a second model. |
 
 ## What does a confined top change in the gluon amplitude?
 
@@ -124,8 +128,18 @@ Diquarks and mesons can cancel fermion loops when the couplings follow from the 
 
 | Result | Evidence and status |
 |---|---|
+| The five-flavour theory alone | Its dynamics generates the determinant of the mesons and no single trace. The octet norm is then four times the Koide value. Holomorphy is textbook, the use here is an exercise. |
 | One adjoint is excluded | The exchange that produces the cubic term also produces a quartic one, larger than the charged leptons allow by four orders of magnitude. Elementary, new here to our knowledge and checked by a second model. |
 | What stays possible | A nonet that is elementary at low energy, with every higher single-trace term suppressed. |
+
+## Questions that closed tickets leave open
+
+| From ticket | Open question | Where it is stated |
+|---|---|---|
+| [#8](https://github.com/arivero/dualsm/issues/8) | A geometry with an elementary nonet, one common trace and two stacks, and the size of its quartic term | [Nonet couplings](papers/NONET-COUPLINGS.md) |
+| [#14](https://github.com/arivero/dualsm/issues/14) | The gluino mass and soft scalar masses in the octet correction. The strong correction to the gluon condition that fixes the mixing | [Weak T](papers/WEAK-T-COMPOSITE.md) |
+| [#17](https://github.com/arivero/dualsm/issues/17) | A dynamical origin of the two sources and of their angle. A parent whose two supercharges turn into a chiral spectrum | [Partial breaking](papers/PARTIAL-BREAKING.md) |
+| [#23](https://github.com/arivero/dualsm/issues/23) | The energy distribution of the strength on a glueball. A parent with Dirac gaugino masses and exact lepton number | [One current, two probes](papers/ONE-CURRENT-TWO-PROBES.md) |
 
 ## Can supersymmetry breaking give a baryon its mass?
 
