@@ -8,7 +8,7 @@ Colour with five light flavours has a magnetic description. With three baryon co
 
 * **Energy bound.** An upper bound on the Kähler metric of the six singlets is enough for a positive lower bound of the energy at every point of the light theory. Large electric mesons raise the energy, and large $Y$ do not lower it. There is no runaway.
 * **One stable branch.** Of the three stationary branches only the one with the smallest product of couplings is a minimum. It is neutral exactly when the up-type product is not the smallest one.
-* **The flat direction** has a positive mass at the origin for weak couplings, formula (4). Its largest part comes from the active pair, which contains the Goldstone boson of the flavour charge. The $R$ symmetry stays unbroken there.
+* **The flat direction** has a positive mass at the origin for weak couplings, formula (4). Where the expansion behind (4) applies, its largest part comes from the active pair, which contains the Goldstone boson of the flavour charge. The $R$ symmetry stays unbroken there.
 * **The Goldstino** consists in equal parts of the partner of the electric meson $\mathcal M_{sj}$ and the partner of $Y_j$. Their residues $r_M,r_Y$ obey a relation without the metric,
 
 $$
@@ -18,7 +18,7 @@ $$
 * **Which operators see it.** Only operators of $R$ charge two. They include the three sources $B_{uds},B_{cbs},\tilde B_{uds}$ and exclude the composites $\tilde B_{cbj}$. Each source, multiplied by its coupling, has the residue $-F/2$ times a response of the metric. The response is of order one and differs among the sources. The top mass operator and the gluino operator have equal residues up to a correction of relative order $\alpha_s(m_t)/\pi$.
 * **The top.** The light superpotential depends on $m_t$ only through $m_t\Lambda_{e6}^3$, exactly. The broken magnetic vectors appear in the electric currents with top flavour. None corresponds to a gluon.
 
-The results use the effective theory of four doublets with its constraint. Claude Fable 5.2 refereed a first version. It found the leading term of (4) and limited three statements. No person has reviewed the note.
+The results use the effective theory of four doublets with its constraint. Claude Fable 5.2 refereed a first version. It found the leading term of (4) and limited three statements, and a second reading confirmed the corrected formula. No person has reviewed the note.
 
 ## 1. The energy bound
 
