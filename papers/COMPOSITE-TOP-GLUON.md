@@ -123,7 +123,7 @@ One factor gives $-\frac{13}6$, the value of the earlier note. More real factors
 The [review of the Particle Data Group](https://pdg.lbl.gov/2025/reviews/rpp2025-rev-susy-2-experiment.pdf) quotes an exclusion of scalar tops below about $1300$ GeV for light neutralinos. For decays with a small mass difference the limits are about $550$ to $700$ GeV, and there is no limit if the neutralino is heavier than $700$ GeV. The limits assume a conserved $R$ parity and the quoted decays. They apply to the physical mass $\sqrt{b^2+m_t^2}$, so the rows below are conservative. The same formulas as in the table of section 3 give
 
 | $b$ | ratio | $hh$ | $T$ | pairs | $\lvert m_H\rvert$ | tuning | constituents |
-|--:|--:|--:|--:|--:|--:|--:|--:|
+|----:|-----:|------:|----:|-----:|-----:|------:|------------:|
 | 550 | 1.044 | $-0.96$ | 0.04 | 0.85 | 778 | 77 | 2.3 TeV |
 | 700 | 1.028 | $-0.98$ | 0.02 | 0.90 | 990 | 125 | 2.9 TeV |
 | 1300 | 1.008 | $-0.99$ | 0.01 | 0.97 | 1838 | 432 | 5.4 TeV |
