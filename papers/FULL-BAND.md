@@ -99,7 +99,7 @@ In section 1 the 48 carry no weak charge.
 
 This is the coupling rule of the exotic quark of $E_6$ ([Hewett and Rizzo 1989](https://doi.org/10.1016/0370-1573(89)90071-9)), read as a rule for bound states. If $S$ is light and the families are heavy, the 48 labels form the level with one heavy constituent, together with colour octets and sextets. Pairs of charge $\frac43$ contain two heavy constituents.
 
-So there are two halves of an answer. The five labels give the band and the number three, without the weak force. The common partner gives all charges of the 48, with the number three put in. A theory with both needs a weak isospin that does not act on the constituents, or a force that raises the weak triplet $QQ$. We know of no such law.
+So there are two halves of an answer. The five labels give the band and the number three, without the weak force. The common partner gives all charges of the 48, with the number three put in. A theory with both needs a weak isospin that does not act on the constituents, or a force that raises the weak triplet $QQ$. The [next note](TWO-SIDES.md) gives two copies to $S$ and finds a law of the second kind for heavy constituents.
 
 ## 7. Inputs and limits
 
@@ -112,7 +112,7 @@ So there are two halves of an answer. The five labels give the band and the numb
 * The theory is not supersymmetric. The [earlier parent](COMPOSITE-SUPERCHARGE.md) with a supercharge uses the same pairs without the masses (1).
 * For $k=3$ the constituents give colour a Landau pole at about 800 times $M_V$.
 
-**What stays open.** A law that gives the 48 their weak charges, derives the number three, and removes or raises the weak triplet of pairs $QQ$.
+**What stays open.** In this theory of five labels, the weak charges of the 48. The [next note](TWO-SIDES.md) has them, with the weak triplet of pairs $QQ$ above a gap.
 
 ## 8. Novelty
 

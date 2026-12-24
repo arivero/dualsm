@@ -65,12 +65,13 @@ Diquarks and mesons can cancel fermion loops when the couplings follow from the 
 | Twelve singlets | The argument allows one assignment of $R$ charges, that of issue 21, and needs at least twelve singlets in place of 24. The texture with twelve is unique up to exchanges of flavours. A microscopic origin of the twelve is not known. New here to our knowledge. |
 | Dependence on the top mass | The light superpotential contains the top mass only through the matched colour scale. The breaking scale follows the power 5/16. Broken magnetic vectors are flavour currents, so their mass says nothing about the gluon. |
 
-## Can one force bind the full 15 + 24?
+## Can one force bind the full 15 + 24, and where are the 3 + 3?
 
-[A binding law for the 15 + 24, and the place of the 3 + 3](papers/FULL-BAND.md) · [PDF](papers/FULL-BAND.pdf) · [Checks](scripts/full_band.py) · [The question](https://github.com/arivero/dualsm/issues/24)
+[Twelve, twelve and twenty-four below one gap](papers/TWO-SIDES.md) · [PDF](papers/TWO-SIDES.pdf) · [Checks](scripts/two_sides.py) · [A binding law for the 15 + 24](papers/FULL-BAND.md) · [PDF](papers/FULL-BAND.pdf) · [Checks](scripts/full_band.py) · [The question](https://github.com/arivero/dualsm/issues/24)
 
 | Result | Evidence and status |
 |---|---|
+| Two sides of a gap | Two families of quark-like constituents and two copies of one down-type partner $S$. One scalar for each kind of constituent couples it to $S$, with one mass and one strength. The $12+12+24$ with all charges of three families of squarks and sleptons then lie below a gap, and the $3+3$ of charge 4/3 above it. Three further pairs and four neutral mesons lie below as well. First-order calculation for heavy constituents, spin zero and the lowest colour charges. New here to our knowledge, checked by a second model. |
 | One force, no scalar field | The Goldstone bosons of a symplectic group with five coloured constituents of the charges of $u,c,d,s,b$ are the 15 pairs, their antiparticles and the 24 mesons, plus octets and sextets that colour puts higher. An application of known theorems, new here to our knowledge. |
 | The place of the six pairs of charge 4/3 | The squared mass contains the square of the total charge. The six are the top of the band, by a distance that is small against that between mesons and pairs. Two mass relations contain no parameter. |
 | The weak force is missing | No assignment of weak doublets to the five labels gives three families of squark doublets. A coloured weak doublet as constituent always brings a weak triplet of pairs with charge 4/3. Short proof. |
