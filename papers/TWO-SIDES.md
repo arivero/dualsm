@@ -137,13 +137,15 @@ $$
 
 This is the sum rule $\operatorname{Tr}(B-L)M^2=0$ of general gauge mediation ([Meade, Seiberg and Shih 2008](https://arxiv.org/abs/0801.3278)), extended by the right-handed sneutrino. The reason is the same: the gauge part is linear in the Casimir operators.
 
-## 7. What this settles in the issue
+## 7. What this gives for the issue
 
 | Question of the issue | Answer |
 |:--|:--|
-| A law with fewer inputs for the full band | One mass, one coupling and three scalars put the 48 with their weak charges below one gap, for spin zero and the lowest colour charges. Three pairs $SS$ and four neutral mesons are there as well. |
+| A law with fewer inputs for the band | One mass, one coupling and three scalars put the 48 with their weak charges below one gap, for spin zero and the lowest colour charges. Three pairs $SS$ and four neutral mesons are there as well. |
 | Are the six on the other side? | Yes. They do not contain $S$, and the exchange that lowers the others needs one $S$. |
 | What the six are | Heavy weak singlets, three of the forty pairs above the gap. Relation (6) ties their energy to the pairs below. |
+
+**The issue stays open.** It asks about the 54 pairs of the five flavours. The ten labels here contain the 48 and the six among other pairs. The [earlier note](FULL-BAND.md) has exactly the 54, without weak charges and without a gap at the six. Missing is one law whose light side is the 48 with their weak charges and nothing else, or a proof that there is none.
 
 **Inputs.** Two families and two copies, with one family group for both. The charges. One mass, one coupling $y$ above the bound (4), the three scalars, and the symmetry that counts $S$. The type-blind binding.
 
