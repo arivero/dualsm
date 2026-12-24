@@ -59,11 +59,22 @@ Diquarks and mesons can cancel fermion loops when the couplings follow from the 
 
 | Result | Evidence and status |
 |---|---|
-| A stable vacuum without a runaway | Four magnetic doublets with six singlets break supersymmetry in one stable branch. It is neutral if the up-type coupling product is not the smallest. The flat direction has a positive one-loop mass in closed form. Effective theory at weak singlet coupling, checked by a second model. |
+| A stable vacuum without a runaway | Four magnetic doublets with six singlets break supersymmetry in one stable branch. It is neutral if the up-type coupling product is not the smallest. The flat direction has a positive one-loop mass in closed form. For couplings of order one an unknown term of the strong theory exceeds it. Effective theory at weak singlet coupling, checked by a second model. |
 | What the Goldstino is | In equal parts the partner of an electric meson and of a singlet, with a relation between their residues and the vacuum energy that contains no metric. An $R$ charge excludes the composite baryons of one orientation. |
 | A calculable regime | Two further singlets weaken the dual Yukawa coupling of one pair. For small couplings of this pair the vacuum is a neutral local minimum, and its energy contains no unknown metric. This needs one condition on the Kähler potential at the scale of the suppressed operators. Checked at tree level with all allowed operators, at one loop for the lightest mass, and by a second model. |
 | Twelve singlets | The argument allows one assignment of $R$ charges, that of issue 21, and needs at least twelve singlets in place of 24. The texture with twelve is unique up to exchanges of flavours. A microscopic origin of the twelve is not known. New here to our knowledge. |
 | Dependence on the top mass | The light superpotential contains the top mass only through the matched colour scale. The breaking scale follows the power 5/16. Broken magnetic vectors are flavour currents, so their mass says nothing about the gluon. |
+
+## Can one force bind the full 15 + 24?
+
+[A binding law for the 15 + 24, and the place of the 3 + 3](papers/FULL-BAND.md) · [PDF](papers/FULL-BAND.pdf) · [Checks](scripts/full_band.py) · [The question](https://github.com/arivero/dualsm/issues/24)
+
+| Result | Evidence and status |
+|---|---|
+| One force, no scalar field | The Goldstone bosons of a symplectic group with five coloured constituents of the charges of $u,c,d,s,b$ are the 15 pairs, their antiparticles and the 24 mesons, plus octets and sextets that colour puts higher. An application of known theorems, new here to our knowledge. |
+| The place of the six pairs of charge 4/3 | The squared mass contains the square of the total charge. The six are the top of the band, by a distance that is small against that between mesons and pairs. Two mass relations contain no parameter. |
+| The weak force is missing | No assignment of weak doublets to the five labels gives three families of squark doublets. A coloured weak doublet as constituent always brings a weak triplet of pairs with charge 4/3. Short proof. |
+| A rule with all charges | Three quark-like families paired with one constituent of hypercharge $-1/3$ have exactly the charges of three families of squarks and sleptons. The number three is an input there. Known group theory of $E_6$ in a new reading. |
 
 ## Which binding law keeps three of eight weak pairs?
 

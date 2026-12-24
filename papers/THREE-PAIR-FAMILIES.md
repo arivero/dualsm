@@ -180,7 +180,7 @@ In the example the conditions hold for $1.35\lt y\lt2.47$. In this window the sh
 
 **Results.** The numbers three of eight and three of ten, the preference of hypercharge for $D$, the strengths of the full current, the neutral current and the distances.
 
-**What stays open.**
+**What stays open.** For the full band of 15 and 24 see the [later note](FULL-BAND.md), which gives it without a scalar field and without weak charges.
 
 1. The origin of the constituents and of the scalars. With all twelve labels $Sp(2k)$ is asymptotically free for $k\ge6$ only, so the $Sp(8)$ of the example is not. Together with the six quarks the constituents give colour a Landau pole at $4.8\thinspace m$ for $\alpha_s(m)=0.07$. The law is an effective theory below $\Lambda=4.5\thinspace m$.
 2. One weak singlet too many of the kinds $UD$, $U\bar D$, $U\bar U$ and $D\bar D$, unless a second scalar acts. They carry no weak strength.
