@@ -48,7 +48,7 @@ Each number has its own reason. The 15 is symmetric in the labels because the sy
 
 *Proof.* The electric term is $c\alpha$ times $\frac{16}9$ for $uu$, $\frac49$ for $dd$, $\frac19$ for $ud$, $1$ for $u\bar d$ and $0$ for the neutral mesons. The colour term is equal for all antitriplets and vanishes for the mesons. $\square$
 
-**Masses alone cannot do this.** Without the charge (1) gives $M^2(uu)=2Bm_u+\frac43c\alpha_s$ and $M^2(u\bar u)=2Bm_u$. So a larger mass of $u,c$ raises the six together with three neutral mesons. The six alone need the term in $Q^2$, which adds for $uu$ and cancels for $u\bar u$.
+**Masses alone cannot do this.** Without the charge (1) gives $M^2(uu)=2Bm_u+\frac43c\alpha_s$ and $M^2(u\bar u)=2Bm_u$. So a larger mass of $u,c$ raises the six together with three neutral mesons. The six alone need the term in $Q^2$, which adds for $uu$ and cancels for $u\bar u$, or a force that mixes the neutral mesons, as in the [next note](TWO-SIDES.md).
 
 **One side and the other.** In the electric term the 48 are on the side $Q^2\le1$ and the six at $\frac{16}9$. In the whole squared mass the wider gap is that of colour, between the 24 and the 30.
 
@@ -99,7 +99,7 @@ In section 1 the 48 carry no weak charge.
 
 This is the coupling rule of the exotic quark of $E_6$ ([Hewett and Rizzo 1989](https://doi.org/10.1016/0370-1573(89)90071-9)), read as a rule for bound states. If $S$ is light and the families are heavy, the 48 labels form the level with one heavy constituent, together with colour octets and sextets. Pairs of charge $\frac43$ contain two heavy constituents.
 
-So there are two halves of an answer. The five labels give the band and the number three, without the weak force. The common partner gives all charges of the 48, with the number three put in. A theory with both needs a weak isospin that does not act on the constituents, or a force that raises the weak triplet $QQ$. The [next note](TWO-SIDES.md) gives two copies to $S$ and finds a law of the second kind for heavy constituents.
+So there are two halves of an answer. The five labels give the band and the number three, without the weak force. The common partner gives all charges of the 48, with the number three put in. A theory with both needs a weak isospin that does not act on the constituents, or a force that raises the weak triplet $QQ$. The [next note](TWO-SIDES.md) has the weak charges, for heavy constituents of the types $Q,U,D$ in two families, and derives the number three from the two.
 
 ## 7. Inputs and limits
 

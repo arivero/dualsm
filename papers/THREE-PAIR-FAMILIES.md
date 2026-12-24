@@ -185,7 +185,7 @@ In the example the conditions hold for $1.35\lt y\lt2.47$. In this window the sh
 **What stays open.** For the full band of 15 and 24 see the [later note](FULL-BAND.md), which gives it without a scalar field and without weak charges.
 
 1. The origin of the constituents and of the scalars. With all twelve labels $Sp(2k)$ is asymptotically free for $k\ge6$ only, so the $Sp(8)$ of the example is not. Together with the six quarks the constituents give colour a Landau pole at $4.8\thinspace m$ for $\alpha_s(m)=0.07$. The law is an effective theory below $\Lambda=4.5\thinspace m$.
-2. One weak singlet too many of the kinds $UD$, $U\bar D$, $U\bar U$ and $D\bar D$, unless a second scalar acts. They carry no weak strength. A [later note](TWO-SIDES.md) gives two more scalars that raise them, and puts the full $12+12+24$ below one gap.
+2. One weak singlet too many of the kinds $UD$, $U\bar D$, $U\bar U$ and $D\bar D$, unless a second scalar acts. They carry no weak strength. The universal coupling of section 6 raises them. A [later note](TWO-SIDES.md) splits its band into $12+12+24$ and $3+3$ by a lighter $D$, with the masses set by the Higgs doublet.
 3. Whether the composite singlet $Q\bar D$ can itself play the role of $H_d$.
 4. Fermions. The pairs have the charges of three families of squarks and sleptons plus three singlets of charge $\frac43$. The law contains no supercharge.
 
