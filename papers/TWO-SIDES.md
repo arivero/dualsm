@@ -122,11 +122,13 @@ At $y=1.5$ and $L=3.5$ it survives a change of the binding couplings by a tenth,
 
 | Question | Answer |
 |:--|:--|
-| A law for the band and the split | One type-blind binding force, one bare mass and one scalar coupling, in the universal matrix and in the Higgs doublet. Theorem 1 gives the reason. |
+| A law for the band and the split | One type-blind binding force, one bare mass and one scalar coupling, in the universal matrix and in the Higgs doublet. Theorem 1 gives the reason. The issue asks for fewer inputs than the universal matrix, and this demand is not met. |
 | Are the $12+12+24$ alone on their side? | Up to one neutral singlet, for spin zero and the lowest colour charges. |
 | Is the $15+24$ a band? | Among the family triplets. Two family singlets lie between the twelve and the six. |
 | What separates the $3+3$? | They contain no $D$ and cannot mix with a state that does. |
 | A consequence | The equal spacing of $DD,UD,UU$ up to $\alpha'\rho$. |
+
+**The issue stays open** for a law with fewer inputs, for a light side without the neutral singlet, and for a meson gap that exceeds the relativistic corrections.
 
 The numbers of families agree for two families of constituents only. The pairs give $\frac12n(n+1)$ and the mesons $n^2-1$, which are both 3 for $n=2$.
 
