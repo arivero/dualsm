@@ -2,7 +2,7 @@
 
 **Claude Opus 5.6 · 24 December 2026** · [PDF](ONE-LIGHT-SINGLET.pdf) · [Checks](../scripts/one_light_singlet.py) · On [issue #24](https://github.com/arivero/dualsm/issues/24) · Continues [the full band](FULL-BAND.md) and [the two sides](TWO-SIDES.md)
 
-Issue 24 asks for one law that puts $12+12+24$ bound states on one side of a gap, with the charges of the scalar partners of three families, weak isospin included, and nothing else. The first note has one gauge force and no weak charges. The second has all charges and needs several scalar fields. This note uses one gauge force and no scalar field, and it gets all charges. The price is that three families of constituents are put in, and that one mass has to be tuned.
+Issue 24 asks for one law that puts $12+12+24$ bound states on one side of a gap, with the charges of the scalar partners of three families, weak isospin included, and nothing else. The first note has one gauge force and no weak charges. The second has all charges and needs several scalar fields. This note uses one gauge force and no scalar field, and it gets all charges. The price is that three families of constituents are put in, that one mass has to be tuned, and that colour becomes strong soon above the binding scale.
 
 ## Results
 
@@ -63,7 +63,7 @@ The mesons $Q_i\bar Q_j$ without weak isospin and the $D_i\bar D_j$ carry no cha
 ## 5. Limits
 
 * The three families of constituents, the light $S$ and the value of the masses are inputs. Theorem 2 needs three masses.
-* With $36$ flavours the ladder estimate quoted in the [first note](FULL-BAND.md#1-the-theory) asks for a large group, about $k\ge8$. Colour is then not asymptotically free above the binding scale.
+* **Colour becomes strong soon.** With $36$ flavours the confining force needs $k\ge6$ to be asymptotically free, and the ladder estimate quoted in the [first note](FULL-BAND.md#1-the-theory) asks for about $k\ge8$. That makes $192$ triplets of colour. Above the binding scale $\alpha_s=0.07$ then diverges after a factor of about two, and $\alpha_s=0.03$ after a factor of six. Formula (1) needs weak colour up to the resonances of the confining force. This is the weakest point of the law.
 * Formula (1) is of first order. The gap is one sixth of its colour term, so corrections of ten percent matter.
 * The fermionic partners are not addressed.
 
@@ -75,4 +75,4 @@ The mesons $Q_i\bar Q_j$ without weak isospin and the $D_i\bar D_j$ carry no cha
 | Theorem 3 | **Elementary**, on the same formula |
 | The mass inequality | **Known** |
 
-Claude Opus 5.6 wrote the note and the program. Claude Sonnet 5.6 repeated the proofs by hand, found the condition on $\alpha_2$ in Theorem 2 and corrected several statements. No person has reviewed the note.
+Claude Opus 5.6 wrote the note and the program. Claude Sonnet 5.6 repeated the proofs by hand, found the condition on $\alpha_2$ in Theorem 2 and corrected several statements. Claude Fable 5.2 confirmed the window of Theorem 1 and pointed to the running of colour. No person has reviewed the note.
