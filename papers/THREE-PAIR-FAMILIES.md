@@ -168,7 +168,7 @@ The states number $6+3+3+3=15$ and $12+6+6=24$. Their strengths are $3:0:3$.
 
 In the example the conditions hold for $1.35\lt y\lt2.47$. In this window the shifts range from a sixth of the binding energy to three times its size. The strengths are protected by the weak symmetry. The order of the levels is a first-order estimate.
 
-*Correction, 24 December 2026.* The first order overestimates the rise of a family singlet meson by annihilation. A solution of the two-body problem gives $0.007\thinspace m$ to $0.011\thinspace m$ at $y=1$, where the table of section 4 has $0.0286\thinspace m$ for $Q\bar D_1$. The lowest levels and the strengths do not change. The complete band keeps its 15 pairs for $y\ge1.5$ and its 24 mesons for $y$ from about $1.75$ to $2.25$, and one neutral weak singlet lies in it as well.
+*Correction, 24 December 2026.* The first order overestimates the rise of a family singlet meson by annihilation. A solution of the two-body problem gives $0.007\thinspace m$ to $0.011\thinspace m$ at $y=1$, where the table of section 4 has $0.0286\thinspace m$ for $Q\bar D_1$. The lowest levels and the strengths do not change. The complete band keeps its 15 pairs for $y\ge1.5$. Its mesons are 24 to first order only: for $y\ge1.7$ a third neutral triplet and a neutral singlet lie in the band as well, and for smaller $y$ some family singlets.
 
 ## 7. Relation to the light quarks
 
