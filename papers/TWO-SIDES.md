@@ -4,6 +4,8 @@
 
 The five flavours $u,c,d,s,b$ form $15+\overline{15}+24=54$ scalar pairs. Of these, $12+12+24$ have the charges of three families of squarks and sleptons, and $3+3$ have the charge $\pm\frac43$. Issue 24 asks whether a binding law puts the two sets on two sides of a gap. The [earlier note](FULL-BAND.md) binds all 54 with one force, without weak charges. Here we keep the weak charges and find a law that does it.
 
+**Correction, 24 December 2026.** The first order in the annihilation overestimates the rise of the family singlet mesons. At $y=2$ a solution of the two-body problem gives $0.02\thinspace m$ in place of $0.11\thinspace m$. The meson gaps stated below therefore do not hold. The levels of the pairs are not affected. A second version with a simpler law is under review.
+
 ## Results
 
 * **One constituent tells the sides apart.** Take two families of quark-like constituents $Q,U,D$ and two copies of a constituent $S$ with the charges of $D$. The pairs with one $S$ are $3\oplus1$ families of squarks and sleptons with all their charges. The family triplet is the $12+12+24$. The $3+3$ are pairs $UU$, without $S$.
