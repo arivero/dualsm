@@ -49,7 +49,7 @@ The first light-field effect comes from combining the degree-eight terms with $\
 
 ## 4. What stays open
 
-This is a symmetry and tree-level statement for the holomorphic texture. Still open: the origin of the 24 singlets, the operators induced at the heavy-top step, quantum corrections beyond the constraint, the Kähler metric that decides the vacuum in (4)–(6) of [the Goldstino note](GOLDSTINO-RESPONSE.md), and the physical identification of any magnetic state. The issue records them.
+This is a symmetry and tree-level statement for the holomorphic texture. Still open: the origin of the 24 singlets (a [later note](MAGNETIC-SINGLETS.md) reduces them to twelve), the operators induced at the heavy-top step, quantum corrections beyond the constraint, the Kähler metric that decides the vacuum in (4)–(6) of [the Goldstino note](GOLDSTINO-RESPONSE.md), and the physical identification of any magnetic state. The issue records them.
 
 ## Reproduction
 

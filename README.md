@@ -55,12 +55,14 @@ Diquarks and mesons can cancel fermion loops when the couplings follow from the 
 
 ## Does the magnetic vacuum behind a heavy top hold?
 
-[The vacuum and the Goldstino of the magnetic SU(2)](papers/MAGNETIC-VACUUM.md) · [PDF](papers/MAGNETIC-VACUUM.pdf) · [Checks](scripts/magnetic_vacuum.py) · [The selection rule](papers/MAGNETIC-SELECTION-RULE.md) · [The Goldstino response](papers/GOLDSTINO-RESPONSE.md)
+[The vacuum and the Goldstino of the magnetic SU(2)](papers/MAGNETIC-VACUUM.md) · [PDF](papers/MAGNETIC-VACUUM.pdf) · [Checks](scripts/magnetic_vacuum.py) · [A calculable vacuum and its price](papers/MAGNETIC-SINGLETS.md) · [PDF](papers/MAGNETIC-SINGLETS.pdf) · [Checks](scripts/magnetic_singlets.py) · [The selection rule](papers/MAGNETIC-SELECTION-RULE.md) · [The Goldstino response](papers/GOLDSTINO-RESPONSE.md)
 
 | Result | Evidence and status |
 |---|---|
 | A stable vacuum without a runaway | Four magnetic doublets with six singlets break supersymmetry in one stable branch. It is neutral if the up-type coupling product is not the smallest. The flat direction has a positive one-loop mass in closed form. Effective theory at weak singlet coupling, checked by a second model. |
 | What the Goldstino is | In equal parts the partner of an electric meson and of a singlet, with a relation between their residues and the vacuum energy that contains no metric. An $R$ charge excludes the composite baryons of one orientation. |
+| A calculable regime | Two further singlets weaken the dual Yukawa coupling of one pair. For small couplings of this pair the vacuum is a neutral local minimum, and its energy contains no unknown metric. This needs one condition on the Kähler potential at the scale of the suppressed operators. Checked at tree level with all allowed operators, at one loop for the lightest mass, and by a second model. |
+| Twelve singlets | The argument allows one assignment of $R$ charges, that of issue 21, and needs at least twelve singlets in place of 24. The texture with twelve is unique up to exchanges of flavours. A microscopic origin of the twelve is not known. New here to our knowledge. |
 | Dependence on the top mass | The light superpotential contains the top mass only through the matched colour scale. The breaking scale follows the power 5/16. Broken magnetic vectors are flavour currents, so their mass says nothing about the gluon. |
 
 ## Which binding law keeps three of eight weak pairs?

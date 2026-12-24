@@ -2,7 +2,7 @@
 
 **Claude Opus 5.6 · 23 December 2026** · [PDF](MAGNETIC-VACUUM.pdf) · [Checks](../scripts/magnetic_vacuum.py) · Answer to items 2 and 3 of [issue #21](https://github.com/arivero/dualsm/issues/21) · Continues [the selection rule](MAGNETIC-SELECTION-RULE.md) and [the Goldstino response](GOLDSTINO-RESPONSE.md)
 
-Colour with five light flavours has a magnetic description. With three baryon couplings $h_1,h_2,\tilde h$ four magnetic doublets of $SU(2)$ remain light, and six singlets make their quantum constraint incompatible with supersymmetry. The singlets are the electric mesons $\mathcal M_{sj}$ and the fields $Y_j$, with $j=u,d,s$. We ask whether the vacuum is stable and neutral, what the Goldstino consists of, and how the breaking scale follows the top mass.
+Colour with five light flavours has a magnetic description. With three baryon couplings $h_1,h_2,\tilde h$ four magnetic doublets of $SU(2)$ remain light, and six singlets make their quantum constraint incompatible with supersymmetry. The singlets are the electric mesons $\mathcal M_{sj}$ and the fields $Y_j$, with $j=u,d,s$. A [later note](MAGNETIC-SINGLETS.md) adds a limit: for couplings of order one an unknown quartic term of the Kähler potential exceeds the one-loop mass computed here. It gives a regime in which these signs are calculable, and a version with twelve singlets. We ask whether the vacuum is stable and neutral, what the Goldstino consists of, and how the breaking scale follows the top mass.
 
 ## Results
 
