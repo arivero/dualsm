@@ -66,7 +66,7 @@ $$
  a=\frac{\partial\log\Lambda_3}{\partial\log M_V}=1-\frac43\left(1+\frac{11}{48}\thinspace\frac{\alpha}{\pi}+\frac{\lambda_Z^2}{64\pi^2}\right)+\dots=-\frac13-0.31\thinspace\frac\alpha\pi-\frac{\lambda_Z^2}{48\pi^2}+\dots               \tag{3}
 $$
 
-for one supersymmetry. Here $\lambda_Z$ is the coupling of the singlet in $Z(H\bar H-v^2)$, which raises the anomalous dimension of $H$. The derivative is taken with respect to the physical mass $M_V$. The slope $-\frac23$ of $T$ refers to the holomorphic $v$ and is exact. In that variable the slope of the canonical scale is $-\frac13+\frac7{144}\frac\alpha\pi$ at $\lambda_Z=0$. With two supersymmetries and $M_V\gg\mu_A$ the beta function is exact at one loop, both coefficients are $3$, and $a=0$ up to terms of order $\mu_A^2/M_V^2$. A mass $M_H$ of the three-colour theory varies as
+for one supersymmetry. Here $\lambda_Z$ is the coupling of the singlet in $Z(H\bar H-v^2)$, which raises the anomalous dimension of $H$. The derivative is taken with respect to the physical mass $M_V$. The slope $-\frac23$ of $T$ refers to the holomorphic $v$ and is exact. In that variable the slope of the canonical scale is $-\frac13+\frac7{144}\frac\alpha\pi$ at $\lambda_Z=0$, because $\partial\log M_V/\partial\log v=1-\frac{17}{16}\frac\alpha\pi$ at this order. With two supersymmetries and $M_V\gg\mu_A$ the beta function is exact at one loop, both coefficients are $3$, and $a=0$ up to terms of order $\mu_A^2/M_V^2$. A mass $M_H$ of the three-colour theory varies as
 
 $$
  \frac{\partial\log M_H}{\partial\log M_V}=a\thinspace(1-s_H),

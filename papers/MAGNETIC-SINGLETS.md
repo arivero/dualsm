@@ -48,7 +48,7 @@ This holds for operators of every degree. The earlier note obtained the same vac
 
 ## 3. The calculable regime
 
-Let $A_j,B_j$ be the couplings of $x_j,y_j$ to canonical singlets, as in the [earlier note](MAGNETIC-VACUUM.md#2-branches-and-electric-charge). $B_j$ is of order $\eta_j\Lambda_{e5}/M_\ast$ and can be small. The couplings $A_j$ descend from the magnetic Yukawa coupling and are of order one. For this case the referee of this note found that an unknown term $|A_j\widehat{\mathcal M}_{sj}|^4$ of the Kähler potential exceeds the computed mass.
+Let $A_j,B_j$ be the couplings of $x_j,y_j$ to canonical singlets, as in the [earlier note](MAGNETIC-VACUUM.md#2-branches-and-electric-charge). $B_j$ is of order $\eta_j\Lambda_{e5}/M_\ast$ and can be small. The couplings $A_j$ descend from the magnetic Yukawa coupling and are of order one. For this case the referee of this note found that an unknown term $|A_j\widehat{\mathcal M}_{sj}|^4$ of the Kähler potential exceeds the computed mass. The ratio is about $A_j^6/16\pi^2B_j^4$. So for two couplings of this kind the loops decide the sign only if $A_j^3$ is below about $4\pi B_j^2$.
 
 **Weakening one coupling.** By (1) the massless combination of $\mathcal M_{ss}$ and $Z$ is mostly $Z$ for $m'\ll\kappa\Lambda_{e5}$. It couples to $x_s$ with
 
@@ -135,7 +135,7 @@ Fourteen fields of charge two stand against thirteen of charge zero. So Proposit
 |:--|--:|--:|--:|--:|--:|--:|--:|--:|
 | singlets | none | 8 | 7 | 6 | 5 | 4 | 5 | 3 |
 
-by an exact search over all charges. The $Z_{12}$ model with three singlets has $Y_u=\mathcal M_{ub}$ and $Y_s=\mathcal M_{bb}$. It is unstable. The scale of the light theory is the Pfaffian of the heavy doublet masses,
+by an exact search over all charges. The search imposes the anomaly of the colour group. It does not impose the mixed anomaly with gravity, to which fields outside this sector contribute. The $Z_{12}$ model with three singlets has $Y_u=\mathcal M_{ub}$ and $Y_s=\mathcal M_{bb}$. It is unstable. The scale of the light theory is the Pfaffian of the heavy doublet masses,
 
 $$
  P\propto m_1m_2\tilde m-m_2\left(\mathcal M_{cc}\mathcal M_{bb}-\mathcal M_{cb}\mathcal M_{bc}\right)-m_1\left(\mathcal M_{uc}\mathcal M_{db}-\mathcal M_{ub}\mathcal M_{dc}\right) ,

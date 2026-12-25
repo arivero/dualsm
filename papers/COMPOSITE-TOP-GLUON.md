@@ -67,7 +67,7 @@ The symmetry $X$ has no $SU(2)_h$ anomaly. The fields $b^c,D^c,H_d$ are neutral.
 
 ## 3. Soft masses
 
-Let $m_i^2$ be the soft masses squared of the six doublets at short distance, small compared with $\Lambda_h^2$. The composites $V_{ij}$ have the Kähler potential $Z_iZ_j|V_{ij}|^2/I$ with $I\propto\prod_kZ_k^{1/3}$, by [the anomalous symmetry](https://arxiv.org/abs/hep-th/9804068) of Arkani-Hamed and Rattazzi. In the infrared, by their equation (19) for two colours,
+Let $m_i^2$ be the soft masses squared of the six doublets at short distance, small compared with $\Lambda_h^2$. The composites $V_{ij}$ have the Kähler potential $Z_iZ_j|V_{ij}|^2/I$ with $I\propto\prod_kZ_k^{1/3}$, by [the anomalous symmetry](https://arxiv.org/abs/hep-th/9804068) of Arkani-Hamed and Rattazzi. In the infrared, by their equation (19) for two colours (their equation (22) for $Sp(k)$ is printed with the factor $\frac{2k-1}{2k+1}$, where their potential gives $\frac{2k-2}{2k+1}$, in agreement with (19) at $k=1$),
 
 $$
  m_{ij}^2=m_i^2+m_j^2-\tfrac13\sum_{k=1}^6m_k^2 .                                                        \tag{2}

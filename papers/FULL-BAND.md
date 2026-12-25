@@ -99,6 +99,8 @@ In section 1 the 48 carry no weak charge.
 
 This is the coupling rule of the exotic quark of $E_6$ ([Hewett and Rizzo 1989](https://doi.org/10.1016/0370-1573(89)90071-9)), read as a rule for bound states. If $S$ is light and the families are heavy, the 48 labels form the level with one heavy constituent, together with colour octets and sextets. Pairs of charge $\frac43$ contain two heavy constituents.
 
+**Two ways that fail.** The weak group could act on the constituents chirally. The condensate then breaks it at the binding scale, as in technicolour, and the pairs are no weak multiplets. A gauged vector force between families could raise the unwanted ones. Its contribution to the squared mass is positive and vanishes for the family singlet, so the singlet stays the lightest.
+
 So there are two halves of an answer. The five labels give the band and the number three, without the weak force. The common partner gives all charges of the 48, with the number three put in. A theory with both needs a weak isospin that does not act on the constituents, or a force that raises the weak triplet $QQ$. The [next note](TWO-SIDES.md) has the weak charges, for heavy constituents of the types $Q,U,D$ in two families, and derives the number three from the two.
 
 ## 7. Inputs and limits
@@ -119,6 +121,7 @@ So there are two halves of an answer. The five labels give the band and the numb
 | Result | Novelty judgment |
 |:--|:--|
 | Goldstone bosons of pseudoreal groups, their alignment, and masses from gauge fields | **Known**, see sections 1 and 2. |
+| Goldstone bosons of $SU(2n)/Sp(2n)$ with the charges of a unified theory or of three families | **Known.** [Arkani-Hamed et al.](https://arxiv.org/abs/1608.01675) have $SU(10)/Sp(10)$ with $24+10+\overline{10}$ of $SU(5)$. [Berger, Long and Turner](https://arxiv.org/abs/1906.05157) have $SU(12)/Sp(12)$ from three families of $Q$ and $L$ under a confining weak force. |
 | Coloured pairs among them | **Known** for one quark doublet ([Holdom 2011](https://arxiv.org/abs/1107.3167)). For a unitary group with other constituents [Kilic, Okui and Sundrum](https://arxiv.org/abs/0906.0577) remark on a spectrum like that of scalar partners. |
 | The count that selects two and three | **Known**, [Rivero 2024](https://arxiv.org/abs/2407.05397). |
 | The $15+\overline{15}+24$ as the light Goldstone bosons, the place of the six and the relations (2) | **New here to our knowledge.** An application of known theorems. A search on INSPIRE and arXiv found no paper that reads such bosons as three families. |

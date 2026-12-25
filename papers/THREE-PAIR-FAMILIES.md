@@ -197,6 +197,8 @@ In the example the conditions hold for $1.35\lt y\lt2.47$. In this window the sh
 | The sign of Higgs exchange between a weak doublet and a singlet | **Known**, [Oncala and Petraki](https://arxiv.org/abs/2101.08666). It is attractive for even $\ell+s$. |
 | Repulsion by annihilation into the Higgs multiplet | **Known** for heavy quarks, [Ishiwata and Wise](https://arxiv.org/abs/1103.0611). |
 | The split into $\frac12n(n+1)$ and $\frac12n(n-1)$ family channels, and the rank one of the annihilation | **New here to our knowledge.** Elementary. |
+| Triangular numbers and three families of pairs of light quarks | **Known**, [Rivero 2007](https://arxiv.org/abs/0710.1526). With $r$ light quarks of one charge and $s$ of the other, equal numbers of states ask for $2n=rs$ and $r=s\pm1$, so the number $n$ of families is triangular. The paper also remarks that the three pairs of charge $\pm\frac43$ form no weak doublet. |
+| Composite fermions in the symmetric representation, $\frac12n(n+1)$ of them | **Known** in chiral gauge theories, [Bolognesi, Konishi and Shifman](https://arxiv.org/abs/1712.04814), Eq. 37. |
 | Equal numbers $\frac12n(n+1)=n^2-1$ as a reason for three families | **Not found** in a search of 23 December 2026. Elementary. |
 | A Higgs doublet in the singlet place next to three families | **Close precedent** with a family $SU(3)$ and Goldstone multiplets, [Kugo and Yanagida 1984](https://doi.org/10.1016/0370-2693%2884%2990007-8). |
 | Theorem 2 with the strengths $3:0:3$ for the ten labels, the levels (4) and Proposition 3 | **New here to our knowledge.** |
