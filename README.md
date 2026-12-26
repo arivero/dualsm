@@ -77,6 +77,13 @@ Diquarks and mesons can cancel fermion loops when the couplings follow from the 
 
 The quintic has unitary family stabilizer $SO(3)\times\mathbb Z_5$. Extending its action to steriles and Higgs fields can protect an 84-state matter kernel and three equal Dirac neutrino masses. The extension requires extra assumptions. It permits a baryon-changing contact and has an obstruction to gauging the discrete symmetry with just this matter.
 
+[Quark flavour in the quintic interaction of three SU(5) tens](papers/QUINTIC-FLAVOUR.md) · [PDF](papers/QUINTIC-FLAVOUR.pdf) · [Exact checks](scripts/quintic_flavour.py)
+
+| Test | What it distinguishes |
+|---|---|
+| Two-family zero | Every holomorphic quintic of three commuting tens has this zero. Six coefficients in one baryon sector fix the opposite sector. |
+| Equal singular values | With the invariant species metric the confined vertex predicts a sharp lower bound for repeated up flavours. A general unified quintic can fail it. The down-pair fractions test the additional alignment of right and left up rotations. Measurements of these coefficients are missing. |
+
 ## Scalar families with partially broken SU(5)
 
 [Orthogonal spectrum](papers/ORTHOGONAL-GAP.md) · [PDF](papers/ORTHOGONAL-GAP.pdf) · [Generator test](scripts/orthogonal_gap.py) · [Issue 25](https://github.com/arivero/dualsm/issues/25)
