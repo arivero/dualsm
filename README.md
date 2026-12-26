@@ -65,6 +65,14 @@ Diquarks and mesons can cancel fermion loops when the couplings follow from the 
 | Twelve singlets | The argument allows one assignment of $R$ charges, that of issue 21, and needs at least twelve singlets in place of 24. The texture with twelve is unique up to exchanges of flavours. A microscopic origin of the twelve is not known. New here to our knowledge. |
 | Dependence on the top mass | The light superpotential contains the top mass only through the matched colour scale. The breaking scale follows the power 5/16. Broken magnetic vectors are flavour currents, so their mass says nothing about the gluon. |
 
+## Can confinement select three chiral families?
+
+[Chiral families](papers/CHIRAL-FAMILIES.md) · [PDF](papers/CHIRAL-FAMILIES.pdf) · [Exact checks](scripts/chiral_families.py) · [Issue 26](https://github.com/arivero/dualsm/issues/26)
+
+| Result | Evidence and status |
+|---|---|
+| Three composite tens and three elementary antifives | Conditional on symplectic s-confinement, no neutral constituents, positive one-loop gauge coefficients and minimum spectator index. The quintic interaction vanishes in every family plane. Relaxing minimality admits zero through four families. The general generation problem is open. The gauge budget excludes ordinary elementary breaking to the Standard Model subgroup. |
+
 ## Scalar families with partially broken SU(5)
 
 [Orthogonal spectrum](papers/ORTHOGONAL-GAP.md) · [PDF](papers/ORTHOGONAL-GAP.pdf) · [Generator test](scripts/orthogonal_gap.py) · [Issue 25](https://github.com/arivero/dualsm/issues/25)
