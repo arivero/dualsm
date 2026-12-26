@@ -100,6 +100,10 @@ The quintic has unitary family stabilizer $SO(3)\times\mathbb Z_5$. Extending it
 
 ## Can one force bind the full 15 + 24, and where are the 3 + 3?
 
+[A flavour vector separates the six upper pairs](papers/FIVE-FLAVOUR-VECTOR.md) · [PDF](papers/FIVE-FLAVOUR-VECTOR.pdf) · [Checks](scripts/five_flavour_vector.py)
+
+For the original five flavours a vector force rotating $u,c$ puts the largest spacing inside the 54 after the first 48 and predicts a radiative width ratio. The mass ordering tolerates a specified finite error in the effective theory. The weak charges remain open. The proposed weak doublets require at least a 19% change in the leading four-meson scattering tensor if the action closes on the 24 mesons, even allowing a nonadditive current.
+
 [One light singlet among three quark-like families](papers/ONE-LIGHT-SINGLET.md) · [PDF](papers/ONE-LIGHT-SINGLET.pdf) · [Checks](scripts/one_light_singlet.py) · [A lighter down singlet splits the 15 + 24](papers/TWO-SIDES.md) · [PDF](papers/TWO-SIDES.pdf) · [Checks](scripts/two_sides.py) · [A binding law for the 15 + 24](papers/FULL-BAND.md) · [PDF](papers/FULL-BAND.pdf) · [Checks](scripts/full_band.py) · [The question](https://github.com/arivero/dualsm/issues/24)
 
 | Result | Evidence and status |
