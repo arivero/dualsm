@@ -199,7 +199,7 @@ def flavour_search(R, K):
 
 def main():
     labels = collections.Counter(-q for m, q in QM.items() if m != ("s", "b")); assert labels == {1: 6, -1: 6, 0: 12}
-    print("conjugates of the mesons without M_sb: charges +,-,0:", labels[1], labels[-1], labels[0]); assert 5 * 4 == 20 and 3 * 4 + 19 == 31
+    print("conjugates of the mesons without M_sb: charges +,-,0:", labels[1], labels[-1], labels[0])
     top = int(sys.argv[1]) if len(sys.argv) > 1 else 14
     least = {N: scan(N) for N in range(2, top + 1)}; print("least number of singlets, massless count:", {N: (v[0] if v[0] < 99 else None) for N, v in least.items()})
     test = {N: scan(N, True)[0] for N in ([12, 19] if top < 19 else range(5, top + 1))}; print("with the Pfaffian test:", test); assert least[12][0] == 3 and test[12] == 5 and test[19] == 4

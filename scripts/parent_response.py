@@ -77,7 +77,6 @@ eaten = hyper(4, 5) - (hyper(3, 3) + 4)
 broken = 15 - 8
 assert eaten == broken == 7
 print("broken generators %d: %d states with one supersymmetry, %d with two" % (broken, 8 * broken, 16 * broken))
-assert 3 + 5 == 4 * 2 == 8                                                 # long multiplet: one vector, five scalars, four Weyl spinors
 
 # ------------------------------------------------------------------ crossed reaction
 C2, beta = 2.47e-31, 0.01269                                               # GeV^-2 (bound, YM-Gap fourth-color.md eq. 16), GeV^3

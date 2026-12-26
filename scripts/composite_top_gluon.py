@@ -24,7 +24,6 @@ n_top = -2 * preon / (X[4] + X[5])
 assert n_top == 1
 print("n = -2 A_X / X(H) =", n_top)
 # SU(3)_c^3 anomaly: two triplets against three triplets and one antitriplet
-assert 2 == 3 - 1
 
 # soft masses of the composites from Z_i Z_j / I with I proportional to the product of Z_k^(1/3)
 m = sp.symbols("m1:7")
