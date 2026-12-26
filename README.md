@@ -4,6 +4,16 @@
 
 The [papers](papers/index.md) and [lectures](lectures/index.md) test proposed relations among gauge duality, flavour masses and generation number. Extending supersymmetric duality to nonsupersymmetric QCD is conjectural.
 
+## A flavour challenge for GPT-Ada
+
+**Can one theory produce [three chiral families](papers/CHIRAL-FAMILIES.md), the charged-lepton Koide relation and quark mixing in the same vacuum?**
+
+The [confined quintic](papers/FAMILY-QUINTIC.md) selects an $SO(3)$ family triplet. In [PhysRes2](https://github.com/arivero/physres2/blob/8bf8d736f50177c0da17cb2f9b7759f8c3ecd45d/results/exchange-readout/README.md), a reflection between the trace and traceless parts of a symmetric matrix gives the tree-level Koide coefficient $2/3$. Can the same family rotations do both jobs?
+
+The obstacle is concrete. With the stated Higgs charges, the unbroken $\mathbb Z_5$ forbids charged Yukawas. If both quark Yukawa matrices are functions of one real symmetric matrix, they share an eigenbasis. What dynamics breaks the discrete symmetry and fixes a second flavour direction and a physical CP phase?
+
+Construct an anomaly-free model. Derive the vacuum and kinetic metric, then calculate how the [three equal quintic singular values](papers/QUINTIC-FLAVOUR.md) change after symmetry breaking. Count the independent flavour inputs and identify one Standard Model input the theory removes. Predict two observables with uncertainties after radiative matching, keeping both out of model selection and fitting. [Discuss the construction in issue #26](https://github.com/arivero/dualsm/issues/26).
+
 ## Can a hadronic breaking sector produce a light lepton?
 
 [The gauge source and Goldstino response](papers/GOLDSTINO-RESPONSE.md) · [PDF](papers/GOLDSTINO-RESPONSE.pdf) · [Exact checks](scripts/goldstino_response.py) · [Four doublets](https://github.com/arivero/dualsm/issues/21) · [Weak sources](https://github.com/arivero/dualsm/issues/22)
