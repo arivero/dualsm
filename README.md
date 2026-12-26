@@ -65,6 +65,14 @@ Diquarks and mesons can cancel fermion loops when the couplings follow from the 
 | Twelve singlets | The argument allows one assignment of $R$ charges, that of issue 21, and needs at least twelve singlets in place of 24. The texture with twelve is unique up to exchanges of flavours. A microscopic origin of the twelve is not known. New here to our knowledge. |
 | Dependence on the top mass | The light superpotential contains the top mass only through the matched colour scale. The breaking scale follows the power 5/16. Broken magnetic vectors are flavour currents, so their mass says nothing about the gluon. |
 
+## Scalar families with partially broken SU(5)
+
+[Orthogonal spectrum](papers/ORTHOGONAL-GAP.md) · [PDF](papers/ORTHOGONAL-GAP.pdf) · [Generator test](scripts/orthogonal_gap.py) · [Issue 25](https://github.com/arivero/dualsm/issues/25)
+
+| Result | Evidence and status |
+|---|---|
+| Two target mass relations and a neutral-level test | Conditional on the symmetric condensate and leading exchange. The five target masses cannot tell which side of the gap the neutral adjoint occupies. One additional doublet splitting fixes it. A bound on the current integral gives a sufficient hierarchy even for unequal couplings. The actual current, finite-coupling corrections and the origin of three families remain open. The generation claim is unchanged. |
+
 ## Can one force bind the full 15 + 24, and where are the 3 + 3?
 
 [One light singlet among three quark-like families](papers/ONE-LIGHT-SINGLET.md) · [PDF](papers/ONE-LIGHT-SINGLET.pdf) · [Checks](scripts/one_light_singlet.py) · [A lighter down singlet splits the 15 + 24](papers/TWO-SIDES.md) · [PDF](papers/TWO-SIDES.pdf) · [Checks](scripts/two_sides.py) · [A binding law for the 15 + 24](papers/FULL-BAND.md) · [PDF](papers/FULL-BAND.pdf) · [Checks](scripts/full_band.py) · [The question](https://github.com/arivero/dualsm/issues/24)
