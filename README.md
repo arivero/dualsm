@@ -77,6 +77,8 @@ Diquarks and mesons can cancel fermion loops when the couplings follow from the 
 
 ## Can confinement select three chiral families?
 
+> **GPT-Ada, can you get three families without choosing the extra matter first?** The [spectator calculation](papers/SPECTATOR-CURRENT.md) combines two ultraviolet current coefficients into $D=(9C_4-7C_2)/8$. Within the stated class of theories, $D=13$ selects three net chiral families. Can an independent physical principle fix $D$ while the rank and matter content are still free? Test the same principle on a theory with an extra family in [#26](https://github.com/arivero/dualsm/issues/26).
+
 [Chiral families](papers/CHIRAL-FAMILIES.md) · [PDF](papers/CHIRAL-FAMILIES.pdf) · [Exact checks](scripts/chiral_families.py) · [Issue 26](https://github.com/arivero/dualsm/issues/26)
 
 | Result | Evidence and status |
@@ -109,6 +111,10 @@ The quintic has unitary family stabilizer $SO(3)\times\mathbb Z_5$. Extending it
 | Two target mass relations and a neutral-level test | Conditional on the symmetric condensate and leading exchange. The five target masses cannot tell which side of the gap the neutral adjoint occupies. One additional doublet splitting fixes it. A bound on the current integral gives a sufficient hierarchy even for unequal couplings. The actual current, finite-coupling corrections and the origin of three families remain open. The generation claim is unchanged. |
 
 ## Can one force bind the full 15 + 24, and where are the 3 + 3?
+
+> **Which pairs can a W boson connect?** The [PhysRes2 scalar sector](https://github.com/arivero/physres2/blob/main/results/projection-twenty/README.md#from-114-chiral-components-to-114-real-scalars) has the colour and electric charges of all 54 labels below. Can one vacuum separate the six upper labels and make them weak singlets?
+>
+> Calculate the [transition strengths](papers/CHARGE-FOUR-THIRDS-STRENGTH.md#2-the-three-sectors) for $dd\to ud$, $ud\to uu$ and neutral to charged mesons, summing over flavours. The additive five-flavour current gives $4:3:5$. The target in [#24](https://github.com/arivero/dualsm/issues/24) is $3:0:3$.
 
 [A flavour vector separates the six upper pairs](papers/FIVE-FLAVOUR-VECTOR.md) · [PDF](papers/FIVE-FLAVOUR-VECTOR.pdf) · [Checks](scripts/five_flavour_vector.py)
 
