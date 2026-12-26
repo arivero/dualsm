@@ -84,6 +84,12 @@ The quintic has unitary family stabilizer $SO(3)\times\mathbb Z_5$. Extending it
 | Two-family zero | Every holomorphic quintic of three commuting tens has this zero. Six coefficients in one baryon sector fix the opposite sector. |
 | Equal singular values | With the invariant species metric the confined vertex predicts a sharp lower bound for repeated up flavours. A general unified quintic can fail it. The down-pair fractions test the additional alignment of right and left up rotations. Measurements of these coefficients are missing. |
 
+[Can a current determine the spectator content?](papers/SPECTATOR-CURRENT.md) · [PDF](papers/SPECTATOR-CURRENT.pdf)
+
+| Proposed measurement | Evidence and status |
+|---|---|
+| Two ultraviolet current coefficients and a background anomaly | A conditional discriminator for the spectator sector, with a threshold-insensitive alternative under an exact R symmetry. The generation question remains open. Both the high-energy coefficients and the charge assignment need independent support. |
+
 ## Scalar families with partially broken SU(5)
 
 [Orthogonal spectrum](papers/ORTHOGONAL-GAP.md) · [PDF](papers/ORTHOGONAL-GAP.pdf) · [Generator test](scripts/orthogonal_gap.py) · [Issue 25](https://github.com/arivero/dualsm/issues/25)
