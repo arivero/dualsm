@@ -352,6 +352,16 @@ With a 125 GeV Higgs aligned with the vacuum, the section 5 charge-$4/3$ Dirac t
 |---|---|
 | A neutral spinor from the exotic scalar and its proposed Weyl partner | For the ordinary coloured charge list augmented by the exotic, with singlets of charge $0,\pm1$, gauge and mixed gravitational anomaly cancellation force vectorlike coloured multiplicities. One doubly charged singlet in the explicit enlarged charge table permits a chiral alternative. The colour singlet $S^\dagger X$ has zero electric charge. In a finite-size two-body test even an identically vanishing elastic charge form factor leaves a strictly positive dipole polarizability and a calculable interaction with visible charges. A local two-boundary model gives an anomaly-free hidden completion with one chiral $+4/3$ exotic per family and a calculable massive singlet. Its charges belong to a separate gauge sector. The physical spectrum and any dark-matter identification remain open. [Calculation](papers/CHARGE-FOUR-THIRDS-NEUTRAL-FERMION.md) · [PDF](papers/CHARGE-FOUR-THIRDS-NEUTRAL-FERMION.pdf) |
 
+## Can two Koide conditions select a realistic Higgs direction? · 26 December 2026
+
+[Research note](papers/koide-reverse/README.md) · [PDF](papers/koide-reverse/koide-reverse.pdf) · [LaTeX](papers/koide-reverse/koide-reverse.tex) · [Calculation](papers/koide-reverse/reverse.py) · [Results](papers/koide-reverse/results.txt)
+
+| Result | Evidence and scope |
+|---|---|
+| A sharp charm bound | At the [printed CICY 2544 geometry](https://arxiv.org/abs/2612.12480v1), every up-Higgs direction gives $y_c/y_t\geq 0.00352960\ldots$, above all four [high-scale reference ratios](https://arxiv.org/pdf/2510.01312v2#page=16). This test of the paired texture is independent of Koide. |
+| Two Koide conditions and a mixing test | Integer elimination and interval checks give six positive-root solutions and six signed alternatives for the rounded central matrices. All give $y_\mu/y_e<145$ against about 211. The positive branches also miss the third CKM column under the stated up hierarchy. |
+| What remains open | Rotating the light Higgs alone fails at this benchmark. The fitted kinetic changes illustrate what a new vacuum would need to supply. A new geometry must pass the minor bound and determinant test with its own overlaps, kinetic matrices and thresholds. No dynamical selection or human review is claimed. |
+
 ## A symmetric up Yukawa and charged-lepton matching · 1–2 December 2026
 
 | Result | Evidence and status |

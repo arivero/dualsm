@@ -1,0 +1,521 @@
+% Standalone note. Compile twice with pdflatex. The plot is embedded.
+\RequirePackage{fix-cm}
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage[sc]{mathpazo}
+\usepackage{tgpagella}
+\usepackage[scale=0.88]{tgheros}
+\renewcommand{\ttdefault}{lmtt}
+\usepackage{microtype}
+\usepackage[a4paper,left=26mm,right=26mm,top=25mm,bottom=25mm,
+  headheight=24pt,headsep=16pt,footskip=30pt]{geometry}
+\usepackage{booktabs,tabularx,array,ragged2e}
+\usepackage{xcolor,tikz}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
+\usepackage{bookmark}
+\definecolor{ink}{HTML}{172B3B}
+\definecolor{teal}{HTML}{006B66}
+\definecolor{rust}{HTML}{A04420}
+\definecolor{quiet}{HTML}{475F6E}
+\definecolor{linegray}{HTML}{B9CACD}
+\definecolor{soft}{HTML}{EDF5F4}
+\definecolor{papertext}{HTML}{18222A}
+\hypersetup{colorlinks=true,linkcolor=teal,urlcolor=teal,citecolor=teal,
+ pdfdisplaydoctitle=true,pdftitle={Can two Koide conditions select a realistic Higgs direction?},
+ pdfsubject={An exhaustive fixed-geometry search and a sharp charm bound},
+ pdfkeywords={particle physics, Standard Model, Koide, flavour, string geometry}}
+\urlstyle{same}
+\pagestyle{fancy}
+\fancyhf{}
+\newcommand{\smallcaptext}[1]{{\sffamily\bfseries\fontsize{8.6}{10}\selectfont\textls[100]{#1}}}
+\fancyhead[L]{\color{quiet}\smallcaptext{THE MISSING PARAMETER}}
+\fancyhead[R]{\color{quiet}\smallcaptext{REVERSE SEARCH}}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{linegray}\leaders\hrule height .45pt\hfill}}
+\fancyfoot[L]{\sffamily\small\color{quiet}26 December 2026}
+\fancyfoot[R]{\sffamily\bfseries\color{ink}\thepage}
+\fancypagestyle{opening}{\fancyhead[L]{\color{teal}\smallcaptext{CALCULATION NOTE}}%
+ \fancyhead[R]{\color{quiet}\smallcaptext{26 DECEMBER 2026}}%
+ \fancyfoot[L]{\color{quiet}\smallcaptext{REVERSE SEARCH}}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6.3pt plus .6pt minus .4pt}
+\setlength{\emergencystretch}{1.3em}
+\linespread{1.085}
+\raggedbottom
+\renewcommand{\arraystretch}{1.15}
+\newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
+\newcommand{\topic}[3]{\clearpage\phantomsection\pdfbookmark[1]{#3}{sec#1}%
+ {\color{teal}\smallcaptext{#1\hspace{1em}#2}\par}\vspace{.5pt}%
+ {\fontsize{22.3}{25.8}\selectfont\color{ink}\bfseries\RaggedRight #3\par}\vspace{1.8pt}}
+\newcommand{\subhead}[1]{\par\addvspace{7pt}{\sffamily\fontsize{12.1}{14}\selectfont\bfseries\color{teal}#1\par}\nobreak\vspace{-2.7pt}}
+\newcommand{\aside}[1]{\par\addvspace{6pt}\begingroup\small\color{quiet}\RaggedRight #1\par\endgroup}
+\newcommand{\emline}[1]{\par\addvspace{7pt}\begingroup\color{ink}\fontsize{13.1}{17}\selectfont\itshape #1\par\endgroup}
+\newcommand{\sectitle}[1]{{\leavevmode\sffamily\bfseries\color{ink}#1}}
+\newcommand{\su}{\mathrm{SU}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\mz}{M_Z}
+\newcommand{\gut}{M_{\mathrm{GUT}}}
+\newcommand{\msbar}{\overline{\mathrm{MS}}}
+\newcommand{\Rde}{\mathcal R_{d/e}}
+\newcommand{\paper}[2]{\href{https://arxiv.org/abs/#1}{#2}}
+\newcommand{\gitref}[2]{\href{https://github.com/#1}{#2}}
+\newcommand{\dm}[2]{\href{https://arxiv.org/html/2612.12480\##1}{#2}}
+\newcommand{\Kinv}{K_{d^{-1}}}
+\newcommand{\Kle}{K_\ell}
+\newcommand{\ahs}{\href{https://arxiv.org/pdf/2510.01312v2\#page=16}{AHS, Table 6}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\abs}[1]{\left|#1\right|}
+\begin{document}
+\color{papertext}
+\thispagestyle{opening}
+\pdfbookmark[0]{Can two Koide conditions select a realistic Higgs direction?}{reverse}
+{\fontsize{26}{30}\selectfont\bfseries\color{ink}
+Can two Koide conditions select\\a realistic Higgs direction?\par}
+{\color{teal}\itshape\large A reverse search in the CICY \(2544/\mathbb Z_2\) compactification\par}
+
+The earlier Koide test of the DeepMind compactification found a light
+Higgs direction that satisfies two empirical mass rules. That left a much harder question.
+If we impose those rules first and then look at the other data, does
+\emph{any} direction work?
+
+For the central matrices printed by
+\paper{2612.12480v1}{Chervonyi and Ruehle (CR)}, the answer is no.
+There are exactly six positive-root solutions for the two independent
+ratios of Higgs magnitudes. The one that comes closest to the observed
+strange-to-down hierarchy gives \(y_s/y_d=19.86\). Yet even this solution,
+the best of the six for charged leptons, gives \(y_\mu/y_e=129.43\).
+The corresponding reference values are \(19.81\) and \(210.69\).
+Changing signs in either sum raises the second maximum only to \(144.47\).
+
+\subhead{A separate obstruction in the up sector}
+The two empirical rules involve no up quark. Nevertheless, removing both rules
+still leaves an obstacle. Every choice of the up-type Higgs, with arbitrary
+phases, obeys the sharp inequality
+\[
+  \boxed{\displaystyle \frac{y_c}{y_t}\ \geq\ 0.00352960\ldots}
+ \qquad\text{at the printed geometry.}
+\]
+The four high-scale reference values range from \(0.00265\) to \(0.00281\).
+The lower bound comes from a pair of entries in a matrix of overlaps. Changing
+the relative weights of the Higgs modes cannot remove it.
+
+\subhead{Which comparisons are being made?}
+All these tests use Yukawa singular values at \(2\times10^{16}\) GeV.
+For comparison we use the 2024-input results of
+\paper{2510.01312v2}{Antusch, Hinze and Saad (AHS)}, with supersymmetric
+matching at \(3\) TeV and zero extra threshold corrections. Their
+\(\tan\beta=30\) column is close to the CR value \(27.56\).
+The comparison is conditional on the running and matching assumptions.
+Here are the four columns of \ahs{} in dimensionless ratios.
+
+{\small\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}
+\toprule
+\sectitle{High-scale reference} & $\tan\beta=5$ & 10 & 30 & 50\\
+\midrule
+$y_\mu/y_e$ & 210.665&210.669&210.692&210.756\\
+$10^3 y_c/y_t$&2.788&2.810&2.769&2.654\\
+$y_d y_s y_b/(y_e y_\mu y_\tau)$&0.4307&0.4298&0.4331&0.4266\\
+\bottomrule
+\end{tabularx}\par}
+
+The six solutions exhaust the directions for the \emph{rounded central
+matrices}. The underlying geometry can change. To see what such a change
+would have to accomplish, we construct an effective example that fits
+seven Yukawas and all four quark mixing parameters while obeying the two
+rules. Its two remaining mass predictions can then be checked.
+
+\topic{01}{THE INVERSE PROBLEM}{All six positive solutions}
+
+Let \(D=(y_d,y_s,y_b)\) and \(L=(y_e,y_\mu,y_\tau)\) be in increasing mass
+order. We test the two choices of inputs in
+\href{https://arxiv.org/html/2606.10060\#S2}{Rivero's inverse-down proposal},
+here imposed together at the unification scale.
+\[
+ K_\sigma(p)=\frac{\sum p_i}{(\sum\sigma_i\sqrt{p_i})^2},\qquad
+ K_{+++}(1/D)=K_{+++}(L)=2/3 .
+\]
+This choice of scale is an additional hypothesis. The accurate original
+charged-lepton relation concerns pole masses. The mixed
+\paper{1111.7232}{negative-strange, charm, bottom tuple} is a separate test.
+
+At fixed geometry, \dm{A2}{CR, Eqs.~(B.6)--(B.7)} give \(Y_d=X A\),
+\(Y_e=B X\) after phases irrelevant to the spectra are removed. Write
+\(X\propto\diag(1,\sqrt{x},\sqrt{y})\), with entries proportional to
+\(|\hat v^d_i|/\sqrt{K_{H_i}}\) in order \(45,35,34\). All \(x,y>0\) are
+allowed in this search. A vanishing component would force a massless
+charged particle. The matrices are
+\[
+ A=K_Q^{-1/2}I_d(K_D^{-1/2})^{\mathsf T},\qquad
+ B=K_L^{-1/2}I_e K_U^{-1/2}.
+\]
+The printed \(K_Q,K_U\) are diagonal. The right transpose in \(A\)
+matters. The singular values of \(Y_d\) and \(Y_e\) have a fixed
+product ratio \(|\det A/\det B|=0.24052\). Their shapes can vary.
+
+{\small\begin{tabularx}{\linewidth}{@{}rYrrr@{}}
+\toprule
+&\sectitle{Unit Higgs magnitudes, ordered \(45,35,34\)}
+& \(y_s/y_d\)&\(y_\mu/y_e\)& \(t_b\)\\
+\midrule
+1 & \((0.953628,0.266907,0.139121)\)&21.65&35.49&0.05305\\
+\textbf{2}& \(\mathbf{(0.919459,0.391630,0.034938)}\)&\textbf{19.86}&\textbf{129.43}&0.02659\\
+3 & \((0.029957,0.121604,0.992126)\)&22.36&17.27&0.99796\\
+4 & \((0.029934,0.999410,0.016813)\)&36.83&74.06&0.93893\\
+5 & \((0.003698,0.764720,0.644352)\)&23.89&23.06&0.99993\\
+6 & \((0.003759,0.885943,0.463779)\)&26.40&20.51&0.99987\\
+\midrule
+& \ahs, \(\tan\beta=30\)&19.81&210.69&---\\
+\bottomrule
+\end{tabularx}\par}
+\aside{\(t_b\) measures the tilt of the bottom left singular vector away from the first basis direction.
+Section 04 relates it to a measurable combination of quark mixing angles.}
+
+The six remaining solutions of the algebraic search require one negative
+root in one sector. Four use a negative electron root, two a negative
+inverse-bottom root. Overall sign reversals change nothing. Even for a signed
+choice, the muon-to-electron ratio stays below 145. A common rescaling of
+the light families, including a common threshold factor, leaves that ratio
+untouched.
+
+\topic{02}{EXHAUSTIVENESS}{How to count the directions}
+
+For a triple of positive singular values \(s_i\) define \(a=\sum s_i\),
+\(b=\sum_{i<j}s_i s_j\), \(c=\prod s_i\). Put \(T=\sum s_i^2\),
+\(U=\sum_{i<j}s_i^2s_j^2\), \(P=c^2\), and \(H=a^2\).
+A signed Koide solution satisfies \((\sum_i\sigma_i\sqrt{s_i})^2=3a/2\).
+Its sum of pairwise signed root products is \(a/4\). Squaring once more gives
+\((a^2-16b)^2=1536ac\). Using \(2b=H-T\) and \(2ac=b^2-U\) yields
+\begin{align}
+ 143H^2-272TH+128T^2-768U&=0,\\
+ (8T-7H)^4-1536^2 H P&=0.
+\end{align}
+For \(1/D\) use the pair products instead, exploiting scale invariance.
+This replaces \((T,U,P)\) for \(D\) by \((U,TP,P^2)\).
+
+\subhead{Removing spurious roots}
+Only the upper root of (1) has \(H>T\). A common root satisfying that
+inequality reconstructs \(a=\sqrt H\), since \((H-T)^2=4U+8\sqrt{HP}\).
+As a function of \(a>\sqrt T\) the difference of the two sides is strictly
+convex, initially negative and eventually positive. There is only one root.
+The sign of \(8T-7H\) selects the sign of the product of the three roots
+when their sum is positive. To check the converse, put \(q=\sqrt{3a/2}\).
+Then \((q^2-a)^2-4b=\pm 8q\sqrt c\). Moving the right side to the left
+gives the quartic with roots \(\sum_i\sigma_i\sqrt{s_i}\) of the indicated
+sign product. Since \(q>\sqrt a\), only all-positive signs or a minus
+on the smallest root can occur.
+
+\subhead{The finite computation}
+The principal minors of \(AA^\dagger\) and \(B^\dagger B\) are rational
+for the printed decimals. The diagonal normalization factors occur twice.
+Weight the minors by the corresponding products of \(1,x,y\) to obtain the
+three elementary invariants. Eliminating \(H\) in each sector gives two
+polynomials of total degrees 16 and 8. For reproducibility, the resultant
+of (1) and (2) divided by a nonzero constant is
+\begin{align*}
+ &(T^2-196U)^4+1533126639616 P^2 (T^2-6U)\\
+ &\qquad -PT(12811264 T^4+5063188480 T^2U+172778045440 U^2).
+\end{align*}
+
+The exact integer resultants eliminating either coordinate have degree
+128. In each, FLINT isolates 128 distinct roots with twelve positive real
+roots. Interval evaluation excludes 132 of the 144 possible pairs. For each
+survivor the program verifies a Krawczyk inclusion and contraction on a
+relative \(10^{-30}\) box, rules out the lower root of (1), and determines
+the signs. Bracketing the three eigenvalues of each Gram matrix by sign
+changes bounds the mass ratios. This count covers arbitrary relative phases,
+which leave these two spectra unchanged. It carries no error estimate for
+the underlying numerical geometry.
+
+\topic{03}{A SHARP BOUND}{Why charm cannot be made lighter}
+
+Write \(M=Y_u\) in the basis \(3,4,5\) of \dm{S3.SS3}{CR, Eq.~(3.23)}.
+It has zero diagonal. For each unordered pair \(e=ij\), both \(M_{ij}\)
+and \(M_{ji}\) use the same complex Higgs component \(h_e\),
+\[
+ M_{ij}=a_{ij}h_e,\qquad
+ a_{ij}=\frac{I^u_{ij}}{\sqrt{K_{Q_i}K_{U_j}}}.
+\]
+Absorb the common prefactor and the Higgs normalization into \(h_e\).
+Define \(w_e=|a_{ij}|^2+|a_{ji}|^2\),
+\(p_e^{(i)}=|a_{ij}|^2/w_e\), \(v_e=p_e^{(i)}(1-p_e^{(i)})\), and
+\(x_e=w_e |h_e|^2/\|M\|_F^2\). The three weights sum to one.
+Let \(\lambda_t\geq\lambda_c\geq\lambda_u\) be the squared singular
+values normalized to sum to one.
+
+\subhead{An identity for the nine minors}
+The normalized sum of squared two-by-two minors equals
+\(I_2=\lambda_t\lambda_c+\lambda_t\lambda_u+\lambda_c\lambda_u\).
+The three principal minors contribute \(x_e^2v_e\). For two different
+pairs \(e,f\) sharing index \(i\), the two other minors contribute
+\(x_ex_f[p_e^{(i)}(1-p_f^{(i)})+p_f^{(i)}(1-p_e^{(i)})]\). Thus
+\begin{equation}
+ I_2=\sum_e x_e v_e+
+ \sum_{e<f}x_ex_f\big(p_e^{(i)}-p_f^{(i)}\big)^2\ \geq\ \min_e v_e .
+ \label{minor}
+\end{equation}
+The three \(v_e\) from \dm{A2}{Table 8}, in order \(34,35,45\), are
+\(0.0000124578,\ 0.0799543,\ 0.2375513\).
+For AHS at \(\tan\beta=30\), \(I_2=0.00000766685\). Already the
+weakest part of (\ref{minor}) excludes that spectrum.
+
+\subhead{The sharp form}
+Number the pairs in the same order. Their shared factors imply
+\(P_*=\lambda_t\lambda_c\lambda_u=D_*x_1x_2x_3\) with
+\(D_*=|\det(a_{ij})|^2/\prod w_e=0.0545661\). The arithmetic--geometric
+mean bound on \(x_2(v_2-v_1)+x_3(v_3-v_1)\) gives
+\[
+ I_2-v_1\ge 2\sqrt{(v_2-v_1)(v_3-v_1)/D_*}\sqrt{P_*}
+       =1.17984\ldots\sqrt{P_*}.
+\]
+Let \(d\) be the smaller fraction of pair 1, so \(d(1-d)=v_1\).
+If \(\lambda_c<d\), then \(\lambda_c(1-\lambda_c)<v_1\), so
+\(I_2-v_1<\lambda_t\lambda_u\le\sqrt{P_*}\) since
+\(\lambda_t\lambda_u\le\lambda_c\). This is a contradiction. Hence \(y_c/y_t\ge\sqrt{d/(1-d)}=|a_{43}/a_{34}|\).
+The pure \(34\) direction attains equality with \(y_u=0\). For full rank
+the bound is an infimum. This argument makes no Koide assumption.
+
+\subhead{A target for the geometry}
+The limiting ratio is
+\( |I^u_{43}/I^u_{34}|\sqrt{K_{Q_3}K_{U_4}/(K_{Q_4}K_{U_3})}\).
+To reach the reference at \(\tan\beta=30\), this combination has to fall
+by at least \(21.55\%\) if the same oriented pair remains limiting and the prefactor
+of \(\sqrt{P_*}\) stays above one. A new texture or a differential threshold
+correction could also change the test.
+
+\topic{04}{QUARK MIXING}{A second test that survives rephasing}
+
+The up-quark obstruction might seem to make further tests redundant.
+But the calculation can ask whether imposing the two rules even preserves
+the mixing of the \emph{original approximate model}. That question is
+independent of how the experimental data were evolved.
+
+Let \(t,b\) now denote the unit top and bottom left singular vectors, and
+let \(e_1\) select \(Q_3\), the first row in the canonical basis. Define
+\[
+ t_b=\sqrt{1-|\langle e_1,b\rangle|^2},\qquad
+ W_b=\sqrt{|V_{ub}|^2+|V_{cb}|^2}=\sqrt{1-|\langle t,b\rangle|^2}.
+\]
+This is a test of the third CKM column. The triangle inequality for the
+operator norm of differences of rank-one projectors gives
+\[
+ |W_b-t_b|\leq\sqrt{1-|\langle e_1,t\rangle|^2}.
+\]
+
+\subhead{How tightly is the top direction fixed?}
+Allow \(y_c/y_t\leq0.004\) and \(y_u/y_t\leq10^{-5}\), a range containing
+the original CR point. With \(H_u=MM^\dagger/\|M\|_F^2\), write \(p_1,p_2\)
+for the first-row fractions in pairs 34 and 35. By the previous bound
+\(\lambda_t\leq p_1\). The spectral decomposition and (\ref{minor}) give
+\begin{align*}
+ (\lambda_t-\lambda_c)(1-|\langle e_1,t\rangle|^2)
+ &\leq \lambda_t-(H_u)_{11}\\
+ &\leq (p_1-p_2)x_2+p_1 x_3\leq k(I_2-v_1),\\
+ k&=\max\left(\frac{p_1-p_2}{v_2-v_1},\frac{p_1}{v_3-v_1}\right)
+   =4.20979\ldots .
+\end{align*}
+For the stated ratio limits \(r,s\), use \(I_2\le r^2+s^2+r^2s^2\)
+and \(\lambda_t-\lambda_c\ge(1-r^2)/(1+r^2+s^2)\).
+The resulting tolerance is \(|W_b-t_b|<0.003862\), uniform in phases.
+
+\subhead{The original mixing lies in a gap}
+Row 2 of Section 01 permits \(0.02273\lesssim W_b\lesssim0.03045\).
+Row 1 starts at \(0.04918\), and the other four lie above \(0.93\).
+Reconstruction from the original complex directions in CR Tables 6 and 8
+gives \(W_b=0.035593\) at the unification scale. The AHS reference gives
+\(0.03837\) for \(\tan\beta=30\). Neither fits in any of the six bands.
+Changing only the up-Higgs phases or orientation cannot close the gap.
+
+\begin{center}
+\begin{tikzpicture}[x=2.65cm,y=1cm,font=\sffamily\small]
+ \draw[quiet] (2,.04)--(6,.04);
+ \foreach \x in {2,3,4,5,6}{
+    \draw[quiet] (\x,0)--(\x,.08);
+    \node[below,quiet] at (\x,0) {\x};
+ }
+ \fill[teal!17] (2.2727,.13) rectangle (3.0451,.93);
+ \fill[teal!17] (4.9185,.13) rectangle (5.6909,.93);
+ \node[teal] at (2.66,.53) {Row 2};
+ \node[teal] at (5.30,.53) {Row 1};
+ \draw[thick,rust] (3.5593,.11)--(3.5593,1.04);
+ \draw[thick,ink,dashed] (3.8369,.11)--(3.8369,1.04);
+ \node[above left,rust] at (3.56,1) {CR};
+ \node[above right,ink] at (3.84,1) {AHS};
+ \node[quiet,right] at (6.06,.04) {$100 W_b$};
+\end{tikzpicture}
+\end{center}
+\aside{The comparison here uses high-scale mixing on both sides. The CKM matrix
+in CR Table 4 is instead reported at the \(Z\) mass. The signed branches are
+already excluded by the charged-lepton ratio and were not used for this test.}
+
+\topic{05}{AN EFFECTIVE CONSTRUCTION}{Which changes could repair the fit?}
+
+The calculation so far kept all the wave-function normalizations fixed.
+In a new vacuum, they can change together with the overlaps. To isolate
+what the normalizations alone would have to do, keep the holomorphic
+integrals fixed and vary the positive kinetic matrices. The resulting
+examples are targets for the geometry calculation.
+
+\subhead{One new parameter isolates the electron problem}
+Let \(n\) be the unit vector orthogonal to the first two columns of \(B\).
+Replace \(Y_e\) by \([1+(\xi-1)nn^\dagger]Y_e\), \(\xi>0\). This
+rescales one combination of the lepton doublets and leaves the first two
+columns unchanged. The kinetic eigenvalue in that direction is \(\xi^{-2}\)
+in the previous canonical basis.
+
+Impose both Koide conditions and \(y_\mu/y_e=210.692\). On a branch near
+row 2 the solution is
+\[
+ \xi=0.620362,\qquad |\hat v^d|=(0.912346,0.407836,0.035995).
+\]
+The following are checks against the same AHS column. They were not
+included in this three-equation solve. The construction was explored with
+the data known, so these checks are retrospective.
+
+{\small\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}
+\toprule
+& \(y_s/y_d\)&\(y_d/y_e\)&\(y_s/y_\mu\)&\(y_b/y_\tau\)\\
+\midrule
+Original Koide row 2 & 19.859 & 1.521 & 0.2334 & 0.6776\\
+One kinetic change &20.004 &2.455 &0.2331 &0.6773\\
+AHS reference &19.808 &2.461 &0.2314 &0.7606\\
+\bottomrule
+\end{tabularx}\par}
+
+The first three ratios are within about one per cent. Only two of them
+are independent once \(y_\mu/y_e\) is fixed. The bottom-to-tau discrepancy
+remains about eleven per cent. This correction, of size \(2.60\) in the
+kinetic term, is large compared with the quoted variation across numerical
+seeds. It also leaves the up-quark obstruction intact.
+
+\subhead{The two numbers an exact high-scale law predicts}
+A more ambitious test uses seven independent Yukawas and the four CKM
+parameters. For positive roots the largest entry of a Koide triple, given
+the two smaller ones, must be
+\[
+ F(a,b)=\left(2(\sqrt a+\sqrt b)+
+          \sqrt{3(a+b+4\sqrt{ab})}\right)^2 .
+\]
+Thus \(y_\tau=F(y_e,y_\mu)\) and \(y_d=1/F(1/y_s,1/y_b)\).
+Using the AHS central values fixes the two discrepancies before we choose
+a kinetic matrix. Any successful realization of these eleven inputs and the
+two laws must put \(y_d\) \textbf{1.74\% high} and \(y_\tau\)
+\textbf{5.26\% low}. The down shift fits inside the quoted
+\(1.92\%\) marginal uncertainty. The tau shift exceeds the \(0.10\%\)
+marginal uncertainty by a wide margin. These comparisons fix the other
+inputs at their central values. They are not a joint statistical test.
+
+\topic{06}{A NUMERICAL WITNESS}{Fitting the mixing angles as well}
+
+The following example keeps the holomorphic zeros, the pairing of the
+up-sector entries and the common normalization of \(U\) and \(E\).
+It changes eight real parameters of the kinetic terms in the original
+canonical basis and five real parameters of the effective Higgs directions.
+This choice of which entries to vary was made after exploring several
+alternatives. No minimality is claimed.
+
+Write \(Y^0\) for the original maps evaluated at the new directions.
+In family order as in \dm{A2}{CR, Appendix B}, use
+\[
+ Y_u=QY_u^0,\quad Y_d=QY_d^0D,\quad Y_e=LY_e^0 ,
+\]
+\begin{align*}
+ Q&=\diag(e^{q_1},e^{q_2},1),\qquad L=\diag(e^{l_1},e^{l_2},e^{l_3}),\\
+ D&=\diag(e^{d_1},1,e^{d_3})(1+h E_{31}).
+\end{align*}
+Here \(E_{31}\) has a single unit entry. Each nonsingular factor is a
+possible change of canonical frame for a positive kinetic form. For
+example the right factor \(D\) corresponds to \((D D^\dagger)^{-1}\)
+in the previous canonical basis. The shared left quark factor is essential.
+Nothing in this parametrization ensures that all these forms come from
+one Calabi--Yau metric.
+
+Multiply the three published complex down components by
+\((1,e^{a+i\phi},e^b)\) and the up components by \((1,e^c,e^d)\).
+Normalize each vector to unit length. The fitted parameters are
+
+{\small\begin{tabularx}{\linewidth}{@{}lY@{}}
+\toprule
+\sectitle{Inputs} & \sectitle{Fitted values, rounded}\\
+\midrule
+\(q_1,q_2\) & \(-0.083346,\ -0.420591\)\\
+\(d_1,d_3,h\) & \(0.489309,\ 0.474751,\ 0.476903\)\\
+\(l_1,l_2,l_3\) & \(-0.370392,\ -0.438530,\ 0.609567\)\\
+\(a,b,c,d,\phi\) & \(0.358352,\ 0.141568,\ -0.122818,\ 0.165160,\ 0.088517\)\\
+\bottomrule
+\end{tabularx}\par}
+
+For \(\tan\beta=30\) the program divides the AHS entries by \(\sin\beta\)
+for up and \(\cos\beta\) for down and leptons. At full precision, the seven
+selected Yukawas and the CKM parameters
+\((0.22702,0.03823,0.00337,1.139)\) in radians are recovered together with
+both Koide conditions. The quark invariant is \(J=2.5635\times10^{-5}\).
+The largest absolute log residual of the thirteen equations is below
+\(10^{-8}\). The two deviations in Section 05 remain.
+
+The two recomputed entries in AHS units of $10^{-6}$ are $5.29054$ for
+the down quark and $7474.29$ for the tau, against $5.20$ and $7889$.
+This is a calibrated example, with prior knowledge of the comparison data.
+
+The numerical Jacobian is full rank. The two Koide rows alone have
+a nonsingular block in \(a,b\), of determinant about \(-0.01465\).
+The rules can locally replace two continuous choices in this enlarged
+model. We imposed both rules and fitted the other choices. This exercise
+does not derive either rule from string theory.
+
+\topic{07}{THE VACUUM TEST}{What a new geometry must supply}
+
+A choice of light Higgs directions also requires a mass matrix with those
+null vectors. There is a direct obstacle at cubic order. Let the canonical
+matrix \(M\) have rank two, with unit light directions \(u,v\) satisfying
+\(u^{\mathsf T} M=0\) and \(Mv=0\). The cubic matrix in
+\dm{S3.SS3}{CR, Eq.~(3.18)} has first column \((0,0,M_{31})^{\mathsf T}\).
+The printed kinetic terms preserve these zeros.
+
+Full up rank requires \(u_3\ne0\) by the determinant just below CR
+Eq.~(3.23). Hence \(M_{31}=0\). The whole first column would vanish and
+the unique right null vector would lie along the first coordinate, killing
+the down and charged-lepton determinants. The authors propose a higher
+operator involving \(S_{32} S_{25}\) that can fill \(M_{11}\).
+
+\subhead{How large must the correction be?}
+Let \(m_2\) be the smaller of the two heavy singular values. Projecting
+\(e_1\) away from the right null vector shows that
+\(\|Me_1\|\ge m_2\sqrt{1-|v_1|^2}\).
+The column \(Me_1\) lies perpendicular to \(\bar u\). Its third component
+therefore has modulus at most \(\sqrt{1-|u_3|^2}\|Me_1\|\). Combining,
+\[
+ \boxed{\displaystyle \sqrt{|M_{11}|^2+|M_{21}|^2}
+       \ge |u_3|\sqrt{1-|v_1|^2}\,m_2 .}
+\]
+The coefficient is \(1.62\times10^{-4}\) for the original directions and
+\(2.42\times10^{-4}\) for the fit in Section 06. This is necessary even
+if both missing entries are generated. It leaves the singlet equations,
+the remaining heavy spectrum and the actual operator coefficients to be
+checked.
+
+\subhead{A concrete search criterion}
+For another geometry with the same texture, first compute the three
+paired fractions in Section 03. Reject the point if their minimum
+\(p(1-p)\) exceeds the target \(I_2\). Next compare the determinant
+quotient with that required after matching. Then solve the two shape equations.
+Before applying the CKM tilt bound, recheck the limiting pair, its dominant
+row and the coefficient in the sharp bound at that geometry. These tests
+require no search over Higgs phases. A surviving point would need its own kinetic matrices,
+overlaps and vacuum test. The public benchmark supplies only one set.
+
+\subhead{Scope and sources}
+The calculation tests the supplied effective texture. It does not evaluate
+the two-loop evolution of a new string vacuum. The input papers are
+Y. Chervonyi and F. Ruehle, \paper{2612.12480v1}{arXiv:2612.12480v1},
+S. Antusch, K. Hinze and S. Saad, \paper{2510.01312v2}{arXiv:2510.01312v2},
+and A. Rivero, \paper{2606.10060}{arXiv:2606.10060}.
+
+\aside{To reproduce the calculation, run \texttt{python3 reverse.py} with the accompanying
+requirements. The program treats CR Tables 6 and 8 as printed, checks the
+root count with integer resultants and Arb intervals, and uses floating-point
+arithmetic for the other diagnostics. See \dm{A2.SS3}{CR, Appendix B.3}
+and \ahs{} for scale conventions.}
+\end{document}
