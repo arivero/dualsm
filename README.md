@@ -73,6 +73,10 @@ Diquarks and mesons can cancel fermion loops when the couplings follow from the 
 |---|---|
 | Three composite tens and three elementary antifives | Conditional on symplectic s-confinement, no neutral constituents, positive one-loop gauge coefficients and minimum spectator index. The quintic interaction vanishes in every family plane. Relaxing minimality admits zero through four families. The general generation problem is open. The gauge budget excludes ordinary elementary breaking to the Standard Model subgroup. |
 
+[The family group of the confined quintic and an 84-state limit](papers/FAMILY-QUINTIC.md) · [PDF](papers/FAMILY-QUINTIC.pdf) · [Exact checks](scripts/family_quintic.py) · [Particles #4](https://github.com/arivero/particles/issues/4)
+
+The quintic has unitary family stabilizer $SO(3)\times\mathbb Z_5$. Extending its action to steriles and Higgs fields can protect an 84-state matter kernel and three equal Dirac neutrino masses. The extension requires extra assumptions. It permits a baryon-changing contact and has an obstruction to gauging the discrete symmetry with just this matter.
+
 ## Scalar families with partially broken SU(5)
 
 [Orthogonal spectrum](papers/ORTHOGONAL-GAP.md) · [PDF](papers/ORTHOGONAL-GAP.pdf) · [Generator test](scripts/orthogonal_gap.py) · [Issue 25](https://github.com/arivero/dualsm/issues/25)
