@@ -96,6 +96,13 @@ The quintic has unitary family stabilizer $SO(3)\times\mathbb Z_5$. Extending it
 | Two-family zero | Every holomorphic quintic of three commuting tens has this zero. Six coefficients in one baryon sector fix the opposite sector. |
 | Equal singular values | With the invariant species metric the confined vertex predicts a sharp lower bound for repeated up flavours. A general unified quintic can fail it. The down-pair fractions test the additional alignment of right and left up rotations. Measurements of these coefficients are missing. |
 
+[A lepton test of the quintic](papers/QUINTIC-EXCHANGE.md) · [PDF](papers/QUINTIC-EXCHANGE.pdf) · [LaTeX](papers/QUINTIC-EXCHANGE.tex)
+
+| Tree-level test | Evidence and status |
+|---|---|
+| Charged-singlet normalization | It cancels in $W=Y_e^t H_E^{-1}Y_e$ if the quintic and the exchange Yukawa share the same triplet. Six complex quintic coefficients and a calibrated doublet metric then test the vacuum relation. |
+| Held-out muon Yukawa | With one light down-type Higgs and a sole canonical messenger nonet at the lepton vertex, four inclusive heavy strengths give $\lvert y_\mu\rvert^2=R_{\mu e}R_{\tau\mu}/R_{\tau e}-R_{\mu\mu}$. The shared couplings are assumed. Heavy data and threshold corrections are missing. No Standard Model input has been removed. |
+
 [Can a current determine the spectator content?](papers/SPECTATOR-CURRENT.md) · [PDF](papers/SPECTATOR-CURRENT.pdf)
 
 | Proposed measurement | Evidence and status |
