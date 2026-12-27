@@ -131,6 +131,13 @@ The quintic has unitary family stabilizer $SO(3)\times\mathbb Z_5$. Extending it
 >
 > Calculate the [transition strengths](papers/CHARGE-FOUR-THIRDS-STRENGTH.md#2-the-three-sectors) for $dd\to ud$, $ud\to uu$ and neutral to charged mesons, summing over flavours. The additive five-flavour current gives $4:3:5$. The target in [#24](https://github.com/arivero/dualsm/issues/24) is $3:0:3$.
 
+[A weak-current test of two resolved scalar bands](papers/WEAK-BANDS.md) · [PDF](papers/WEAK-BANDS.pdf) · [LaTeX](papers/WEAK-BANDS.tex)
+
+| Result | Evidence and status |
+|---|---|
+| Weak strengths $3:0:3$ | With eight endpoint labels, a common vector exchange separates 96 real scalar modes from 18 more with charges $\pm4/3$. All sextets lie higher. A colourless mass relation tests the same mechanism. The condensate and weak-gauging limit are assumptions. The original five-flavour problem remains open. |
+| A neutral-state test | For even $n$ copies, $n(n-1)/2-1$ neutral scalars lie below the first exterior-square multiplet. Requiring none selects two copies and a family triplet within this model. |
+
 [A flavour vector separates the six upper pairs](papers/FIVE-FLAVOUR-VECTOR.md) · [PDF](papers/FIVE-FLAVOUR-VECTOR.pdf) · [Checks](scripts/five_flavour_vector.py)
 
 For the original five flavours a vector force rotating $u,c$ puts the largest spacing inside the 54 after the first 48 and predicts a radiative width ratio. The mass ordering tolerates a specified finite error in the effective theory. The weak charges remain open. The proposed weak doublets require at least a 19% change in the leading four-meson scattering tensor if the action closes on the 24 mesons, even allowing a nonadditive current.
