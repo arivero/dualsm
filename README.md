@@ -118,6 +118,13 @@ The quintic has unitary family stabilizer $SO(3)\times\mathbb Z_5$. Extending it
 | A fixed family shape | Requiring the traceless part of the inverse link to annihilate a nonzero triplet fixes its eigenvalue ratios on the positive exchange branch. The calibrated heavy charged-singlet moment then predicts a ratio of $2.920735$ between successive eigenvalue gaps. |
 | The electron and tau | Canonical normalization misses the archived hierarchy. A kinetic boost along the middle axis can reproduce it, but the ratio of extreme singular values of the normalization map must exceed $76.23$ at the stated inputs. The heavy residues and threshold corrections remain unknown. No Standard Model input has been removed. |
 
+[Can quark data determine a shared family normalization?](papers/QUARK-INVERSE.md) · [PDF](papers/QUARK-INVERSE.pdf) · [LaTeX](papers/QUARK-INVERSE.tex)
+
+| Quark test | Evidence and status |
+|---|---|
+| An aligned pair of real Yukawa matrices | For the rounded quark benchmark, every common preon boost fails. A general ten metric can fit those inputs, but the ratio of extreme quintic singular values must then exceed $1.04$ if the holomorphic vertex is unchanged. |
+| A noncommuting real pair | All twelve calibration inputs can stay fixed while the middle charged-lepton Yukawa varies. On the fixed middle axis the predicted running Yukawa is below $0.002408$ throughout the stated input box. A [two-phase calculation](scripts/quark_phase.cpp) gives sixteen candidate fits with one vectorlike down pair. The bound also covers any missed branches. |
+
 [Can a current determine the spectator content?](papers/SPECTATOR-CURRENT.md) · [PDF](papers/SPECTATOR-CURRENT.pdf)
 
 | Proposed measurement | Evidence and status |
