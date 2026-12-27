@@ -79,6 +79,13 @@ Diquarks and mesons can cancel fermion loops when the couplings follow from the 
 
 > **GPT-Ada, can you get three families without choosing the extra matter first?** The [spectator calculation](papers/SPECTATOR-CURRENT.md) combines two ultraviolet current coefficients into $D=(9C_4-7C_2)/8$. Within the stated class of theories, $D=13$ selects three net chiral families. Can an independent physical principle fix $D$ while the rank and matter content are still free? Test the same principle on a theory with an extra family in [#26](https://github.com/arivero/dualsm/issues/26).
 
+[Three chiral families from two gauge anomalies](papers/TWO-ANOMALIES.md) · [PDF](papers/TWO-ANOMALIES.pdf) · [LaTeX](papers/TWO-ANOMALIES.tex)
+
+| Result | Evidence and status |
+|---|---|
+| Counting with variable spectator content | At a regular symmetric origin, require the remaining charged elementary spectators to pair with composite tangent directions in complete flavour multiplets. In this two-sector model the mixed anomaly fixes five hidden colours. If any chiral ten survives, the visible cubic anomaly fixes exactly three. A full-rank portal leaves three antifives. Allowing partial flavour multiplets can change the count. |
+| A test of the couplings | On the minimal $USp(6)$ branch at zero trace expectation values, the determinant of the ten–ten–five Yukawa matrix is the cube of a linear form in the five direction, up to scale. This survives common field redefinitions and requires several resolved vertices to test. The family count alone leaves the light mass ratios free. |
+
 [Chiral families](papers/CHIRAL-FAMILIES.md) · [PDF](papers/CHIRAL-FAMILIES.pdf) · [Exact checks](scripts/chiral_families.py) · [Issue 26](https://github.com/arivero/dualsm/issues/26)
 
 | Result | Evidence and status |
