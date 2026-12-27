@@ -111,6 +111,13 @@ The quintic has unitary family stabilizer $SO(3)\times\mathbb Z_5$. Extending it
 | A held-out charged lepton | With equal squared direction cosines and universal lepton doublet normalization, the middle running Yukawa cannot exceed the positive Koide prediction at fixed electron and tau Yukawas. A nonzero boost gives a strict decrease. Fixing the boost independently leaves at most one middle mass. |
 | A heavy down partner | With one vectorlike pair, a real down seed and a reconstructed quark frame, the down couplings bound the heavy mass in units of its bare mass. A diagonal seed fixes the ratio for three nonzero off-diagonal entries. The required quintic phases and threshold corrections are unknown. No Standard Model input has been removed. |
 
+[An arithmetic family link and a heavy-pole test](papers/ARITHMETIC-LINK.md) · [PDF](papers/ARITHMETIC-LINK.pdf) · [LaTeX](papers/ARITHMETIC-LINK.tex)
+
+| Tree-level test | Evidence and status |
+|---|---|
+| A fixed family shape | Requiring the traceless part of the inverse link to annihilate a nonzero triplet fixes its eigenvalue ratios on the positive exchange branch. The calibrated heavy charged-singlet moment then predicts a ratio of $2.920735$ between successive eigenvalue gaps. |
+| The electron and tau | Canonical normalization misses the archived hierarchy. A kinetic boost along the middle axis can reproduce it, but the ratio of extreme singular values of the normalization map must exceed $76.23$ at the stated inputs. The heavy residues and threshold corrections remain unknown. No Standard Model input has been removed. |
+
 [Can a current determine the spectator content?](papers/SPECTATOR-CURRENT.md) · [PDF](papers/SPECTATOR-CURRENT.pdf)
 
 | Proposed measurement | Evidence and status |
