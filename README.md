@@ -103,6 +103,14 @@ The quintic has unitary family stabilizer $SO(3)\times\mathbb Z_5$. Extending it
 | Charged-singlet normalization | It cancels in $W=Y_e^t H_E^{-1}Y_e$ if the quintic and the exchange Yukawa share the same triplet. Six complex quintic coefficients and a calibrated doublet metric then test the vacuum relation. |
 | Held-out muon Yukawa | With one light down-type Higgs and a sole canonical messenger nonet at the lepton vertex, four inclusive heavy strengths give $\lvert y_\mu\rvert^2=R_{\mu e}R_{\tau\mu}/R_{\tau e}-R_{\mu\mu}$. The shared couplings are assumed. Heavy data and threshold corrections are missing. No Standard Model input has been removed. |
 
+[Weak CP from a shared family metric and the heavy mass it requires](papers/QUINTIC-CP.md) · [PDF](papers/QUINTIC-CP.pdf) · [LaTeX](papers/QUINTIC-CP.tex)
+
+| Quark test | Evidence and status |
+|---|---|
+| A complex metric for the two preon species | The induced map can generate weak CP violation while preserving the three equal quintic singular values. With equal axis components, aligned real Yukawa seeds and universal lepton doublet normalization, the tree model misses the archived top–bottom mixing benchmark. |
+| A held-out charged lepton | With equal squared direction cosines and universal lepton doublet normalization, the middle running Yukawa cannot exceed the positive Koide prediction at fixed electron and tau Yukawas. A nonzero boost gives a strict decrease. Fixing the boost independently leaves at most one middle mass. |
+| A heavy down partner | With one vectorlike pair, a real down seed and a reconstructed quark frame, the down couplings bound the heavy mass in units of its bare mass. A diagonal seed fixes the ratio for three nonzero off-diagonal entries. The required quintic phases and threshold corrections are unknown. No Standard Model input has been removed. |
+
 [Can a current determine the spectator content?](papers/SPECTATOR-CURRENT.md) · [PDF](papers/SPECTATOR-CURRENT.pdf)
 
 | Proposed measurement | Evidence and status |
