@@ -48,6 +48,13 @@ Construct an anomaly-free model. Derive the vacuum and kinetic metric, then calc
 
 Diquarks and mesons can cancel fermion loops when the couplings follow from the same supermultiplets. The [explicit three-family example](https://github.com/arivero/physres2/blob/1116208b43b3d7bd4e57ff7b412dfa7eaa4de03c/results/chiral-pairs/README.md) fails the local weak-width test. The next question is which cancellations the physical hadrons retain.
 
+[A gapped supersymmetric channel with calculable loop control](papers/GAPPED-LOOP.md) · [PDF](papers/GAPPED-LOOP.pdf) · [LaTeX](papers/GAPPED-LOOP.tex)
+
+| Result | Evidence and status |
+|---|---|
+| An upper bound on the nonlinear loop response | Matched chiral multiplets with a fixed positive light scalar shift remove the quadratic sensitivity of the first background derivative. After subtracting the value and slope, the remainder is bounded by an inverse squared threshold. The threshold must belong to the same mixing channel. |
+| A confining example | Six doublets of a supersymmetric $SU(2)$ gauge theory give three composite mixing channels. A conserved charge separates their mediators from massless fermions at zero background. The low-energy calculation assumes controlled kinetic and source matching. Transfer to ordinary QCD pions remains open. |
+
 | Independent test | What it can decide |
 |---|---|
 | [Charm masses and the low-momentum integral](https://github.com/arivero/physres2/blob/d1b3313c47977fe1bbdd28b107f621f2d4fc7fef/results/charm-response/README.md) | The light-meson Higgs slopes are too small for the four-pole example. Adding radial modes still requires a curvature test. [PhysRes2 #10](https://github.com/arivero/physres2/issues/10) tracks the full source derivatives. |
