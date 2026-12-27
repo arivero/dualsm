@@ -48,6 +48,13 @@ Construct an anomaly-free model. Derive the vacuum and kinetic metric, then calc
 
 Diquarks and mesons can cancel fermion loops when the couplings follow from the same supermultiplets. The [explicit three-family example](https://github.com/arivero/physres2/blob/1116208b43b3d7bd4e57ff7b412dfa7eaa4de03c/results/chiral-pairs/README.md) fails the local weak-width test. The next question is which cancellations the physical hadrons retain.
 
+[Which two charged scalars return to a lepton?](papers/RESTORED-PAIR.md) · [PDF](papers/RESTORED-PAIR.pdf) · [LaTeX](papers/RESTORED-PAIR.tex)
+
+| Test | Evidence and status |
+|---|---|
+| Restoring supersymmetry | At fixed nonzero lepton mass, the model recovers a rank-two charged scalar subspace and the pion loses its lepton overlap. If the mass also tends to zero, degeneracy makes the limiting pion overlap depend on the path. |
+| Charged pion decay | If spontaneous breaking supplies a distinct massless neutral Goldstino, the pion lifetime constrains the partner overlap relative to the breaking scale. This test assumes the stated on-shell coupling. The scalar overlap alone does not establish that coupling. |
+
 [A pion triplet and a fermion current in a confining theory](papers/PION-TANGENT.md) · [PDF](papers/PION-TANGENT.pdf) · [LaTeX](papers/PION-TANGENT.tex)
 
 | Test | Evidence and status |
