@@ -48,6 +48,13 @@ Construct an anomaly-free model. Derive the vacuum and kinetic metric, then calc
 
 Diquarks and mesons can cancel fermion loops when the couplings follow from the same supermultiplets. The [explicit three-family example](https://github.com/arivero/physres2/blob/1116208b43b3d7bd4e57ff7b412dfa7eaa4de03c/results/chiral-pairs/README.md) fails the local weak-width test. The next question is which cancellations the physical hadrons retain.
 
+[A pion triplet and a fermion current in a confining theory](papers/PION-TANGENT.md) · [PDF](papers/PION-TANGENT.pdf) · [LaTeX](papers/PION-TANGENT.tex)
+
+| Test | Evidence and status |
+|---|---|
+| An axial-current measurement | A new constraint in the six-doublet theory produces three Goldstone bosons. With a pure flavour D term the response of their decay constant predicts the coefficient of a soft logarithm. This assumes a locally stable real vacuum and no additional interacting massless sector. |
+| A two-pion scattering test | A direct electron assignment gives an interaction of relative magnitude $s/(2e^2F^2)$ in the local tree approximation. It overshoots near-threshold data. A light radial fermion can reduce the rate, but the illustrative fit violates vacuum stability and the charged pion lifetime. |
+
 [A gapped supersymmetric channel with calculable loop control](papers/GAPPED-LOOP.md) · [PDF](papers/GAPPED-LOOP.pdf) · [LaTeX](papers/GAPPED-LOOP.tex)
 
 | Result | Evidence and status |
