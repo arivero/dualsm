@@ -201,6 +201,10 @@ Using all three charged leptons retrospectively, the real bisector model admits 
 | Matter and gauge currents | A cycle with a tail accommodates the two composite sectors and five heavy ten pairs. The massive vectors predict $5/K_1=2/K_3+3/K_2$ for the three reduced current strengths. The prediction requires canonical links and the specified matter projections. |
 | Coupling budget | The one-loop matching point has too little inverse coupling for the stated strict two-loop gauge and one-loop Yukawa evolution. The proof allows arbitrary singlet Yukawa matrices at the active site. Strong thresholds and a change of graph can alter the conclusion. |
 
+[A winding that can be calibrated by the same quark and lepton vacuum](papers/WINDING-FAMILY.md) · [PDF](papers/WINDING-FAMILY.pdf) · [LaTeX](papers/WINDING-FAMILY.tex) · [Calculations and tables](papers/winding-family/README.md)
+
+With one common Higgs coupling and a real reflection, the quark data and the electron and tau Yukawas fix the [gauge-circle winding ratio](https://github.com/arivero/conneskk/blob/cfe1aff983af6d22b5e71cb74c6cc5f0936e1a39/results/issues/gauge-circle.md) separately on each of 48 central branches. On four equal links, the reduced weak-to-colour current ratio must equal the chiral triplet-to-octet mass ratio. Independent down and lepton couplings would remove this calibration. No branch is selected by the muon mass.
+
 [Can a current determine the spectator content?](papers/SPECTATOR-CURRENT.md) · [PDF](papers/SPECTATOR-CURRENT.pdf)
 
 | Proposed measurement | Evidence and status |

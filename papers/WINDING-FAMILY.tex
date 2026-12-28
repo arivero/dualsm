@@ -1,0 +1,787 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+\documentclass[
+  11pt,
+  a4paper,
+]{article}
+\usepackage{xcolor}
+\usepackage[margin=23mm]{geometry}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage{microtype}
+\AtBeginDocument{\hypersetup{pdftitle={A winding that can be calibrated by the same quark and lepton vacuum},pdfauthor={OpenAI Codex}}}
+\usepackage{fancyhdr}
+\setlength{\headheight}{15pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\itshape A winding calibrated by quarks and leptons}\fancyhead[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\emergencystretch}{1.5em}
+\raggedbottom
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  colorlinks=true,
+  linkcolor={blue},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={blue},
+  pdfcreator={LaTeX via pandoc}}
+
+\author{}
+\date{}
+
+\begin{document}
+
+\section{A winding that can be calibrated by the same quark and lepton
+vacuum}\label{a-winding-that-can-be-calibrated-by-the-same-quark-and-lepton-vacuum}
+
+\emph{OpenAI Codex · 28 December 2026}
+
+\textbf{Question.} Can a five-site chiral family count and the
+two-winding visible vacuum fix an additional measurable parameter using
+only the two charged-lepton endpoints and the quark data?
+
+\textbf{Result.} With normalized site transports alone the answer is no.
+One additional interaction suffices. Factor one primitive visible
+winding from the common nine-component Higgs readout on the antifive
+leg. Tie a real reflection of the Higgs-family labels to its Wilson
+sign. The reflection allows a general real down seed while keeping the
+positive lepton square. The two sectors now have one overall Yukawa
+coefficient. Their reconstructed norms determine the continuous ratio
+\(\eta\) of the two winding terms. A separate heavy family-current ratio
+and a ratio of chiral masses follow. Even arbitrary \emph{common}
+positive matter and Higgs kinetic matrices leave a determinant and a
+multiplicity test on the complete Higgs vertices.
+
+All 48 central quark solutions pass the sufficient winding inequality.
+They give 48 distinct predictions for the static ratio \(K_2/K_3\)
+between 0.47298 and 0.81902. A separately imposed CP-square restriction
+leaves twelve. No branch was selected by a middle-lepton input. The
+earlier lepton comparison and two retrospective current windows were
+known when the model was constructed. The light middle-lepton
+predictions in the first model are those of the previous bisector
+calculation. The additional content is the winding determination, its
+heavy observables and a kinetic test. A second construction at the end
+changes the charged-lepton relation and illustrates what happens if only
+one family component traverses the cycle.
+
+\subsection{1. Which ingredients are
+shared?}\label{which-ingredients-are-shared}
+
+Use
+\href{https://github.com/arivero/conneskk/blob/cfe1aff983af6d22b5e71cb74c6cc5f0936e1a39/results/issues/gauge-circle.md}{the
+visible gauge circle}, \href{FIVE-SITES.md}{the product-group
+construction}, \href{BISECTOR.md}{the quark inverse} and the canonical
+chiral current conventions of \href{TWO-WINDOWS.md}{TWO-WINDOWS Part
+II}. The latter paper's Part I uses the middle lepton. Its narrowed
+intervals are not input here.
+
+In the five-site model a \(USp(6)\) group on A has two visible five
+species and a conjugate fifteen flip. A \(USp(4)\) group on B has one
+visible antifive, three sterile preons and a ten flip. The composites
+left at the symmetric origin are three tens, three antifives and three
+sterile pair mesons. The flavour triplets on the two sites have
+independent origins. The selector requires a weak window, the stipulated
+soft signs, no direct composite mass, and reserved Higgs and mass
+messengers that cannot perform compulsory flips. The fixed
+product-sector visible index is 56. Integrality at each anomaly-free
+\(SU(5)\) and strict one-loop positivity leave \(5\cdot14-56=14\) units
+for counted matter. On the minimal solution the five indices are
+\((14,13,14,14,14)\). The local anomalies of the symplectic electric
+matter plus flips are \(+3,-3\). The single oriented A-to-B link
+contributes \(-5,+5\) and two compensators at either end supply
+\(+2,-2\). The remaining four links are an oriented cycle B--C--D--E--B.
+In the soft test, the one-species ten is tachyonic without a flip and
+the two-species ten is positive. More generally the cost for \(f\)
+chiral tens with the forced two-site content is at least \(16+s-2f\),
+with \(s\ge f\) odd, \(1\le f\le3\). Strict cost below 15 gives
+\(s=f=3\). The proof uses the unified matter-selection limit with
+subsequent one-sided mixing. Neither a five-dimensional index theorem
+nor a generic SM-only mass problem would give this result. The new
+coupling below changes no charged representation or quadratic matter
+Hessian at zero matter and electroweak VEVs.
+
+Write \(U\) for the determinant-one holonomy on the oriented cycle,
+based where the antifive leg is contracted. The potential is generated
+by \[
+ W_{\rm circ}=\Lambda^3\operatorname{tr}(U+\eta U^{-1}),\qquad \eta>0 .
+\] Stationarity on the determinant patch is \(U-\eta U^{-1}=\xi I\). The
+two roots have product \(-\eta\). On the real \(3+2\) branch \[
+ U=a P_c-b P_w,\quad a=\eta^{-2},\quad b=\eta^3,\quad
+ \omega=b/a=\eta^5.
+\] \(P_c,P_w\) are the colour and weak projectors. For equal cycle links
+the physical moduli satisfy \(V_w/V_c=\omega^{1/4}\), and the two weak
+signs may be put on the last link. Incoming and outgoing Hermitian
+squares cancel in the D moments. A scalar tail adds no traceless moment.
+The relative Wilson sign is discrete. The log ratio of moduli is
+continuous. The positive small bias
+\(|\operatorname{tr}(U+\eta U^{-1})|^2\) prefers this branch if
+\(\sqrt\omega+1/\sqrt\omega<3\). This is a sufficient test whose exact
+extension is given in §7. Use the zero-bias limit after choosing the
+branch.
+
+The essential observation is that the \textbf{same superpotential
+combination} gives a holomorphic involution, \[
+ S_U=\frac{U+\eta U^{-1}}{\operatorname{tr}(U+\eta U^{-1})}=P_c-P_w.
+\] The trace is \(a+b\) because the multiplicity difference is one. The
+inverse and the denominator are nonsingular on this patch. This
+expression uses no choice of unitary polar decomposition inside a
+superpotential.
+
+All open-path factors below are the calibrated normalized transports.
+They act as the identity on the common vacuum. If one also normalizes
+the final closed winding away, the flavour inverse is unchanged upon
+varying \(\eta\). Indeed the Wilson matrix acts only on visible indices.
+It commutes with the family generators. With independent down and
+charged-lepton Wilson coefficients one can absorb \(a,b\) separately,
+leaving every light flavour datum fixed. A mechanism must specify an
+unnormalized closed winding and the relation between the two
+coefficients.
+
+\subsection{2. A winding operator and a reflection of the
+nonet}\label{a-winding-operator-and-a-reflection-of-the-nonet}
+
+The tensor convention will be important. Rows \(i\) refer to tens and
+columns \(j\) to antifives in the unprojected vertex. After projecting
+the light ten through \(h\), we write the down Yukawa with the ten on
+the right, and the charged-lepton Yukawa with the ten on the left. The
+two maps in the coherent comparison below are flattened \textbf{before}
+this relative transpose. In this paper \(\omega=b/a=e^\zeta\) is a
+positive modulus ratio. It is distinct from the unitary sign called
+\(\omega\) in the gauge-circle calculation.
+
+Retain the five-pair realization of the common ten. Denote the canonical
+family transformation by \[
+ h=(I+\delta zz^T)e^{tJ},\qquad e^{2t}=3,\quad
+ z=(e+if)/\sqrt2,\quad J_{ij}=-i\epsilon_{ijk}v_k .
+\] Here \((e,f,v)\) is a real orthonormal oriented frame and \(\delta\)
+is the real portal coefficient, unrelated to any soft mass. The active
+block of the light isometry is \(X_1=\kappa h T_l\), with
+\(\kappa^2=(1-\chi)/q_h\), \(q_h=\sigma_{\max}(h)^2\). The two spectator
+rows have Gram \(q_h I-h^\dagger h\). This keeps the original triplet
+projection \(\sqrt\chi I\), the normalized gauge current J, and a scalar
+overall rescaling of the original quintic. The light antifive has
+projection \(\sqrt{1-\chi_F}I\) on the three antifive messengers \(F'\).
+The first Higgs stage transmits the occupied direction only, while
+\(A_2\) contains all nine final doublets. Its light down projection is
+\(d_2 b_0\), where \(b_0=\operatorname{vec}(B^2)/\|B^2\|_F\) on the real
+positive exchange branch. Matrix entries define an orthonormal
+nine-dimensional family basis. Scale and sign conventions for \(d_2\)
+can be absorbed in one common Yukawa.
+
+Take one real unit line \(n\) in that nine-dimensional space with
+\(\Pi=nn^T\). On the active ten--antifive--Higgs coupling, replace the
+two separate down and lepton operators by \[
+ W_{d,e}=y_*\,X_{1i}^{AB}\,F'_{jC}\,
+  \big[ U\otimes(I-\Pi)-(U S_U)\otimes\Pi\big]^{C,ij}_{A,kl}
+  (A_2)^{kl}_{B} .
+\] Upper-case indices are visible and lower-case indices are family
+labels. The winding acts on the visible index contracted with \(F'\).
+Normalized open transports to the base point are implicit. At the vacuum
+the weak matrix is \(-bI_9\), the colour matrix is \(aR_n\), where
+\(R_n=I-2nn^T\). Since the down-type Higgs is a weak doublet, the
+visible index on \(F'\) distinguishes precisely the charged-lepton and
+down-quark readouts. Real \(n\) and a common CP frame are part of the
+hypothesis.
+
+One implementation takes n in the real symmetric six-plane, using the
+exchange-site identification of the two family frames. A neutral driver
+\(L_n(n^T n-1)\) with mass powers restored and a positive CP-aligning
+energy proportional to \(\|n-n^*\|^2\) fix its norm and real section. It
+is an input direction determined by the down shape. It introduces no
+visible gauge index. It can be treated as a spurion or stabilized by
+fixing the eigenline of a real symmetric coefficient matrix with a
+specified nondegenerate eigenvalue. An unstabilized real orientation
+would leave additional moduli. Neither this direction nor the new cubic
+sources a matter F term at the origin. No new family gauge D moment is
+present when the nonet frame is on the global exchange site. The
+original \(\Omega\) source has scalar column metric and its moment still
+vanishes.
+
+For any real matrix \(d_0\) of unit Frobenius norm,
+\(n=(b_0-\operatorname{vec}(d_0^T))/\|b_0-\operatorname{vec}(d_0^T)\|\)
+gives \(R_n b_0=\operatorname{vec}(d_0^T)\). If they coincide choose any
+perpendicular line. A real positive symmetric polar representative of
+the quark seed always suffices and lies in the six-plane. The sign of n
+has no significance. Other right orthogonal rotations of the quark seed
+leave its norm fixed. Thus a single line can encode the same down shape.
+Its five shape coordinates are inputs.
+
+This is a fixed relation among the operator coefficients. In particular
+\[
+      U S_U=\frac{U^2+\eta I}{\operatorname{tr}(U+\eta U^{-1})},\qquad
+      U^2=(a-b)U+\eta I\quad\text{on the chosen branch}.
+\] The reflected term therefore combines paths with zero and two
+windings in its numerator, or zero and one after the vacuum equation is
+used. The normalized winding sign acts oppositely on one direction and
+the other eight. One can state the rule as a testable restriction on the
+UV messenger coefficients. After stripping one primitive U, the internal
+map is an isometry on each visible block, with weak action the identity
+and one nontrivial real rank-one departure on colour. For a nontrivial
+real orthogonal matrix \(I+mn^T\), the vector \(m\) is parallel to \(n\)
+and the update has eigenvalue \(-2\) on the line. The full isometry acts
+there by \(-1\). This fixes the relative coefficient within the
+restricted class. Conversely site gauge invariance alone also permits
+\(U[\alpha(I-\Pi)+\beta S_U\Pi]\) with independent coefficients,
+additional windings and separate contact vertices. No symmetry of the
+original graph excludes all of them. The real isometric gluing and one
+universal source are additional microscopic assumptions. The circle
+topology leaves this choice open.
+
+\subsection{3. Elimination of the winding
+modulus}\label{elimination-of-the-winding-modulus}
+
+Set \(c_*=|y_*\kappa d_2|\sqrt{1-\chi_F}\). Up to a common unphysical
+sign the two light tensors are \[
+ Y_d=c_* a\,d_0 h=D h,\qquad
+ Y_e=-c_* b\, h^T B^2/\|B^2\|_F .
+\] With \(N=Y_d^\dagger Y_d\) in the same canonical frame as h, the
+quark-only inverse fixes \[
+ D^TD=h^{-\dagger}N h^{-1},\qquad
+ d=\sqrt{\operatorname{tr}(D^TD)},\qquad
+ L=\|h^T B^2/\|B^2\|_F\|_2 .
+\] The spectral norm L depends only on the lepton endpoint solution and
+the portal shape. Consequently \[
+ \boxed{\omega=\frac{y_{\rm hi}}{d L},\qquad
+ \eta=\omega^{1/5},\qquad c_*=d\,\eta^2.}                         \tag{1}
+\] This eliminates one previously independent continuous gauge-sector
+variable. Neither the absolute family mixing probabilities nor the light
+Higgs fraction need to be fixed for (1). They occur in the same
+coefficient. The relative normalization would be lost if the down and
+charged sources were allowed independent factors.
+
+For completeness the retained bisector solver uses
+\(P=\mathrm{diag}(1,i,1)\), \(P^\dagger hP=\mathcal T\) with transverse
+block \[
+ \frac{1}{2\sqrt3}\begin{pmatrix}4+\delta&2-\delta\\2+\delta&4-\delta\end{pmatrix}.
+\] The real up seed in the P frame has entries \(U'_{ee}=U'_{vv}=A\),
+\(U'_{ff}=-B_q\), \(U'_{ev}=U'_{ve}=C_q\). Diagonalize
+\(\mathcal T^T U'\mathcal T=O\,\operatorname{diag}(x_u,x_c,1) O^T\) in
+top units. Put \(F=\mathcal T O\) and, up to two CKM row phases, \[
+ N'=V\,\mathrm{diag}[(5.2/6000)^2,(103/6000)^2,1]V^\dagger .
+\] Require \(P F^{-T}N' F^{-1}P^\dagger\) to be real. This fixes \[
+ d=y_b\sqrt{\operatorname{tr}(P F^{-T}N' F^{-1}P^\dagger)} .
+\] A row rephasing before enforcing this condition is physical in the
+inverse. The measured CKM invariant fixes the conjugation sign. All four
+up sign classes are used. The quark elimination and its boundary test
+are from \href{BISECTOR.md}{BISECTOR §§3--5}.
+
+Let \((x,u,1)\) be the positive eigenvalues of B in largest-eigenvalue
+units. On the positive exchange branch \(u=2(1+x)-\sqrt{3(1+4x+x^2)}\),
+\(p=(u-x)/(1-x)\). Put \(s=(4+\delta^2-2\delta)/6\),
+\(t'=(4+\delta^2+2\delta)/6\). If \(d_i=(x^4,u^4,1)\),
+\(w_i=(p,0,1-p)\), \(a_i=(1+s(1-p),1+t',1+sp)\) and
+\(b_i=(1+t'(1-p),1+s,1+t'p)\), define \(U_*\) as the largest root of \[
+ z^3-z^2\sum_i d_i a_i + z\sum_i d_jd_k b_i - \prod_i d_i=0
+\] for complementary \(i,j,k\), and \(V_*\) by replacing \(d_i\) with
+\((1,(x/u)^4,x^4)\) and interchanging \(a_i,b_i\). These are the direct
+and rescaled inverse Gram characteristic polynomials. The endpoint and
+output equations are \[
+ \frac{y_l}{y_h}=\frac{x^2}{\sqrt{U_*V_*}},\qquad
+ L=\frac{\sqrt{U_*}}{\sqrt{1+x^4+u^4}},\qquad
+ \frac{y_m}{y_h}=\frac{u^2\sqrt{V_*}}{U_*}.
+\] The last relation also follows from the determinant because
+\(\det h=1\). The positive ordered endpoint branch is unique in the
+retained central portal range. Changing the real-exchange branch or
+freeing its signs needs another calculation.
+
+\subsection{4. A quantitative prediction beyond the light
+Yukawas}\label{a-quantitative-prediction-beyond-the-light-yukawas}
+
+For the uniform canonical four-edge cycle \(V_w/V_c=\omega^{1/4}\). The
+traceless family source is proportional to the difference of the D and E
+site currents. Their static exchange is the parallel combination of one
+and three links, \(K_a=3/(4V_a^2)\) after stripping the common matter
+tensor. The two-winding chiral masses are proportional to the total
+inverse link weights. Therefore \[
+ \boxed{\frac{K_2}{K_3}=\frac{m_3}{m_8}=\omega^{-1/2}
+       =\sqrt{d L/y_h}.}                                           \tag{2}
+\] The labels 2 and 3 denote weak and colour currents on the same
+external quark-doublet frame. In a nonzero flavour-changing channel
+their matter factors cancel. The Riesz normalization can also use the
+sum of all traceless flavour strengths. If every up transition vanished,
+\(h^\dagger h\) would commute with \(Y_u^\dagger Y_u\) and its unique
+middle eigenline v would be an up eigenvector. The genuine bisector
+branches exclude that case. These rates are independent of the family
+generator's normalized probabilities \(p_i\) in TWO-WINDOWS, though they
+use the same light ten projection.
+
+For arbitrary canonical link weights on the D-flat cycle use instead the
+products \(\Pi_3,\Pi_8\) of positive weak and colour vector masses per
+generator. The determinant identity of the gauge-circle calculation
+gives \[
+ \boxed{\frac{\Pi_3}{\Pi_8}\sqrt{m_8/m_3}=\omega.}                 \tag{3}
+\] No measurement of an absolute confinement scale or site gauge
+couplings enters (2) or (3). The topology with a triangle and a D--E
+tail has a different static transfer. If the branch coefficient and
+placements are kept, the cycle ratio in (2) becomes \(\omega^{-2/3}\)
+after subtracting the EC contact in each channel. Only the four-cycle is
+used in the numerical table. For a strict visible budget one must not
+add arbitrary charged matter on extra sites.
+
+\subsubsection{The complete Higgs test survives common kinetic
+freedom}\label{the-complete-higgs-test-survives-common-kinetic-freedom}
+
+Strip the Clebsch and phase-space conventions and flatten each set of
+three by three external matter labels into nine rows. Let
+\(\mathcal Y_d,\mathcal Y_e\) have one column per normalized down-type
+Higgs doublet including the light one. Order the external frames as the
+same ten and antifive indices. Suppose the arbitrary visible matter
+normalization is common on the two channels and represented by an
+invertible \(9\times9\) matrix L' (including any common h). Write B' for
+the \(9\times n_H\) Higgs projection, allowed any full row rank,
+including noncanonical metrics and arbitrary mixing of the measured
+complete set. At tree matching \[
+ \mathcal Y_d=a L' R_n B',\qquad \mathcal Y_e=-b L' B' .
+\] The following identities are then independent of those positive
+metric choices. \[
+ \operatorname{rank}(\mathcal Y_e+\omega\mathcal Y_d)=1,\qquad
+ \frac{\det G_e}{\det G_d}=\omega^{18},\qquad
+ \operatorname{rank}(G_e-\omega^2G_d)\le2,\qquad
+ G_i=\mathcal Y_i\mathcal Y_i^\dagger .                               \tag{4}
+\] The first test requires a common coherent phase convention. The
+second follows from \(|\det R_n|=1\) and the third from \(R_n-I\) having
+rank one. At least seven eigenvalues of the positive generalized Gram
+pencil equal \(\omega^2\), and the two remaining ones have product
+\(\omega^4\). With canonical Higgs normalization all nine coincide.
+Independent \emph{unitary} rotations of the external states preserve the
+determinant test, even when the matrices cannot directly be subtracted.
+Combining (3) and (4) makes a direct heavy-particle test of the common
+vacuum. For equal links one obtains
+\((\det G_e/\det G_d)^{1/18}=(K_3/K_2)^2\). This uses the physically
+unstripped relative sizes of the two Higgs sums. Dividing each Gram by
+its own trace first loses this information.
+
+For coherent measurements take any right inverse of \(\mathcal Y_d\).
+Its arbitrary null-space part drops out because the two maps have the
+same kernel. The matrix
+\(\mathcal Y_e\mathcal Y_d^{\rm right\,inv}=-\omega L'R_n(L')^{-1}\) has
+eigenvalues \(-\omega\) eight times and \(+\omega\) once. Its trace is
+\(-7\omega\) in the common phase convention. This directly detects the
+reflected line even when canonical Higgs completeness makes all the Gram
+eigenvalues coincide. Preserving the original lepton Gram requires all
+nine directions to carry the same h, with no second lepton source.
+Explicitly the operator of §2 is \(a P_c\otimes R_n-b P_w\otimes I_9\),
+\(P_c=(I+S_U)/2\), \(P_w=(I-S_U)/2\). The reflection acts only in the
+colour channel.
+
+Arbitrary different ten or antifive kinetic terms on weak and colour
+legs reintroduce a determinant factor \(|\det L'_e/\det L'_d|^2\). For
+factorizable leg maps this is the sixth power of the modulus of the
+ratio of the two products of three-dimensional leg determinants. General
+light-sector metrics also invalidate the inverse from light masses to d
+and L even when (4) still holds. A further winding or another
+independent scalar contribution spoils (4) unless its action has the
+same restricted form.
+
+\subsubsection{Can two independent matter legs realize the observed
+reflection?}\label{can-two-independent-matter-legs-realize-the-observed-reflection}
+
+There is a stronger test when coherent vertex data are available. An
+arbitrary invertible map of nine rows could mix the two family indices
+together. Ordinary wavefunction normalizations on the ten and antifive
+instead give a product \(L'=L_T\otimes L_F\), with any common \(h\)
+included in its corresponding leg. One can tell from the two measured
+maps alone whether such a product exists, if both species admit
+independent choices of basis. This test concerns the complete vertices
+at fixed \(\omega\). Fitting the light texture and the quark current in
+the same frame imposes further requirements.
+
+Suppose first that both maps have rank nine and identical kernels.
+Define \[
+ C=-\mathcal Y_e\mathcal Y_d^{\rm right\,inv}/\omega,\qquad
+ C^2=I,\qquad \operatorname{rank}(I-C)=1 .
+\] The last two conditions are tests. If they hold, write
+\((I-C)/2=u v^\dagger\) with \(v^\dagger u=1\). Reshape \(u,v\) into
+\(3\times3\) matrices \(U_f,V_f\) in the ordered ten and antifive
+labels. The following conditions are necessary and sufficient for some
+product of invertible matter maps, a real symmetric unit line and a full
+row rank Higgs map to realize the two complete vertices: \[
+ \boxed{\quad
+ \begin{gathered}
+ \operatorname{rank} U_f=\operatorname{rank} V_f
+      =\operatorname{rank}(U_f^\dagger V_f),\\
+ U_f^\dagger V_f\ \text{is diagonalizable with real nonnegative eigenvalues}.
+ \end{gathered}\quad}                                           \tag{5}
+\] A rescaling \(u\mapsto\lambda u\), \(v\mapsto v/\bar\lambda\) has no
+effect. Under any common factorizable change on the external legs,
+\(U_f^\dagger V_f\) changes by similarity. Its eigenvalues sum to one.
+
+For necessity take \(u=L'n\) and \(v=L'^{-\dagger}n\). Then
+\(v=(L'L'^\dagger)^{-1}u\), or in matrix form \(V_f=X U_f B_f\) with two
+positive definite Hermitian factors. Transposition on the second factor
+from the chosen vectorization preserves positivity. The product
+\(U_f^\dagger X U_f B_f\) is similar to a positive semidefinite matrix
+of the required rank. Indeed, if \(N\) is the matrix form of \(n\), the
+eigenvalues are exactly those of \(N^\dagger N\). Thus the two
+calibrated vertices recover the squared singular values of the hidden
+family direction.
+
+Conversely, suppose (5) holds with common rank \(r\). Factor
+\(U_f^\dagger V_f=A_f B_f\) with \(A_f\ge0\) and \(B_f>0\). For a
+diagonalization \(S\Lambda S^{-1}\) take \(A_f=S\Lambda S^\dagger\) and
+\(B_f=(SS^\dagger)^{-1}\). Set \(W=V_f B_f^{-1}\). Since
+\(U_f^\dagger W=A_f\) is Hermitian of rank \(r\),
+\(\ker U_f=\ker A_f=\ker W\). The map \(U_f x\mapsto W x\) is therefore
+defined on the range of \(U_f\). Its compression to that range is
+strictly positive by the quadratic form \(x^\dagger A_f x\). Extend it
+to a positive definite \(X\) on the whole space by inserting the adjoint
+off-diagonal block and choosing the remaining diagonal block larger than
+its Schur threshold. This gives \(X U_f=W\).
+
+Choose \(L_T,L_F\) with \(L_T L_T^\dagger=X^{-1}\) and
+\(L_F L_F^\dagger=(B_f^T)^{-1}\). Then \(n=L'^{-1}u\) has norm one by
+\(v^\dagger u=1\). Independent unitary factors on the right of
+\(L_T,L_F\) put its reshaped matrix in real nonnegative diagonal form by
+singular value decomposition. This implements the real symmetric line.
+Finally set \(B'=-(L')^{-1}\mathcal Y_e/b\). The common kernel condition
+and the involution recover \(\mathcal Y_d\) as well. If other
+interactions already fix the family frames, one must also check those
+unitary choices against the measured \(h\), \(b_0\) and Higgs
+projections. In particular (5) alone does not force the line to map
+\(b_0\) to the calibrated \(\operatorname{vec}(d_0^T)\).
+
+For example, take \(U_f=I_3\) and \(V_f=\operatorname{diag}(1,1,-1)\).
+Their inner product is one, so they give a bona fide rank-one projection
+in the algebraic sense and an involution with the right trace. It is
+similar to a real reflection by an unrestricted nine-dimensional
+transformation and passes (4). The negative eigenvalue in (5) rules out
+independent positive matter normalizations. This distinguishes a
+physical restriction on the two external legs that a determinant
+measurement alone would miss.
+
+\subsection{5. All central roots, no middle-lepton
+filter}\label{all-central-roots-no-middle-lepton-filter}
+
+The central convention is the common running one of the source sheet.
+Quark inputs in millionths are \(2.76,1390,502000\) and
+\(5.2,103,6000\). The endpoint leptons are \(2.1128,7889\) in the same
+down units. Multiply by \(\sqrt{901}\), and additionally divide up
+values by 30. The CKM angle and phase coordinates are
+\((0.22702,0.03823,0.00337,1.139)\) for \(R_{23}U_{13}R_{12}\). No fifth
+CKM entry is independently fixed.
+
+\href{winding-family/reflection.cpp}{Interval source} adapts the
+quark-only sextic and positive endpoint reduction of the supplied
+BISECTOR certificate. The 2048-bit dyadic intervals, degree-60
+elimination and all four up sign classes were retained. The lepton
+portion uses only the endpoints and evaluates (1) and (2) anew. The
+\href{winding-family/reflection.tsv}{full numerical table} records
+integer floors in units \(10^{-12}\) after the ID and sign code. Its
+column Y is \(10^6 y_m/\sqrt{901}\). These are central algebraic
+solutions, with no error on kinetic matching implied by the numerical
+precision.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1579}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2105}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Signed up class
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Count
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Y range, rounded out
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(\omega\) range, rounded out
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(K_2/K_3\) range, rounded out
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\(+,+,+\) & 12 & 207.31--470.35 & 1.5185--4.2762 & 0.4835--0.8115 \\
+\(-,+,+\) & 12 & 204.90--433.85 & 1.5552--4.0521 & 0.4967--0.8019 \\
+\(+,-,+\) & 12 & 207.71--439.60 & 1.4908--4.4700 & 0.4729--0.8191 \\
+\(-,-,+\) & 12 & 205.80--461.63 & 1.4908--4.2991 & 0.4822--0.8191 \\
+\end{longtable}
+
+These are outer ranges of \textbf{discrete} sets. Across all signs
+\(1.49081<\omega<4.46992\), \(1.0831<\eta<1.3492\) and
+\(0.47298<K_2/K_3<0.81902\). The sufficient bias margin
+\(3-\sqrt\omega-1/\sqrt\omega\) exceeds 0.4127. All 48 static ratios are
+distinct at the exact rounded inputs. The closest two, IDs 4 and 45,
+differ by about \(3.61\times10^{-5}\). A single allowed input variation
+already makes 51 pairs involving 41 IDs overlap. Multiplying all three
+down-quark entries by \(s\in[5930/6000,6070/6000]\) preserves the
+normalized quark inverse and CKM, while \(d\) scales by \(s\),
+\(\omega\) by \(1/s\) and \(K_2/K_3\) by \(\sqrt{s}\). All branches
+still meet the sufficient bias bound. This compares different allowed
+input points and gives no joint confidence level. The
+\href{winding-family/README.md}{replay instructions} include the integer
+interval test.
+
+If the repeated ordinary-CP norm of TWO-WINDOWS Part II is imposed on
+the up leg independently of the lepton comparison, the real rephased up
+matrix is positive definite with top sign fixed positive. This keeps all
+twelve first-class rows. It predicts \(G_R^F=-G_L^F\) for every nonzero
+family-current transition and \(G_R^Y=4G_L^Y\) for the massive site
+hypercharge currents in the stated common frame. The numerical current
+intervals from the earlier retrospective selection must not be attached
+to these twelve rows.
+
+\begin{longtable}[]{@{}lrrrrr@{}}
+\toprule\noalign{}
+ID & \(\delta\) & \(p_t\) & Y & \(\omega\) & \(K_2/K_3=m_3/m_8\) \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+3 & -23.22776 & 0.000994 & 207.31471 & 4.276105 & 0.483588 \\
+7 & -15.61826 & 0.000312 & 219.40196 & 3.186250 & 0.560222 \\
+11 & -10.49654 & 0.054455 & 260.21019 & 1.929928 & 0.719829 \\
+18 & -8.55704 & 0.078425 & 282.71096 & 1.613181 & 0.787333 \\
+22 & -7.79485 & 0.095783 & 292.42086 & 1.518568 & 0.811489 \\
+23 & -7.64774 & 0.096742 & 294.33781 & 1.607838 & 0.788640 \\
+25 & 8.57441 & 0.051396 & 470.34635 & 2.393376 & 0.646390 \\
+27 & 9.22164 & 0.047651 & 447.70149 & 2.224914 & 0.670415 \\
+31 & 9.93630 & 0.039528 & 424.67149 & 2.339165 & 0.653837 \\
+40 & 13.83704 & 0.022717 & 332.36034 & 2.960451 & 0.581194 \\
+41 & 14.61850 & 0.000374 & 319.51754 & 3.240936 & 0.555475 \\
+44 & 20.84052 & 0.001040 & 262.55021 & 3.966297 & 0.502120 \\
+\end{longtable}
+
+\subsection{6. What remains free and how to falsify the
+construction}\label{what-remains-free-and-how-to-falsify-the-construction}
+
+The embedding \(\chi=\chi_F=1/5\), \(d_2=2/3\) of the earlier
+construction gives \(0.747<|y_*|<0.958\) on the 48 central branches. The
+largest weak block coupling \(|b y_*|\) is below 2.36. The bare coupling
+is defined with the normalized \(S_U\). If one clears its trace
+denominator the bare coefficient is rescaled. The measured Yukawas, the
+relative winding determination and the static ratios are unchanged. No
+matter VEV is needed, and the holomorphic cubic vanishes with its link
+derivatives in the selected vacuum. The pre-existing link determinant
+scale, the two confinement scales, the absolute mixing scales, the gauge
+couplings and the Higgs masses are independent. Current normalization
+does not fix them.
+
+The differential gauge threshold supplies another condition. With no
+winding-sensitive \emph{mass} term in this first model and no other
+split matter, the combination of the two coupling differences in the
+gauge-circle analysis is \[
+ \frac{Q}{D_5}\exp\!\left[\frac{5}{2}\left(\frac{d_{13}}{3}-\frac{d_{12}}{2}\right)\right]=\omega^5 .
+\] Here \(D_5\) is the product of colour masses divided by the product
+of massive weak doublet masses in the five sector. The flavour
+construction thus fixes the required value of that determinant ratio for
+independently measured gauge coupling differences. At the previous
+illustrative gauge point with the exponential \(36.7594\), the required
+\(D_5/Q=36.7594/\omega^5\) ranges from about 0.0206 to 4.99. That number
+is a later consistency check only. It was never used to choose the
+roots. A full threshold fit would have to include finite hypercolour
+matching, split spectra, independent gauge kinetic counterterms and
+Yukawa anomalous dimensions. The adverse two-loop issue of the five-site
+model remains. None of the gauge data entered (1)--(4).
+
+A physical test may start with the spectrum alone. Predict (2) and the
+heavy determinant ratio for all quark branches from (1), then compare
+the independently inferred static ratio or (3). Alternatively the Gram
+determinant and (3) compare the two heavy sectors without trusting a
+canonical light-sector inverse. The residual freedom is concrete.
+Multiplying only the weak vertex by a positive constant \(c_w\) sends
+the inferred light ratio to \(c_w\omega\). Refitting the common
+coefficient and that constant can hold all twelve inputs and the lepton
+shape fixed while varying \(\eta\). Gauge invariance does not forbid
+this change. A UV proof of the internal isometric transport, or an
+experimental measurement of the relative Gram, remains necessary.
+
+\subsection{7. A distinct minimal rank-one path
+test}\label{a-distinct-minimal-rank-one-path-test}
+
+This alternative keeps the quark bisector and compact current. It
+changes the light charged-lepton relation, and does not inherit the
+previous exchange-square Gram prediction. Let \(P_v=vv^T\) be the
+neutral-generator kernel. The matrix h acts as identity on this line and
+preserves its orthogonal complement. Route only the v component of the
+active ten readout through the full visible winding on its antifive leg.
+The other two components take the normalized path. The row coefficients
+are otherwise arbitrary and real. At a fixed real down seed, \(a\) on
+the v column is absorbed into the down fit. Because \(P_v\) is real and
+commutes with h, that redefinition cannot change the prior quark reality
+condition. The corresponding weak column differs by \(-b/a=-\omega\). A
+nonet version uses a single common real Higgs direction encoding the
+down seed and these same two paths. This replaces the previous choice of
+\(B^2\) for the light nonet direction.
+
+Also route the supersymmetric mass of the three matter antifive pairs
+through this winding while leaving the common \(RN\) source on the
+normalized open path. The coupling is
+\(M F'_C U^C{}_A \bar F'{}^A-\mu F_A\bar F'{}^A\) with the indicated
+transports and canonical fields. In column notation the matrix acting on
+the lower-index antifive is \(U^T\). The colour and weak heavy masses
+are then \(\sqrt{|Ma|^2+|\mu|^2}\) and \(\sqrt{|Mb|^2+|\mu|^2}\). The
+light \(F'\) amplitude ratio is \[
+ \alpha=\frac{\sqrt{1+t^2}}{\sqrt{\omega^2+t^2}},\qquad t=|\mu|/(|M|a).
+\] A common sign on one block is removable. The two coexisting endpoints
+now determine the previously unknown \(t\) and \(\omega\). This
+assignment gives a physical amplitude relationship without imposing
+equality between the quark seed columns or their magnitudes. Its
+protection requires one allowed transport for each component and no
+competing winding or direct operator on that same component. The common
+Wilson product in the mass term is a second matching assumption.
+Winding-sensitive masses must be included in \(D_5\). In this case
+\(D_5\) gains the factor \(\alpha^3\).
+
+Use down singular values divided by \(y_b\) and put \(d_i=(y_i/y_b)^2\)
+for \(i=d,s,b\). Let \(w_i\) be the probabilities of the ten v-axis in
+the three down singular directions. With \(v'=O^T v\) in the up frame
+the exact projectors are \[
+ w_i=\frac{v'^T [N'^2-(d_j+d_k)N'+d_jd_k I]v'}{(d_i-d_j)(d_i-d_k)} .
+\] Only the rephased \(N'\) reconstructed in the quark fit is used.
+Individual diagonal current probabilities in the up basis would not
+determine the interference terms. Now \[
+ Y_e^T=\alpha Y_d[I-(1+\omega)P_v],\quad
+ \phi(z)=\prod_i(z-d_i),\quad
+ \psi(z)=\sum_i w_i d_i\prod_{j\ne i}(z-d_j).
+\] The charged squared masses in units \(\alpha^2 y_b^2\) obey
+\(\phi(z)-(\omega^2-1)\psi(z)=0\) by the matrix determinant lemma. At
+fixed endpoint ratio \(q_l=y_l/y_h\), if \(M\) denotes the largest root
+in these units, the smallest is \(q_l^2 M\). Eliminate \(\omega^2\)
+using \[
+ \frac{\phi(M)\psi(q_l^2M)-\phi(q_l^2 M)\psi(M)}{M}=0 .
+\] This is a quartic. In the central quark solutions all \(w_i>0\) and
+all \(d_i\) are distinct. Hence \(\phi\) and \(\psi\) have no common
+root and the nonzero endpoint denominators are safe. Recover \[
+ \omega^2=1+\phi(M)/\psi(M),\qquad
+ L_m=\frac{d_1d_2d_3\,\omega^2}{q_l^2 M^2},\qquad
+ \alpha=\frac{y_h}{y_b\sqrt M},\qquad
+ t^2=\frac{\alpha^2\omega^2-1}{1-\alpha^2}.
+\] Require \(q_l^2 M<L_m<M\), \(\omega>0\), \(t^2>0\). At \(\omega=1\)
+the unsplit spectrum contradicts the supplied endpoints. The independent
+targets are \(y_m=y_h\sqrt{L_m/M}\), \(K_2/K_3=\omega^{-1/2}\) and the
+heavy colour-to-weak mass ratio \(\alpha\).
+
+The original short sufficient bound on the winding bias rejects
+\emph{all} these root pairs. It is not necessary. The exact branch
+comparison uses the three squared minimum trace magnitudes, divided by
+\(\eta\). They are \[
+ 3+2:\ \omega+\omega^{-1}+2,\qquad
+ 4+1:\ 9(\omega^{1/3}+\omega^{-1/3}-1),\qquad
+ 5:\ 25\left(\omega^{1/5}+\omega^{-1/5}-\frac{1+\sqrt5}{2}\right).
+\] For \(4+1\) the repeated root obeys \(z^3=-1/\eta\). The argument
+\(\pm\pi/3\) minimizes the absolute trace and yields the middle
+expression. For the centre the fifth roots minimizing \(\cos(2\arg z)\)
+give the last. Compare the first strictly to both others. This
+refinement uses the same bias as the circle construction, without any
+masses used to choose between the vacua.
+
+\href{winding-family/ranked.cpp}{Second interval source} starts with the
+same quark-only calculation and no stored solution table. It
+reconstructs the \(w_i\), isolates all four positive quartic roots for
+each quark solution, tests both orderings and performs the exact bias
+comparisons. The \href{winding-family/ranked.tsv}{admitted rows} give
+the full result in the same integer-floor convention. Of 192 candidate
+roots, 96 are ordered, all 96 give positive \(t^2\) before the exact
+bias comparison, and 39 pass that comparison. The retained set consists
+of
+
+\begin{longtable}[]{@{}lrrr@{}}
+\toprule\noalign{}
+Winding branch & Count & Y envelope & \(K_2/K_3\) envelope \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\(\omega<1\) & 18 & 31.55--57.03 & 2.775--3.818 \\
+\(\omega>1\) & 21 & 106.92--181.36 & 0.264--0.336 \\
+\end{longtable}
+
+These alternatives have a different light Higgs assignment from the
+reflection model. The two very different ranges of heavy currents are a
+consequence of real rank-one transfer, the down-axis projector and the
+exact vacuum comparison. The light mass output was never used to filter
+them. The last column of the interval table gives the norm of the
+required raw down tensor for \(\chi=1/5\) with the common light Higgs
+projection included, stripping the measured bottom normalization and
+restoring the conventional MSSM Yukawa units. Interpreting the
+underlying microscopic coefficient requires the light Higgs projection
+\(d_2\) and the occupied direction separately.
+
+\subsubsection{An independent gauge threshold
+check}\label{an-independent-gauge-threshold-check}
+
+The alternative winding changes the heavy matter masses. Write
+\(D_5^{\rm base}\) for the determinant ratio with the three matter-pair
+weight factors removed. In the threshold convention of §6, \[
+      D_5^{\rm base}/Q=
+      \frac{\exp[(5/2)(d_{13}/3-d_{12}/2)]}{\alpha^3\omega^5}.
+\] At the same illustrative gauge point with the exponential fixed to
+\(36.75935568\), the 18 admitted \(\omega<1\) branches require \[
+          4.377\times10^5<D_5^{\rm base}/Q<1.00\times10^7,
+\] whereas the 21 admitted \(\omega>1\) branches require \[
+                 0.000949<D_5^{\rm base}/Q<0.01068.
+\] These bounds follow from the tabulated \(\alpha,\omega\) intervals
+with no new root selection. With the original unsplit Higgs chain
+\(D_5^{\rm base}=|M_c|d_{\rm H}\), where \(0<d_{\rm H}\le1\) is the
+relevant Higgs projection. A cutoff below \(4.37\times10^5 Q\) would
+exclude the entire first class under those assumptions. At
+\(d_{\rm H}=2/3\) the second class would need
+\(0.00142<|M_c|/Q<0.0161\). Split masses or independent gauge matching
+shifts change this check. These thresholds supply an independent
+diagnostic of the two branches. We have kept both in the flavour table.
+
+\subsection{Status}\label{status}
+
+The common light-vertex operator, real seed restrictions and fixed Higgs
+projections are physical model choices. The two sets of solutions are
+conditional predictions for running parameters. Neither interaction
+selects a unique middle-lepton branch. The two winding terms and the
+anomaly budget by themselves cannot enforce those choices. The first
+construction gives a direct relation between independently measurable
+heavy sectors that survives common kinetic freedom. The second gives a
+sharper example of the use of the fixed gauge orbit and of the discrete
+branch comparison. Neither converts high-scale Yukawas to pole masses,
+establishes the five-site trajectory at the observed couplings or
+removes the need to match nonuniversal thresholds.
+
+\end{document}
