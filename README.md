@@ -16,6 +16,10 @@ Construct an anomaly-free model. Derive the vacuum and kinetic metric, then calc
 
 ## Can a hadronic breaking sector produce a light lepton?
 
+[A long-range force from two Goldstinos](papers/GOLDSTINO-FORCE.md) · [PDF](papers/GOLDSTINO-FORCE.pdf) · [LaTeX](papers/GOLDSTINO-FORCE.tex) · [Issue 27](https://github.com/arivero/dualsm/issues/27)
+
+For one massless Goldstino coupled through the total stress tensor, two-particle exchange gives an inverse seventh-power potential and a ratio of 12 between two leading partial-wave coefficients. An independent measurement is still needed to fix the breaking scale.
+
 [The gauge source and Goldstino response](papers/GOLDSTINO-RESPONSE.md) · [PDF](papers/GOLDSTINO-RESPONSE.pdf) · [Exact checks](scripts/goldstino_response.py) · [Four doublets](https://github.com/arivero/dualsm/issues/21) · [Weak sources](https://github.com/arivero/dualsm/issues/22)
 
 | Result | Scope |
