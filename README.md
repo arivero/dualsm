@@ -190,6 +190,10 @@ The quintic has unitary family stabilizer $SO(3)\times\mathbb Z_5$. Extending it
 | The middle charged lepton | After fixing the electron and tau Yukawas, all 48 central projections miss the comparison interval. Simultaneous input shifts can reach it. The common coupling and the symmetry remain assumptions, and the vacuum has yet to select a branch. |
 | Heavy matter | A tree-level completion preserves the normalized currents and predicts ratios of heavy pole strengths. It needs at least five additional ten pairs in this mixing class, exceeding the visible index budget of the earlier family selection argument. |
 
+[Two current windows after the charged-lepton comparison](papers/TWO-WINDOWS.md) · [PDF](papers/TWO-WINDOWS.pdf) · [LaTeX](papers/TWO-WINDOWS.tex) · [Interval certificate](papers/bisector/window.cpp)
+
+Using all three charged leptons retrospectively, the real bisector model admits two current patterns in the stated input box. For one neutral family pole the ratio of reduced charm–top to up–charm strengths must lie in **1.97–2.10** or **0.00233–0.00324**. Both patterns occur. The intervals are outer bounds, and the current measurements remain independent tests.
+
 [Composite matter at five gauge sites](papers/FIVE-SITES.md) · [PDF](papers/FIVE-SITES.pdf) · [LaTeX](papers/FIVE-SITES.tex)
 
 | Test | Evidence and scope |
