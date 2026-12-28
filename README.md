@@ -173,6 +173,14 @@ The quintic has unitary family stabilizer $SO(3)\times\mathbb Z_5$. Extending it
 | An aligned pair of real Yukawa matrices | For the rounded quark benchmark, every common preon boost fails. A general ten metric can fit those inputs, but the ratio of extreme quintic singular values must then exceed $1.04$ if the holomorphic vertex is unchanged. |
 | A noncommuting real pair | All twelve calibration inputs can stay fixed while the middle charged-lepton Yukawa varies. On the fixed middle axis the predicted running Yukawa is below $0.002408$ throughout the stated input box. A [two-phase calculation](scripts/quark_phase.cpp) gives sixteen candidate fits with one vectorlike down pair. The bound also covers any missed branches. |
 
+[Forty-eight solutions of a common quark and lepton coupling](papers/BISECTOR.md) · [PDF](papers/BISECTOR.pdf) · [LaTeX](papers/BISECTOR.tex) · [Interval certificates](papers/bisector/README.md)
+
+| Test | Evidence and scope |
+|---|---|
+| A common coupling | With a real down matrix and a bisector symmetry of the up matrix, the ten central quark inputs allow exactly 48 real coefficients. Every branch predicts a nonzero projection of each up flavour onto the neutral family current's zero eigenvector. |
+| The middle charged lepton | After fixing the electron and tau Yukawas, all 48 central projections miss the comparison interval. Simultaneous input shifts can reach it. The common coupling and the symmetry remain assumptions, and the vacuum has yet to select a branch. |
+| Heavy matter | A tree-level completion preserves the normalized currents and predicts ratios of heavy pole strengths. It needs at least five additional ten pairs in this mixing class, exceeding the visible index budget of the earlier family selection argument. |
+
 [Can a current determine the spectator content?](papers/SPECTATOR-CURRENT.md) · [PDF](papers/SPECTATOR-CURRENT.pdf)
 
 | Proposed measurement | Evidence and status |
