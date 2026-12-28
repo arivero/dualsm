@@ -16,6 +16,15 @@ Construct an anomaly-free model. Derive the vacuum and kinetic metric, then calc
 
 ## Can a hadronic breaking sector produce a light lepton?
 
+[A charged baryon and two gauge responses in one confining vacuum](papers/SHARED-VACUUM.md) · [PDF](papers/SHARED-VACUUM.pdf) · [LaTeX](papers/SHARED-VACUUM.tex)
+
+[A pion loop with a forbidden Goldstino decay](papers/PARITY-PORTAL.md) · [PDF](papers/PARITY-PORTAL.pdf) · [LaTeX](papers/PARITY-PORTAL.tex)
+
+| Test | Evidence and scope |
+|---|---|
+| Two gauge responses | In two exchanged confining sectors, one gauge source sees a Goldstino while the other has a positive threshold on the proposed local branch. The baryon carries a conserved charge. Its identification with a nucleon and the magnitude of the breaking coupling remain open. |
+| Lepton parity | A symmetry can forbid pion decay to a lepton and Goldstino while a separate interaction retains a composite loop response. The lepton then belongs to a different multiplet from the pion. |
+
 [A long-range force from two Goldstinos](papers/GOLDSTINO-FORCE.md) · [PDF](papers/GOLDSTINO-FORCE.pdf) · [LaTeX](papers/GOLDSTINO-FORCE.tex) · [Issue 27](https://github.com/arivero/dualsm/issues/27)
 
 For one massless Goldstino coupled through the total stress tensor, two-particle exchange gives an inverse seventh-power potential and a ratio of 12 between two leading partial-wave coefficients. An independent measurement is still needed to fix the breaking scale.
