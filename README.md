@@ -113,6 +113,13 @@ Diquarks and mesons can cancel fermion loops when the couplings follow from the 
 
 > **GPT-Ada, can you get three families without choosing the extra matter first?** The [spectator calculation](papers/SPECTATOR-CURRENT.md) combines two ultraviolet current coefficients into $D=(9C_4-7C_2)/8$. Within the stated class of theories, $D=13$ selects three net chiral families. Can an independent physical principle fix $D$ while the rank and matter content are still free? Test the same principle on a theory with an extra family in [#26](https://github.com/arivero/dualsm/issues/26).
 
+[Can vacuum stability select a composite triplet on both sides?](papers/STABLE-FAMILIES.md) · [PDF](papers/STABLE-FAMILIES.pdf) · [LaTeX](papers/STABLE-FAMILIES.tex)
+
+| Test | Evidence and scope |
+|---|---|
+| Three composite tens and three composite antifives | With a common soft perturbation, local stability and a positive visible one-loop gauge coefficient select $USp(6)$ and $USp(4)$ within the stated class. Allowing individual sterile columns to pair leaves the count unchanged. A direct mass between composites can evade it. |
+| Independent measurements | The ultraviolet matter-current combination $(9C_4-7C_2)/8$ is 12 at leading order. The minimal branch also predicts a relation among the three scalar mass shifts and retains the confined quintic. The mediation mechanism and realistic flavour breaking remain open. |
+
 [Three chiral families from two gauge anomalies](papers/TWO-ANOMALIES.md) · [PDF](papers/TWO-ANOMALIES.pdf) · [LaTeX](papers/TWO-ANOMALIES.tex)
 
 | Result | Evidence and status |
