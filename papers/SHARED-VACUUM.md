@@ -71,7 +71,7 @@ at fixed other parameters to leading loop accuracy. All other auxiliaries vanish
 
 The light singlet needs a separate stability check. Eliminating the heavy chiral fields at $X=0$ gives
 $$
- W_{{\rm eff},XX}=-2h^2s^2(K^{-1})_{SS}=\frac{6h^2s^2}{5q},
+ W_{ {\rm eff},XX}=-2h^2s^2(K^{-1})_{SS}=\frac{6h^2s^2}{5q},
 $$
 so there is already a tadpole of order $h^3$ in the potential. The messenger block $\left(\begin{smallmatrix}gX&M\\M&0\end{smallmatrix}\right)$ supplies a positive restoring curvature. Require $g f\ll M^2$.
 
