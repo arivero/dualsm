@@ -16,6 +16,15 @@ Construct an anomaly-free model. Derive the vacuum and kinetic metric, then calc
 
 ## Can a hadronic breaking sector produce a light lepton?
 
+[Calibrating the Goldstino scale with one chiral source](papers/GOLDSTINO-CALIBRATION.md) · [PDF](papers/GOLDSTINO-CALIBRATION.pdf) · [LaTeX](papers/GOLDSTINO-CALIBRATION.tex)
+
+[A charged composite threshold from neutral measurements](papers/CHARGED-EDGE.md) · [PDF](papers/CHARGED-EDGE.pdf) · [LaTeX](papers/CHARGED-EDGE.tex)
+
+| Test | Evidence and scope |
+|---|---|
+| An absolute breaking scale | With one massless Goldstino and the stated low-energy matching, the spinor pole and a weighted four-Goldstino distribution fix the scale without a neutron mass input. A nonzero response excludes a positive gap for that same scalar source. |
+| The lightest charged state | In a weakly Higgsed $SU(2)$ model, two neutral loop coefficients and the calibrated scale determine the charged threshold and splitting for a known number of identical pairs. A third coefficient tests the multiplicity. The conserved charge has no established identification with nucleon number. |
+
 [A charged baryon and two gauge responses in one confining vacuum](papers/SHARED-VACUUM.md) · [PDF](papers/SHARED-VACUUM.pdf) · [LaTeX](papers/SHARED-VACUUM.tex)
 
 [A pion loop with a forbidden Goldstino decay](papers/PARITY-PORTAL.md) · [PDF](papers/PARITY-PORTAL.pdf) · [LaTeX](papers/PARITY-PORTAL.tex)
