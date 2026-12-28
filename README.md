@@ -190,6 +190,13 @@ The quintic has unitary family stabilizer $SO(3)\times\mathbb Z_5$. Extending it
 | The middle charged lepton | After fixing the electron and tau Yukawas, all 48 central projections miss the comparison interval. Simultaneous input shifts can reach it. The common coupling and the symmetry remain assumptions, and the vacuum has yet to select a branch. |
 | Heavy matter | A tree-level completion preserves the normalized currents and predicts ratios of heavy pole strengths. It needs at least five additional ten pairs in this mixing class, exceeding the visible index budget of the earlier family selection argument. |
 
+[Composite matter at five gauge sites](papers/FIVE-SITES.md) · [PDF](papers/FIVE-SITES.pdf) · [LaTeX](papers/FIVE-SITES.tex)
+
+| Test | Evidence and scope |
+|---|---|
+| Matter and gauge currents | A cycle with a tail accommodates the two composite sectors and five heavy ten pairs. The massive vectors predict $5/K_1=2/K_3+3/K_2$ for the three reduced current strengths. The prediction requires canonical links and the specified matter projections. |
+| Coupling budget | The one-loop matching point has too little inverse coupling for the stated strict two-loop gauge and one-loop Yukawa evolution. The proof allows arbitrary singlet Yukawa matrices at the active site. Strong thresholds and a change of graph can alter the conclusion. |
+
 [Can a current determine the spectator content?](papers/SPECTATOR-CURRENT.md) · [PDF](papers/SPECTATOR-CURRENT.pdf)
 
 | Proposed measurement | Evidence and status |
