@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="es" width="1440" height="928" viewBox="0 0 1440 928" role="img" aria-labelledby="heading summary">
+<title id="heading">¿Qué adquiere masa?</title><desc id="summary">Primero M rompe la simetría generada por Q L. La fuente auxiliar rompe la restante en el modelo externo.</desc>
+<rect x="0" y="0" width="1440" height="928" rx="0" fill="#FFFDF9" stroke="none" stroke-width="1.5"/>
+<rect x="64" y="46" width="22" height="22" rx="0" fill="#AF4A19" stroke="none" stroke-width="1.5"/>
+<text id="line-1" x="100" y="65" font-size="24" font-family="DejaVu Sans" fill="#112E40" font-weight="700" text-anchor="start" letter-spacing="0">DualSM</text>
+<line x1="222" y1="46" x2="222" y2="70" stroke="#CED9D8" stroke-width="2"/>
+<text id="line-2" x="246" y="64" font-size="16" font-family="DejaVu Sans" fill="#AF4A19" font-weight="700" text-anchor="start" letter-spacing="1.5">TEORÍA DE SEIS SABORES  /  RUPTURA</text>
+<text id="line-3" x="1376" y="65" font-size="19" font-family="DejaVu Sans Mono" fill="#4C6270" font-weight="700" text-anchor="end" letter-spacing="0">03   /   07</text>
+<line x1="64" y1="89" x2="1376" y2="89" stroke="#CED9D8" stroke-width="1.6"/>
+<text id="line-4" x="64" y="151" font-size="45" font-family="DejaVu Serif" fill="#112E40" font-weight="700" text-anchor="start" letter-spacing="0">¿Qué adquiere masa?</text>
+<text id="line-5" x="65" y="195" font-size="22" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="start" letter-spacing="0">Q<tspan font-size="70%" baseline-shift="sub">L</tspan> y Q<tspan font-size="70%" baseline-shift="sub">B</tspan> generan transformaciones. Las masas pertenecen a los estados que relacionan.</text>
+<text id="line-6" x="101" y="256" font-size="16" font-family="DejaVu Sans" fill="#4C6270" font-weight="700" text-anchor="start" letter-spacing="1.1">01   ORIGEN</text>
+<text id="line-7" x="101" y="313" font-size="31" font-family="DejaVu Serif" fill="#112E40" font-weight="700" text-anchor="start" letter-spacing="0">M = ρ = 0</text>
+<text id="line-8" x="598" y="256" font-size="16" font-family="DejaVu Sans" fill="#4C6270" font-weight="700" text-anchor="start" letter-spacing="1.1">02   MASA DEL ADJUNTO</text>
+<text id="line-9" x="598" y="313" font-size="31" font-family="DejaVu Serif" fill="#112E40" font-weight="700" text-anchor="start" letter-spacing="0">M ≠ 0,   ρ = 0</text>
+<text id="line-10" x="1066" y="256" font-size="16" font-family="DejaVu Sans" fill="#4C6270" font-weight="700" text-anchor="start" letter-spacing="1.1">03   FUENTE EXTERNA</text>
+<text id="line-11" x="1066" y="313" font-size="31" font-family="DejaVu Serif" fill="#112E40" font-weight="700" text-anchor="start" letter-spacing="0">ρ = M s ≠ 0</text>
+<line x1="374" y1="300" x2="540" y2="300" stroke="#6A7E86" stroke-width="2.4"/>
+<path d="M552 300L540 305.4L540 294.6Z" stroke="#6A7E86" stroke-width="1" fill="#6A7E86" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="885" y1="300" x2="1009" y2="300" stroke="#6A7E86" stroke-width="2.4"/>
+<path d="M1021 300L1009 305.4L1009 294.6Z" stroke="#6A7E86" stroke-width="1" fill="#6A7E86" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="64" y1="345" x2="1376" y2="345" stroke="#CED9D8" stroke-width="1.6"/>
+<text id="line-12" x="70" y="409" font-size="32" font-family="DejaVu Serif" fill="#112E40" font-weight="700" text-anchor="start" letter-spacing="0">Q<tspan font-size="70%" baseline-shift="sub">L</tspan></text>
+<circle cx="182" cy="399" r="12" fill="#00776D" stroke="none" stroke-width="1"/>
+<circle cx="182" cy="399" r="4.4" fill="#FFFDF9" stroke="none" stroke-width="1"/>
+<text id="line-13" x="210" y="406" font-size="20" font-family="DejaVu Sans" fill="#00776D" font-weight="700" text-anchor="start" letter-spacing="0">Conservada</text>
+<circle cx="605" cy="399" r="11.5" fill="#FFFDF9" stroke="#AF4A19" stroke-width="3.8"/>
+<line x1="597" y1="407" x2="613" y2="391" stroke="#AF4A19" stroke-width="3.4"/>
+<text id="line-14" x="633" y="406" font-size="20" font-family="DejaVu Sans" fill="#AF4A19" font-weight="700" text-anchor="start" letter-spacing="0">Ruptura explícita</text>
+<circle cx="1075" cy="399" r="11.5" fill="#FFFDF9" stroke="#AF4A19" stroke-width="3.8"/>
+<line x1="1067" y1="407" x2="1083" y2="391" stroke="#AF4A19" stroke-width="3.4"/>
+<text id="line-15" x="1103" y="406" font-size="20" font-family="DejaVu Sans" fill="#AF4A19" font-weight="700" text-anchor="start" letter-spacing="0">Ruptura explícita</text>
+<line x1="380" y1="399" x2="556" y2="399" stroke="#CED9D8" stroke-width="2" stroke-dasharray="4 7"/>
+<line x1="847" y1="399" x2="1026" y2="399" stroke="#CED9D8" stroke-width="2" stroke-dasharray="4 7"/>
+<text id="line-16" x="70" y="491" font-size="32" font-family="DejaVu Serif" fill="#112E40" font-weight="700" text-anchor="start" letter-spacing="0">Q<tspan font-size="70%" baseline-shift="sub">B</tspan></text>
+<circle cx="182" cy="481" r="12" fill="#00776D" stroke="none" stroke-width="1"/>
+<circle cx="182" cy="481" r="4.4" fill="#FFFDF9" stroke="none" stroke-width="1"/>
+<text id="line-17" x="210" y="488" font-size="20" font-family="DejaVu Sans" fill="#00776D" font-weight="700" text-anchor="start" letter-spacing="0">Conservada</text>
+<circle cx="605" cy="481" r="12" fill="#00776D" stroke="none" stroke-width="1"/>
+<circle cx="605" cy="481" r="4.4" fill="#FFFDF9" stroke="none" stroke-width="1"/>
+<text id="line-18" x="633" y="488" font-size="20" font-family="DejaVu Sans" fill="#00776D" font-weight="700" text-anchor="start" letter-spacing="0">Conservada</text>
+<circle cx="1075" cy="481" r="11.5" fill="#FFFDF9" stroke="#AF4A19" stroke-width="3.8"/>
+<line x1="1067" y1="489" x2="1083" y2="473" stroke="#AF4A19" stroke-width="3.4"/>
+<text id="line-19" x="1103" y="488" font-size="20" font-family="DejaVu Sans" fill="#AF4A19" font-weight="700" text-anchor="start" letter-spacing="0">Ruptura explícita</text>
+<line x1="380" y1="481" x2="556" y2="481" stroke="#CED9D8" stroke-width="2" stroke-dasharray="4 7"/>
+<line x1="847" y1="481" x2="1026" y2="481" stroke="#CED9D8" stroke-width="2" stroke-dasharray="4 7"/>
+<line x1="64" y1="531" x2="1376" y2="531" stroke="#CED9D8" stroke-width="1.6"/>
+<text id="line-20" x="68" y="575" font-size="16" font-family="DejaVu Sans" fill="#AF4A19" font-weight="700" text-anchor="start" letter-spacing="1.5">ESTADOS COLOREADOS</text>
+<text id="line-21" x="69" y="625" font-size="21" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="start" letter-spacing="0">Masa del gluino</text>
+<text id="line-22" x="69" y="691" font-size="21" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="start" letter-spacing="0">Masa del squark</text>
+<text id="line-23" x="323" y="627" font-size="28" font-family="DejaVu Serif" fill="#112E40" font-weight="700" text-anchor="start" letter-spacing="0">|M₃| = 3 a |s|</text>
+<text id="line-24" x="323" y="693" font-size="28" font-family="DejaVu Serif" fill="#112E40" font-weight="700" text-anchor="start" letter-spacing="0">m<tspan font-size="70%" baseline-shift="sub">sq</tspan> = √8 a |s|</text>
+<text id="line-25" x="69" y="736" font-size="17" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="start" letter-spacing="0">a = g²(T) / (16π²)   ·   Orden dominante a acoplamiento débil.</text>
+<line x1="674" y1="560" x2="674" y2="736" stroke="#CED9D8" stroke-width="1.6"/>
+<text id="line-26" x="713" y="575" font-size="16" font-family="DejaVu Sans" fill="#00776D" font-weight="700" text-anchor="start" letter-spacing="1.5">SI LA FUENTE ES DINÁMICA</text>
+<text id="line-27" x="713" y="621" font-size="21" font-family="DejaVu Sans" fill="#112E40" font-weight="400" text-anchor="start" letter-spacing="0">Q<tspan font-size="70%" baseline-shift="sub">B</tspan> sigue siendo una simetría de la acción.</text>
+<text id="line-28" x="713" y="654" font-size="21" font-family="DejaVu Sans" fill="#112E40" font-weight="400" text-anchor="start" letter-spacing="0">El vacío la rompe espontáneamente.</text>
+<text id="line-29" x="713" y="718" font-size="33" font-family="DejaVu Serif" fill="#00776D" font-weight="700" text-anchor="start" letter-spacing="0">m<tspan font-size="70%" baseline-shift="sub">G</tspan> = 0</text>
+<text id="line-30" x="906" y="717" font-size="21" font-family="DejaVu Sans" fill="#00776D" font-weight="700" text-anchor="start" letter-spacing="0">Goldstino en SUSY global</text>
+<line x1="64" y1="764" x2="1376" y2="764" stroke="#CED9D8" stroke-width="1.8"/>
+<rect x="64" y="793" width="5" height="62" rx="0" fill="#AF4A19" stroke="none" stroke-width="1.5"/>
+<text id="line-31" x="87" y="814" font-size="23" font-family="DejaVu Sans" fill="#112E40" font-weight="700" text-anchor="start" letter-spacing="0">El Goldstino y el neutrón tienen números bariónicos distintos.</text>
+<text id="line-32" x="87" y="850" font-size="20" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="start" letter-spacing="0">La masa del polo, la escala de ruptura √F y la masa del neutrón son tres magnitudes distintas.</text>
+<text id="line-33" x="64" y="899" font-size="15" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="start" letter-spacing="0">Two supercharges and the neutron pole, §§1, 4 y 6   ·   M y s tienen dimensión de masa.</text>
+<text id="line-34" x="1376" y="899" font-size="15" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="end" letter-spacing="0">DualSM   /   Diciembre de 2026</text>
+</svg>

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="en" width="1440" height="928" viewBox="0 0 1440 928" role="img" aria-labelledby="heading summary">
+<title id="heading">The spectrum relative to the neutron</title><desc id="summary">Logarithmic axis for the electron, tau and muon rows. The neutron falls between the kaon and the tau.</desc>
+<rect x="0" y="0" width="1440" height="928" rx="0" fill="#FFFDF9" stroke="none" stroke-width="1.5"/>
+<rect x="64" y="46" width="22" height="22" rx="0" fill="#00776D" stroke="none" stroke-width="1.5"/>
+<text id="line-1" x="100" y="65" font-size="24" font-family="DejaVu Sans" fill="#112E40" font-weight="700" text-anchor="start" letter-spacing="0">DualSM</text>
+<line x1="222" y1="46" x2="222" y2="70" stroke="#CED9D8" stroke-width="2"/>
+<text id="line-2" x="246" y="64" font-size="16" font-family="DejaVu Sans" fill="#00776D" font-weight="700" text-anchor="start" letter-spacing="1.5">DATA  /  THE 2013 FOLD</text>
+<text id="line-3" x="1376" y="65" font-size="19" font-family="DejaVu Sans Mono" fill="#4C6270" font-weight="700" text-anchor="end" letter-spacing="0">01   /   07</text>
+<line x1="64" y1="89" x2="1376" y2="89" stroke="#CED9D8" stroke-width="1.6"/>
+<text id="line-4" x="64" y="151" font-size="45" font-family="DejaVu Serif" fill="#112E40" font-weight="700" text-anchor="start" letter-spacing="0">The spectrum relative to the neutron</text>
+<text id="line-5" x="65" y="195" font-size="22" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="start" letter-spacing="0">Measured masses in MeV/c². Each proposed row groups one lepton with two charged mesons.</text>
+<circle cx="78" cy="245" r="8" fill="#00776D" stroke="none" stroke-width="1"/>
+<text id="line-6" x="99" y="252" font-size="19" font-family="DejaVu Sans" fill="#112E40" font-weight="400" text-anchor="start" letter-spacing="0">Lepton</text>
+<path d="M 270 234 l 11 11 -11 11 -11 -11 Z" stroke="#FFFDF9" stroke-width="2" fill="#AF4A19" stroke-linejoin="round" stroke-linecap="round"/>
+<text id="line-7" x="291" y="252" font-size="19" font-family="DejaVu Sans" fill="#112E40" font-weight="400" text-anchor="start" letter-spacing="0">Meson</text>
+<line x1="466" y1="230" x2="466" y2="259" stroke="#654397" stroke-width="3" stroke-dasharray="6 4"/>
+<text id="line-8" x="485" y="252" font-size="19" font-family="DejaVu Sans" fill="#112E40" font-weight="400" text-anchor="start" letter-spacing="0">Neutron</text>
+<text id="line-9" x="1375" y="252" font-size="18" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="end" letter-spacing="0">Logarithmic scale</text>
+<rect x="57" y="416" width="1325" height="146" rx="4" fill="#F2F5F1" stroke="none" stroke-width="1.5"/>
+<line x1="345.431159699339" y1="278" x2="345.431159699339" y2="708" stroke="#CED9D8" stroke-width="1.5"/>
+<text id="line-10" x="345.431159699339" y="739" font-size="18" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="596.0733697745043" y1="278" x2="596.0733697745043" y2="708" stroke="#CED9D8" stroke-width="1.5"/>
+<text id="line-11" x="596.0733697745043" y="739" font-size="18" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="middle" letter-spacing="0">10</text>
+<line x1="846.7155798496694" y1="278" x2="846.7155798496694" y2="708" stroke="#CED9D8" stroke-width="1.5"/>
+<text id="line-12" x="846.7155798496694" y="739" font-size="18" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="middle" letter-spacing="0">100</text>
+<line x1="1097.3577899248348" y1="278" x2="1097.3577899248348" y2="708" stroke="#CED9D8" stroke-width="1.5"/>
+<text id="line-13" x="1097.3577899248348" y="739" font-size="18" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="middle" letter-spacing="0">1 000</text>
+<line x1="1348" y1="278" x2="1348" y2="708" stroke="#CED9D8" stroke-width="1.5"/>
+<text id="line-14" x="1348" y="739" font-size="18" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="middle" letter-spacing="0">10 000</text>
+<line x1="269.98033628720134" y1="702" x2="269.98033628720134" y2="711" stroke="#6A7E86" stroke-width="1.4"/>
+<line x1="420.88198311147664" y1="702" x2="420.88198311147664" y2="711" stroke="#6A7E86" stroke-width="1.4"/>
+<line x1="465.017885456111" y1="702" x2="465.017885456111" y2="711" stroke="#6A7E86" stroke-width="1.4"/>
+<line x1="520.6225463623666" y1="702" x2="520.6225463623666" y2="711" stroke="#6A7E86" stroke-width="1.4"/>
+<line x1="671.5241931866419" y1="702" x2="671.5241931866419" y2="711" stroke="#6A7E86" stroke-width="1.4"/>
+<line x1="715.6600955312763" y1="702" x2="715.6600955312763" y2="711" stroke="#6A7E86" stroke-width="1.4"/>
+<line x1="771.2647564375318" y1="702" x2="771.2647564375318" y2="711" stroke="#6A7E86" stroke-width="1.4"/>
+<line x1="922.1664032618071" y1="702" x2="922.1664032618071" y2="711" stroke="#6A7E86" stroke-width="1.4"/>
+<line x1="966.3023056064416" y1="702" x2="966.3023056064416" y2="711" stroke="#6A7E86" stroke-width="1.4"/>
+<line x1="1021.9069665126971" y1="702" x2="1021.9069665126971" y2="711" stroke="#6A7E86" stroke-width="1.4"/>
+<line x1="1172.8086133369725" y1="702" x2="1172.8086133369725" y2="711" stroke="#6A7E86" stroke-width="1.4"/>
+<line x1="1216.9445156816068" y1="702" x2="1216.9445156816068" y2="711" stroke="#6A7E86" stroke-width="1.4"/>
+<line x1="1272.5491765878623" y1="702" x2="1272.5491765878623" y2="711" stroke="#6A7E86" stroke-width="1.4"/>
+<line x1="228" y1="707" x2="1348" y2="707" stroke="#4C6270" stroke-width="1.6"/>
+<text id="line-15" x="204" y="739" font-size="18" font-family="DejaVu Sans" fill="#4C6270" font-weight="700" text-anchor="end" letter-spacing="0">MeV/c²</text>
+<text id="line-16" x="70" y="336" font-size="21" font-family="DejaVu Sans" fill="#112E40" font-weight="700" text-anchor="start" letter-spacing="0">Bottom</text>
+<text id="line-17" x="70" y="366" font-size="20" font-family="DejaVu Sans Mono" fill="#4C6270" font-weight="400" text-anchor="start" letter-spacing="0">(b, u)</text>
+<line x1="228" y1="342" x2="1348" y2="342" stroke="#A7BBB9" stroke-width="1.8"/>
+<text id="line-18" x="70" y="483" font-size="21" font-family="DejaVu Sans" fill="#112E40" font-weight="700" text-anchor="start" letter-spacing="0">Charm</text>
+<text id="line-19" x="70" y="513" font-size="20" font-family="DejaVu Sans Mono" fill="#4C6270" font-weight="400" text-anchor="start" letter-spacing="0">(d, c)</text>
+<line x1="228" y1="489" x2="1348" y2="489" stroke="#A7BBB9" stroke-width="1.8"/>
+<text id="line-20" x="70" y="630" font-size="21" font-family="DejaVu Sans" fill="#112E40" font-weight="700" text-anchor="start" letter-spacing="0">Light</text>
+<text id="line-21" x="70" y="660" font-size="20" font-family="DejaVu Sans Mono" fill="#4C6270" font-weight="400" text-anchor="start" letter-spacing="0">(s, t)</text>
+<line x1="228" y1="636" x2="1348" y2="636" stroke="#A7BBB9" stroke-width="1.8"/>
+<line x1="1090.5721597412958" y1="292" x2="1090.5721597412958" y2="705" stroke="#654397" stroke-width="3.4" stroke-dasharray="9 6"/>
+<rect x="977.5721597412958" y="262" width="158" height="38" rx="5" fill="#F0EBF6" stroke="none" stroke-width="1.5"/>
+<text id="line-22" x="1056.5721597412958" y="289" font-size="20" font-family="DejaVu Sans" fill="#654397" font-weight="700" text-anchor="middle" letter-spacing="0">n   939.565</text>
+<path d="M272.3489061745498 342 L295 318" stroke="#00776D" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="272.3489061745498" cy="342" r="9" fill="#00776D" stroke="#FFFDF9" stroke-width="2"/>
+<text id="line-23" x="305" y="310" font-size="20" font-family="DejaVu Sans" fill="#00776D" font-weight="700" text-anchor="start" letter-spacing="0">e  0.511</text>
+<path d="M1278.4681892189087 330 L1269 309" stroke="#AF4A19" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1278.4681892189087 319 l 11 11 -11 11 -11 -11 Z" stroke="#FFFDF9" stroke-width="2" fill="#AF4A19" stroke-linejoin="round" stroke-linecap="round"/>
+<text id="line-24" x="1259" y="301" font-size="20" font-family="DejaVu Sans" fill="#AF4A19" font-weight="700" text-anchor="end" letter-spacing="0">B  5279.41</text>
+<path d="M1297.2642637296426 353 L1297 379" stroke="#AF4A19" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1297.2642637296426 342 l 11 11 -11 11 -11 -11 Z" stroke="#FFFDF9" stroke-width="2" fill="#AF4A19" stroke-linejoin="round" stroke-linecap="round"/>
+<text id="line-25" x="1297" y="398" font-size="20" font-family="DejaVu Sans" fill="#AF4A19" font-weight="700" text-anchor="middle" letter-spacing="0">B<tspan font-size="70%" baseline-shift="sub">c</tspan>  6274.47</text>
+<path d="M1159.9357106291848 514 L1160 532" stroke="#00776D" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1159.9357106291848" cy="514" r="9" fill="#00776D" stroke="#FFFDF9" stroke-width="2"/>
+<text id="line-26" x="1160" y="551" font-size="20" font-family="DejaVu Sans" fill="#00776D" font-weight="700" text-anchor="middle" letter-spacing="0">τ  1776.93</text>
+<path d="M1165.472977809226 464 L1165 450" stroke="#AF4A19" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1165.472977809226 453 l 11 11 -11 11 -11 -11 Z" stroke="#FFFDF9" stroke-width="2" fill="#AF4A19" stroke-linejoin="round" stroke-linecap="round"/>
+<text id="line-27" x="1165" y="442" font-size="20" font-family="DejaVu Sans" fill="#AF4A19" font-weight="700" text-anchor="middle" letter-spacing="0">D  1869.66</text>
+<path d="M1171.0722465407011 489 L1203 499" stroke="#AF4A19" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1171.0722465407011 478 l 11 11 -11 11 -11 -11 Z" stroke="#FFFDF9" stroke-width="2" fill="#AF4A19" stroke-linejoin="round" stroke-linecap="round"/>
+<text id="line-28" x="1213" y="518" font-size="20" font-family="DejaVu Sans" fill="#AF4A19" font-weight="700" text-anchor="start" letter-spacing="0">D<tspan font-size="70%" baseline-shift="sub">s</tspan>  1968.35</text>
+<path d="M852.706913472386 636 L841.706913472386 608" stroke="#00776D" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="852.706913472386" cy="636" r="9" fill="#00776D" stroke="#FFFDF9" stroke-width="2"/>
+<text id="line-29" x="831.706913472386" y="600" font-size="20" font-family="DejaVu Sans" fill="#00776D" font-weight="700" text-anchor="end" letter-spacing="0">μ  105.658</text>
+<path d="M883.0068905715578 636 L896.0068905715578 672" stroke="#AF4A19" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 883.0068905715578 625 l 11 11 -11 11 -11 -11 Z" stroke="#FFFDF9" stroke-width="2" fill="#AF4A19" stroke-linejoin="round" stroke-linecap="round"/>
+<text id="line-30" x="906.0068905715578" y="691" font-size="20" font-family="DejaVu Sans" fill="#AF4A19" font-weight="700" text-anchor="start" letter-spacing="0">π  139.570</text>
+<path d="M1020.5216394311419 636 L1064.521639431142 608" stroke="#AF4A19" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1020.5216394311419 625 l 11 11 -11 11 -11 -11 Z" stroke="#FFFDF9" stroke-width="2" fill="#AF4A19" stroke-linejoin="round" stroke-linecap="round"/>
+<text id="line-31" x="1054.521639431142" y="600" font-size="20" font-family="DejaVu Sans" fill="#AF4A19" font-weight="700" text-anchor="end" letter-spacing="0">K  493.677</text>
+<line x1="64" y1="764" x2="1376" y2="764" stroke="#CED9D8" stroke-width="1.8"/>
+<rect x="64" y="793" width="5" height="62" rx="0" fill="#00776D" stroke="none" stroke-width="1.5"/>
+<text id="line-32" x="87" y="814" font-size="23" font-family="DejaVu Sans" fill="#112E40" font-weight="700" text-anchor="start" letter-spacing="0">The neutron lies between the kaon and the tau.</text>
+<text id="line-33" x="87" y="850" font-size="20" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="start" letter-spacing="0">The rows show the proposed pairing. Establishing a supercharge requires a current measurement.</text>
+<text id="line-34" x="64" y="899" font-size="15" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="start" letter-spacing="0">Rivero, Folding a Pattern (2013), p. 2   ·   PDG 2026 and CODATA 2022   ·   Rounded central values</text>
+<text id="line-35" x="1376" y="899" font-size="15" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="end" letter-spacing="0">DualSM   /   December 2026</text>
+</svg>

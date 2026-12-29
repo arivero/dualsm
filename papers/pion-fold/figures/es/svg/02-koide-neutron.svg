@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="es" width="1440" height="928" viewBox="0 0 1440 928" role="img" aria-labelledby="heading summary">
+<title id="heading">Tres veces la escala de Koide</title><desc id="summary">Comparación del neutrón con tres veces la escala leptónica, con una ampliación de la diferencia.</desc>
+<rect x="0" y="0" width="1440" height="928" rx="0" fill="#FFFDF9" stroke="none" stroke-width="1.5"/>
+<rect x="64" y="46" width="22" height="22" rx="0" fill="#654397" stroke="none" stroke-width="1.5"/>
+<text id="line-1" x="100" y="65" font-size="24" font-family="DejaVu Sans" fill="#112E40" font-weight="700" text-anchor="start" letter-spacing="0">DualSM</text>
+<line x1="222" y1="46" x2="222" y2="70" stroke="#CED9D8" stroke-width="2"/>
+<text id="line-2" x="246" y="64" font-size="16" font-family="DejaVu Sans" fill="#654397" font-weight="700" text-anchor="start" letter-spacing="1.5">ESCALAS  /  COMPARACIÓN CINEMÁTICA</text>
+<text id="line-3" x="1376" y="65" font-size="19" font-family="DejaVu Sans Mono" fill="#4C6270" font-weight="700" text-anchor="end" letter-spacing="0">02   /   07</text>
+<line x1="64" y1="89" x2="1376" y2="89" stroke="#CED9D8" stroke-width="1.6"/>
+<text id="line-4" x="64" y="151" font-size="45" font-family="DejaVu Serif" fill="#112E40" font-weight="700" text-anchor="start" letter-spacing="0">Tres veces la escala de Koide</text>
+<text id="line-5" x="65" y="195" font-size="22" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="start" letter-spacing="0">Definimos μ<tspan font-size="70%" baseline-shift="sub">K</tspan> = (m<tspan font-size="70%" baseline-shift="sub">e</tspan> + m<tspan font-size="70%" baseline-shift="sub">μ</tspan> + m<tspan font-size="70%" baseline-shift="sub">τ</tspan>) / 6 con las masas de los leptones cargados.</text>
+<text id="line-6" x="64" y="260" font-size="16" font-family="DejaVu Sans" fill="#4C6270" font-weight="700" text-anchor="start" letter-spacing="1.5">MASA EN MeV/c²</text>
+<rect x="236" y="291" width="321.26539261403514" height="62" rx="0" fill="#D7EEE9" stroke="none" stroke-width="1.5"/>
+<text id="line-7" x="397.63269630701757" y="331" font-size="22" font-family="DejaVu Sans" fill="#00776D" font-weight="700" text-anchor="middle" letter-spacing="0">μ<tspan font-size="70%" baseline-shift="sub">K</tspan>   313,850</text>
+<rect x="559.2653926140351" y="291" width="321.26539261403514" height="62" rx="0" fill="#C3E5DE" stroke="none" stroke-width="1.5"/>
+<text id="line-8" x="720.8980889210527" y="331" font-size="22" font-family="DejaVu Sans" fill="#00776D" font-weight="700" text-anchor="middle" letter-spacing="0">μ<tspan font-size="70%" baseline-shift="sub">K</tspan>   313,850</text>
+<rect x="882.5307852280703" y="291" width="321.26539261403514" height="62" rx="0" fill="#D7EEE9" stroke="none" stroke-width="1.5"/>
+<text id="line-9" x="1044.1634815350878" y="331" font-size="22" font-family="DejaVu Sans" fill="#00776D" font-weight="700" text-anchor="middle" letter-spacing="0">μ<tspan font-size="70%" baseline-shift="sub">K</tspan>   313,850</text>
+<text id="line-10" x="202" y="330" font-size="25" font-family="DejaVu Sans" fill="#00776D" font-weight="700" text-anchor="end" letter-spacing="0">3 μ<tspan font-size="70%" baseline-shift="sub">K</tspan></text>
+<rect x="236" y="383" width="967.7523845982" height="40" rx="0" fill="#F0EBF6" stroke="none" stroke-width="1.5"/>
+<line x1="236" y1="403" x2="1203.7523845982" y2="403" stroke="#654397" stroke-width="4"/>
+<circle cx="1203.7523845982" cy="403" r="7" fill="#654397" stroke="none" stroke-width="1"/>
+<text id="line-11" x="202" y="411" font-size="23" font-family="DejaVu Sans" fill="#654397" font-weight="700" text-anchor="end" letter-spacing="0">Neutrón</text>
+<line x1="236" y1="277" x2="236" y2="445" stroke="#6A7E86" stroke-width="1.6"/>
+<line x1="236" y1="445" x2="1266" y2="445" stroke="#CED9D8" stroke-width="1.6"/>
+<line x1="236" y1="445" x2="236" y2="455" stroke="#4C6270" stroke-width="1.2"/>
+<text id="line-12" x="236" y="477" font-size="17" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="442" y1="445" x2="442" y2="455" stroke="#4C6270" stroke-width="1.2"/>
+<text id="line-13" x="442" y="477" font-size="17" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="middle" letter-spacing="0">200</text>
+<line x1="648" y1="445" x2="648" y2="455" stroke="#4C6270" stroke-width="1.2"/>
+<text id="line-14" x="648" y="477" font-size="17" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="middle" letter-spacing="0">400</text>
+<line x1="854" y1="445" x2="854" y2="455" stroke="#4C6270" stroke-width="1.2"/>
+<text id="line-15" x="854" y="477" font-size="17" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="middle" letter-spacing="0">600</text>
+<line x1="1060" y1="445" x2="1060" y2="455" stroke="#4C6270" stroke-width="1.2"/>
+<text id="line-16" x="1060" y="477" font-size="17" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="middle" letter-spacing="0">800</text>
+<line x1="1266" y1="445" x2="1266" y2="455" stroke="#4C6270" stroke-width="1.2"/>
+<text id="line-17" x="1266" y="477" font-size="17" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="middle" letter-spacing="0">1000</text>
+<text id="line-18" x="1224" y="330" font-size="23" font-family="DejaVu Sans" fill="#00776D" font-weight="700" text-anchor="start" letter-spacing="0">941,550</text>
+<text id="line-19" x="1224" y="411" font-size="23" font-family="DejaVu Sans" fill="#654397" font-weight="700" text-anchor="start" letter-spacing="0">939,565</text>
+<line x1="64" y1="510" x2="1376" y2="510" stroke="#CED9D8" stroke-width="1.4"/>
+<text id="line-20" x="64" y="551" font-size="16" font-family="DejaVu Sans" fill="#654397" font-weight="700" text-anchor="start" letter-spacing="1.5">AMPLIACIÓN DE LOS EXTREMOS</text>
+<line x1="236" y1="639" x2="236" y2="676" stroke="#6A7E86" stroke-width="1.5"/>
+<text id="line-21" x="236" y="702" font-size="19" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="middle" letter-spacing="0">939</text>
+<line x1="586" y1="639" x2="586" y2="676" stroke="#6A7E86" stroke-width="1.5"/>
+<text id="line-22" x="586" y="702" font-size="19" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="middle" letter-spacing="0">940</text>
+<line x1="936" y1="639" x2="936" y2="676" stroke="#6A7E86" stroke-width="1.5"/>
+<text id="line-23" x="936" y="702" font-size="19" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="middle" letter-spacing="0">941</text>
+<line x1="1286" y1="639" x2="1286" y2="676" stroke="#6A7E86" stroke-width="1.5"/>
+<text id="line-24" x="1286" y="702" font-size="19" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="middle" letter-spacing="0">942</text>
+<line x1="236" y1="654" x2="1286" y2="654" stroke="#4C6270" stroke-width="1.7"/>
+<line x1="433.89767899998765" y1="602" x2="433.89767899998765" y2="665" stroke="#654397" stroke-width="3"/>
+<circle cx="433.89767899998765" cy="654" r="8" fill="#654397" stroke="none" stroke-width="1"/>
+<line x1="1128.3905288707488" y1="602" x2="1128.3905288707488" y2="665" stroke="#00776D" stroke-width="3"/>
+<circle cx="1128.3905288707488" cy="654" r="8" fill="#00776D" stroke="none" stroke-width="1"/>
+<text id="line-25" x="433.89767899998765" y="591" font-size="22" font-family="DejaVu Sans" fill="#654397" font-weight="700" text-anchor="middle" letter-spacing="0">n    939,565</text>
+<text id="line-26" x="1128.3905288707488" y="591" font-size="22" font-family="DejaVu Sans" fill="#00776D" font-weight="700" text-anchor="middle" letter-spacing="0">3 μ<tspan font-size="70%" baseline-shift="sub">K</tspan>    941,550</text>
+<line x1="634.1441039353682" y1="615" x2="449.89767899998765" y2="615" stroke="#4C6270" stroke-width="2"/>
+<path d="M439.89767899998765 615L449.89767899998765 610.5L449.89767899998765 619.5Z" stroke="#4C6270" stroke-width="1" fill="#4C6270" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="928.1441039353682" y1="615" x2="1112.3905288707488" y2="615" stroke="#4C6270" stroke-width="2"/>
+<path d="M1122.3905288707488 615L1112.3905288707488 619.5L1112.3905288707488 610.5Z" stroke="#4C6270" stroke-width="1" fill="#4C6270" stroke-linejoin="round" stroke-linecap="round"/>
+<text id="line-27" x="781.1441039353682" y="623" font-size="22" font-family="DejaVu Sans" fill="#112E40" font-weight="700" text-anchor="middle" letter-spacing="0">Δ = +1,984 MeV/c²</text>
+<line x1="1112.6405288707488" y1="654" x2="1144.1405288707488" y2="654" stroke="#00776D" stroke-width="3"/>
+<line x1="1112.6405288707488" y1="643" x2="1112.6405288707488" y2="665" stroke="#00776D" stroke-width="2.4"/>
+<line x1="1144.1405288707488" y1="643" x2="1144.1405288707488" y2="665" stroke="#00776D" stroke-width="2.4"/>
+<text id="line-28" x="752" y="738" font-size="17" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="middle" letter-spacing="0">La barra en 3 μ<tspan font-size="70%" baseline-shift="sub">K</tspan> corresponde a ±0,045 MeV/c², dominada por el tau.</text>
+<line x1="64" y1="764" x2="1376" y2="764" stroke="#CED9D8" stroke-width="1.8"/>
+<rect x="64" y="793" width="5" height="62" rx="0" fill="#654397" stroke="none" stroke-width="1.5"/>
+<text id="line-29" x="87" y="814" font-size="23" font-family="DejaVu Sans" fill="#112E40" font-weight="700" text-anchor="start" letter-spacing="0">La escala leptónica triplicada supera la masa del neutrón en un 0,21 %.</text>
+<text id="line-30" x="87" y="850" font-size="20" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="start" letter-spacing="0">La proximidad motiva la comparación. El modelo no deriva una igualdad entre ambas cantidades.</text>
+<text id="line-31" x="64" y="899" font-size="15" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="start" letter-spacing="0">Rivero, arXiv:2407.05397, §VI   ·   PDG 2026 y CODATA 2022   ·   μ<tspan font-size="70%" baseline-shift="sub">K</tspan> se define aquí mediante la suma.</text>
+<text id="line-32" x="1376" y="899" font-size="15" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="end" letter-spacing="0">DualSM   /   Diciembre de 2026</text>
+</svg>

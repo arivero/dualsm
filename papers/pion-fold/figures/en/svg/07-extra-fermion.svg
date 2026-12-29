@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="en" width="1440" height="928" viewBox="0 0 1440 928" role="img" aria-labelledby="heading summary">
+<title id="heading">The extra charged state the model requires</title><desc id="summary">With the light fermion identified as the muon, the simple model needs another fermion below the kaon.</desc>
+<rect x="0" y="0" width="1440" height="928" rx="0" fill="#FFFDF9" stroke="none" stroke-width="1.5"/>
+<rect x="64" y="46" width="22" height="22" rx="0" fill="#A73750" stroke="none" stroke-width="1.5"/>
+<text id="line-1" x="100" y="65" font-size="24" font-family="DejaVu Sans" fill="#112E40" font-weight="700" text-anchor="start" letter-spacing="0">DualSM</text>
+<line x1="222" y1="46" x2="222" y2="70" stroke="#CED9D8" stroke-width="2"/>
+<text id="line-2" x="246" y="64" font-size="16" font-family="DejaVu Sans" fill="#A73750" font-weight="700" text-anchor="start" letter-spacing="1.5">FOLD MODEL  /  CONDITIONAL TEST</text>
+<text id="line-3" x="1376" y="65" font-size="19" font-family="DejaVu Sans Mono" fill="#4C6270" font-weight="700" text-anchor="end" letter-spacing="0">07   /   07</text>
+<line x1="64" y1="89" x2="1376" y2="89" stroke="#CED9D8" stroke-width="1.6"/>
+<text id="line-4" x="64" y="151" font-size="45" font-family="DejaVu Serif" fill="#112E40" font-weight="700" text-anchor="start" letter-spacing="0">The extra charged state the model requires</text>
+<text id="line-5" x="65" y="195" font-size="22" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="start" letter-spacing="0">Additional assumption. Both scalar squared masses receive the same shift Δ.</text>
+<text id="line-6" x="67" y="254" font-size="16" font-family="DejaVu Sans" fill="#A73750" font-weight="700" text-anchor="start" letter-spacing="1.5">A   /   THE SAME DIFFERENCE IN BOTH PAIRS</text>
+<rect x="65" y="278" width="618" height="97" rx="6" fill="#F2F5F1" stroke="none" stroke-width="1.5"/>
+<rect x="713" y="278" width="661" height="97" rx="6" fill="#F2F5F1" stroke="none" stroke-width="1.5"/>
+<text id="line-7" x="374" y="340" font-size="32" font-family="DejaVu Serif" fill="#112E40" font-weight="700" text-anchor="middle" letter-spacing="0">m<tspan font-size="70%" baseline-shift="sub">π</tspan>² − m<tspan font-size="70%" baseline-shift="sub">μ</tspan>²  =  Δ</text>
+<text id="line-8" x="1043" y="340" font-size="32" font-family="DejaVu Serif" fill="#112E40" font-weight="700" text-anchor="middle" letter-spacing="0">m<tspan font-size="70%" baseline-shift="sub">K</tspan>² − m<tspan font-size="70%" baseline-shift="sub">ℓ′</tspan>²  =  Δ</text>
+<text id="line-9" x="720" y="440" font-size="32" font-family="DejaVu Serif" fill="#112E40" font-weight="700" text-anchor="middle" letter-spacing="0">m<tspan font-size="70%" baseline-shift="sub">ℓ′</tspan>²  =  m<tspan font-size="70%" baseline-shift="sub">μ</tspan>² + m<tspan font-size="70%" baseline-shift="sub">K</tspan>² − m<tspan font-size="70%" baseline-shift="sub">π</tspan>²</text>
+<text id="line-10" x="66" y="508" font-size="16" font-family="DejaVu Sans" fill="#A73750" font-weight="700" text-anchor="start" letter-spacing="1.5">B   /   MASSES IN MeV/c²</text>
+<line x1="103" y1="627" x2="1333" y2="627" stroke="#6A7E86" stroke-width="2.4"/>
+<line x1="103" y1="621" x2="103" y2="636" stroke="#6A7E86" stroke-width="2"/>
+<text id="line-11" x="103" y="661" font-size="17" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="349" y1="621" x2="349" y2="636" stroke="#6A7E86" stroke-width="2"/>
+<text id="line-12" x="349" y="661" font-size="17" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="middle" letter-spacing="0">200</text>
+<line x1="595" y1="621" x2="595" y2="636" stroke="#6A7E86" stroke-width="2"/>
+<text id="line-13" x="595" y="661" font-size="17" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="middle" letter-spacing="0">400</text>
+<line x1="841" y1="621" x2="841" y2="636" stroke="#6A7E86" stroke-width="2"/>
+<text id="line-14" x="841" y="661" font-size="17" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="middle" letter-spacing="0">600</text>
+<line x1="1087" y1="621" x2="1087" y2="636" stroke="#6A7E86" stroke-width="2"/>
+<text id="line-15" x="1087" y="661" font-size="17" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="middle" letter-spacing="0">800</text>
+<line x1="1333" y1="621" x2="1333" y2="636" stroke="#6A7E86" stroke-width="2"/>
+<text id="line-16" x="1333" y="661" font-size="17" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="middle" letter-spacing="0">1 000</text>
+<path d="M232.959801865 627 L232.959801865 609 L188 591" stroke="#00776D" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="232.959801865" cy="627" r="9" fill="#00776D" stroke="#FFFDF9" stroke-width="2"/>
+<text id="line-17" x="188" y="581" font-size="22" font-family="DejaVu Sans" fill="#00776D" font-weight="700" text-anchor="middle" letter-spacing="0">μ   105.66</text>
+<path d="M274.6715797 627 L274.6715797 662.5 L316 698" stroke="#AF4A19" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 274.6715797 616 l 11 11 -11 11 -11 -11 Z" stroke="#FFFDF9" stroke-width="2" fill="#AF4A19" stroke-linejoin="round" stroke-linecap="round"/>
+<text id="line-18" x="316" y="724" font-size="22" font-family="DejaVu Sans" fill="#AF4A19" font-weight="700" text-anchor="middle" letter-spacing="0">π   139.57</text>
+<path d="M710.22271 627 L710.22271 609 L795 591" stroke="#AF4A19" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 710.22271 603 l 11 11 -11 11 -11 -11 Z" stroke="#FFFDF9" stroke-width="2" fill="#AF4A19" stroke-linejoin="round" stroke-linecap="round"/>
+<text id="line-19" x="795" y="581" font-size="22" font-family="DejaVu Sans" fill="#AF4A19" font-weight="700" text-anchor="middle" letter-spacing="0">K   493.68</text>
+<path d="M699.7728532396901 627 L699.7728532396901 662.5 L649 698" stroke="#A73750" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="699.7728532396901" cy="640" r="10" fill="#FFFDF9" stroke="#A73750" stroke-width="4"/>
+<text id="line-20" x="649" y="724" font-size="22" font-family="DejaVu Sans" fill="#A73750" font-weight="700" text-anchor="middle" letter-spacing="0">ℓ′   485.2</text>
+<path d="M1258.6654689862 627 L1258.6654689862 609 L1236 591" stroke="#654397" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1258.6654689862" cy="627" r="9" fill="#654397" stroke="#FFFDF9" stroke-width="2"/>
+<text id="line-21" x="1236" y="581" font-size="22" font-family="DejaVu Sans" fill="#654397" font-weight="700" text-anchor="middle" letter-spacing="0">n   939.57</text>
+<circle cx="985" cy="715" r="9" fill="#FFFDF9" stroke="#A73750" stroke-width="3"/>
+<text id="line-22" x="1007" y="722" font-size="19" font-family="DejaVu Sans" fill="#A73750" font-weight="700" text-anchor="start" letter-spacing="0">Hypothetical state</text>
+<line x1="64" y1="764" x2="1376" y2="764" stroke="#CED9D8" stroke-width="1.8"/>
+<rect x="64" y="793" width="5" height="62" rx="0" fill="#A73750" stroke="none" stroke-width="1.5"/>
+<text id="line-23" x="87" y="814" font-size="23" font-family="DejaVu Sans" fill="#112E40" font-weight="700" text-anchor="start" letter-spacing="0">If ℓ is the muon, the model requires m<tspan font-size="70%" baseline-shift="sub">μ</tspan> &lt; m<tspan font-size="70%" baseline-shift="sub">ℓ′</tspan> &lt; m<tspan font-size="70%" baseline-shift="sub">K</tspan>.</text>
+<text id="line-24" x="87" y="850" font-size="20" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="start" letter-spacing="0">The open marker is a consequence of the hypothesis. Independent shifts remove this prediction.</text>
+<text id="line-25" x="64" y="899" font-size="15" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="start" letter-spacing="0">Breaking the meson–lepton supercharge, §3   ·   PDG 2026 and CODATA 2022   ·   Neutron shown for scale.</text>
+<text id="line-26" x="1376" y="899" font-size="15" font-family="DejaVu Sans" fill="#4C6270" font-weight="400" text-anchor="end" letter-spacing="0">DualSM   /   December 2026</text>
+</svg>

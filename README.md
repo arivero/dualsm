@@ -4,6 +4,16 @@
 
 The [papers](papers/index.md) and [lectures](lectures/index.md) test proposed relations among gauge duality, flavour masses and generation number. Extending supersymmetric duality to nonsupersymmetric QCD is conjectural.
 
+## When does the pion lose its partner?
+
+[Seven static figures](https://arivero.github.io/dualsm/papers/pion-fold/) · [English PDF](papers/pion-fold/figures/dualsm-en.pdf) · [Láminas en español](papers/pion-fold/figures/dualsm-es.pdf) · [Dated partial results](https://github.com/arivero/dualsm/releases/tag/dualsm-2026-12-29)
+
+| Study | Evidence and scope |
+|---|---|
+| [Breaking the meson–lepton supercharge](papers/pion-fold/pion-fold-supercharge.md) · [PDF](papers/pion-fold/pion-fold-supercharge.pdf) | A triangular flavour deformation breaks one supercharge while preserving the other. The crossed transition and the divergence can be tracked separately. Identifying the physical pion and kaon requires matching both axial currents. |
+| [Additive charges and three multiplets](papers/pion-fold/koide-additive-endpoints.md) · [PDF](papers/pion-fold/koide-additive-endpoints.pdf) | On a specified branch, two confining sectors predict one reflected triplet from the other with family-universal kinetic normalization. Assigning the reflected masses directly to down quarks fails the hierarchy test. |
+| [Four-flavour vacuum](papers/pion-fold/corrientes-plegado-y-dualidad.md) | The Goldstino projection is one third of the heavier meson-source weight for equal transverse splittings and a common canonical metric. Connecting this vacuum to the neutron calculation remains open. |
+
 ## How can two supercharges couple to the same neutron?
 
 [Two supercharges and the neutron pole](papers/neutron-supercharges/README.md) · [PDF](papers/neutron-supercharges/neutron-supercharges.pdf) · [LaTeX](papers/neutron-supercharges/neutron-supercharges.tex) · [Discussion](https://github.com/arivero/dualsm/issues/27)
