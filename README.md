@@ -4,6 +4,18 @@
 
 The [papers](papers/index.md) and [lectures](lectures/index.md) test proposed relations among gauge duality, flavour masses and generation number. Extending supersymmetric duality to nonsupersymmetric QCD is conjectural.
 
+## Can the same theory count families and predict a mass?
+
+[Three chiral families and a mass test in one confining model](papers/CHIRAL-VACUUM.md) · [PDF](papers/CHIRAL-VACUUM.pdf) · [LaTeX](papers/CHIRAL-VACUUM.tex) · [Family-count question](https://github.com/arivero/dualsm/issues/26)
+
+The model selects three chiral families and can give every charged fermion a mass in a controlled weak limit. **Its leading flavour relations fail at the measured weak scale.** The calculation does not establish a quantitative extrapolation from that limit.
+
+| Result | Evidence and scope |
+|---|---|
+| [Family count and hypercharge](papers/CHIRAL-VACUUM.md#2-selecting-the-chiral-spectrum) | Within the specified preon and mediator content, the neutral couplings and anomaly equations select $USp(6)$ and $USp(4)$. The number of heavy five pairs follows separately. The visible gauge group and the minimal partners for the exotic states are inputs. |
+| [Radiative masses](papers/CHIRAL-VACUUM.md#8-how-the-missing-masses-arise) | [Radiative flavour from a rank-one Yukawa](https://arxiv.org/abs/1409.2522) has precedent. Here the same matter fields supply the two scalar mass matrices and the trilinear interaction. A positive integral gives the two missing up masses under the stated soft matching assumptions. |
+| [Two light-sector tests](papers/CHIRAL-VACUUM.md#14-comparison-and-the-required-change-of-mechanism) | The common first column requires a running tau mass above 2.861 GeV before it can give a muon mass. The input is 1.746 GeV. In the more restrictive single-split case the leading ceiling for $m_c^2/(m_u m_t)$ is 0.0254 against about 1.86. The next question is whether a second up direction can produce enough charm in the same stable vacuum. |
+
 ## A flavour challenge for GPT-Ada
 
 **Can one theory produce [three chiral families](papers/CHIRAL-FAMILIES.md), the charged-lepton Koide relation and quark mixing in the same vacuum?**
