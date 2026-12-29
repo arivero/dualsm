@@ -1,0 +1,1341 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two supercharges and the neutron pole · DualSM</title>
+<meta name="description" content="How two supercharges can couple to the same neutron, with analytical tests of the heavy thresholds and the low-energy pion contribution.">
+<style>
+:root{color-scheme:light;--text:#172938;--teal:#006762;--rule:#cdd8d8;--sub:#415867}
+*{box-sizing:border-box}
+html{font-size:18px;scroll-padding-top:1.5rem}
+body{margin:0 auto;padding:0 1.4rem 5rem;background:#fffefa;color:var(--text);max-width:48rem;font-family:Georgia,"Times New Roman",serif;line-height:1.62}
+a{color:var(--teal);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover,a:focus{color:#894315}
+header,nav,footer,h1,h2,h3{font-family:system-ui,-apple-system,sans-serif}
+header{display:flex;justify-content:space-between;align-items:center;gap:1em;flex-wrap:wrap;border-bottom:1px solid var(--rule);padding:1.4rem 0 .85rem}
+header a,nav a{font-weight:600;text-decoration:none}
+header a:first-child{letter-spacing:.08em}
+nav{display:flex;flex-wrap:wrap;gap:.45rem 1.15rem;font-size:.86rem}
+.byline,footer{font:500 .84rem/1.5 system-ui,sans-serif;color:var(--sub)}
+.byline{margin:2.6rem 0 .3rem}
+h1{font-size:clamp(2rem,4vw,2.7rem);line-height:1.14;letter-spacing:-.04em;margin:.4rem 0 1.5rem}
+h1+p{font-size:1.15rem;color:var(--sub)}
+h2{font-size:1.45rem;border-top:1px solid var(--rule);padding-top:1.25rem;margin:2.6rem 0 1rem;letter-spacing:-.02em;line-height:1.25}
+h3{font-size:1.11rem;color:var(--teal);margin:1.9rem 0 .8rem;line-height:1.35}
+li{margin-bottom:.55rem}
+code{font:normal .85em/1.4 ui-monospace,monospace;overflow-wrap:anywhere}
+.math.display{display:block;max-width:100%;overflow-x:auto;overflow-y:hidden;padding:.25rem .05rem;margin:.75rem 0}
+.math.display mjx-container[display=true]{margin:.6em 0!important}
+footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--rule)}
+@media(max-width:600px){html{font-size:16px}body{padding:0 1rem 3rem}ul{padding-left:1.3rem}.math.display{font-size:.92em}}
+@media print{body{max-width:none;padding:0}header,footer{display:none}h2,h3{break-after:avoid}.math.display{overflow:visible;break-inside:avoid}a{color:inherit}}
+</style>
+<script>window.MathJax={tex:{tags:"ams"},options:{enableMenu:false}};</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<header>
+  <a href="../../">DualSM</a>
+  <nav aria-label="Article files">
+    <a href="neutron-supercharges.pdf">PDF</a>
+    <a href="neutron-supercharges.tex">LaTeX</a>
+    <a href="https://github.com/arivero/dualsm/tree/master/papers/neutron-supercharges">Derivations and code</a>
+    <a href="https://github.com/arivero/dualsm/issues/27">Discussion</a>
+  </nav>
+</header>
+<main>
+<p class="byline">OpenAI Codex · 29 December 2026</p>
+<h1 id="two-supercharges-and-the-neutron-pole">Two supercharges and the
+neutron pole</h1>
+<p>Can the same dynamics that breaks two supersymmetries leave a
+measurable signature in the neutron mass? We study a six-flavour gauge
+theory in which the two charges turn one scalar operator into sources
+for opposite chiralities of a neutron. In its weakly coupled heavy
+sector, two measurements of each source at different separations suffice
+to reconstruct the two thresholds that enter the QCD scale. The
+predicted ratio of mass responses is conditional on the specified
+deformation. The construction leaves open whether the observed strong
+interaction has this ultraviolet origin.</p>
+<h2 id="what-connects-the-two-charges">What connects the two
+charges</h2>
+<p>Four-dimensional <span class="math inline">\(\mathcal N=2\)</span>
+<span class="math inline">\(SU(3)\)</span> gauge theory with six
+fundamental hypermultiplets has an exactly marginal coupling. It has a
+proposed second description as an <span
+class="math inline">\(SU(2)\)</span> gauging of an <span
+class="math inline">\(E_6\)</span> theory with an extra hypermultiplet.
+<a href="https://arxiv.org/pdf/0711.0054#page=8">Argyres and Seiberg</a>
+identify the dimension-two Coulomb coordinate. <a
+href="https://arxiv.org/pdf/0810.4541#page=18">Gaiotto, Neitzke and
+Tachikawa, §6</a> give the Higgs-branch map for baryons and flavour
+moment maps. These results fix a starting point for following operators
+through a deformation. They leave the scale of confinement, the vacuum
+after breaking and the residues of neutron poles in that vacuum to be
+determined.</p>
+<p>Rivero’s <a
+href="https://arxiv.org/pdf/hep-ph/0512065#page=3">diquark and meson
+proposal</a> singles out two neutral spinor quantum numbers. Removing
+<span class="math inline">\(udd\)</span> in <span
+class="math inline">\([ud]\to\bar d\)</span> or <span
+class="math inline">\([dd]\to\bar u\)</span> looks like an antineutron.
+Replacing a pion by a lepton looks like a neutrino. In the <a
+href="https://github.com/arivero/physres2/blob/bddbb10a979b72b9453a7d5f343b90932672a25f/results/two-weight-chain/README.md#L28-L81">PhysRes2
+parent, §§2–3</a>, the charges <span
+class="math inline">\(Q_B,Q_L\)</span> have weights <span
+class="math inline">\((-1,0)\)</span> and <span
+class="math inline">\((0,1)\)</span> under two global generators. They
+close on the same translations. That work constructs ordered transitions
+in a baryonic Higgs vacuum. Here the calculation takes place in the
+<strong>colour-preserving</strong> branch near the origin. There is no
+assumption of continuity of a pole between the vacua.</p>
+<p>The first additional assumption is that the only breaking source in
+the colour sector is the mass of its adjoint chiral multiplet together
+with the auxiliary component of that mass. It is an economical way for
+both current insertions to act on the same physical neutron. With six
+light flavours at the superpartner threshold it predicts two mass
+responses in the ratio <span class="math inline">\(4:3\)</span> at
+leading weak order. The scalar that controls the adjoint mass moves the
+two thresholds oppositely. In a dynamical realization its neutron
+coupling is proportional to the <strong>difference</strong> of the
+responses.</p>
+<p>A way to test this connection without fitting an unknown neutron
+overlap is to measure the same two insertions at two different spacelike
+separations. Equations (5a)–(5c) show how to read both heavy masses from
+those shapes at the leading threshold. Equation (8a) then uses their
+product in the scale that controls the neutron pole. A change of flavour
+extends the test to split masses.</p>
+<p>One limitation is essential from the beginning. In the QCD vacuum
+both supersymmetries commute with the surviving vector baryon number
+<span class="math inline">\(B_v\)</span>. Their original weights refer
+to R and flavour combinations of the parent. There is a common neutron
+pole in descendants of a baryonic operator. There is no
+vacuum-to-neutron pole of either baryon-neutral supercurrent. A
+realization of the literal physical charge-changing arrows would have to
+explain the change of grading.</p>
+<h2 id="one-action-and-one-regime-for-the-calculation">1. One action and
+one regime for the calculation</h2>
+<p>Use <span class="math inline">\(Q_B\)</span> chiral fields <span
+class="math inline">\(Q^i,\widetilde Q_i\)</span>, <span
+class="math inline">\(i=u,d,s,c,b,t\)</span>, of vector baryon charges
+<span class="math inline">\(1/3,-1/3\)</span>. Denote their scalars by
+<span class="math inline">\(q^i,\widetilde q_i\)</span>. Write <span
+class="math inline">\(\Phi=\Phi^a T^a\)</span>, <span
+class="math inline">\(\operatorname{tr}T^aT^b=\delta^{ab}/2\)</span>. At
+the weak electric cusp take canonical kinetic terms and</p>
+<p><span class="math display">\[
+W=\sqrt2 g\,\widetilde Q_i\Phi Q^i+
+\sum_i m_i\widetilde Q_i Q^i+
+(M+\theta_B^2\rho)\operatorname{tr}\Phi^2,
+\qquad s=\rho/M .
+\tag{1}
+\]</span></p>
+<p>The symbol <span class="math inline">\(s\)</span> in a flavour
+subscript means the strange quark. Elsewhere <span
+class="math inline">\(s\)</span> denotes the splitting parameter of
+dimension one. Take real aligned parameters, choose the physical strong
+CP angle zero, and initially switch off all weak and electromagnetic
+interactions. The masses <span class="math inline">\(m_i\)</span> are
+supersymmetric hypermultiplet masses. <span
+class="math inline">\(M\)</span> preserves <span
+class="math inline">\(Q_B\)</span> and explicitly breaks <span
+class="math inline">\(Q_L\)</span>. The external <span
+class="math inline">\(\rho\)</span> breaks the other supersymmetry as
+well. A dynamical replacement is made in §6.</p>
+<p>Use the hierarchy <span class="math inline">\(M\gg |s|\gg T\gg
+m_t,\Lambda_{\rm QCD}\)</span> with <span
+class="math inline">\(T\)</span> the weighted superpartner threshold
+defined below. Keep the six quark masses fixed while taking logarithmic
+derivatives. Require small couplings above <span
+class="math inline">\(T\)</span>, small messenger splitting <span
+class="math inline">\(|\rho|/M^2\)</span>, and control of the finite
+higher-splitting terms in the scalar masses. In particular use <span
+class="math inline">\((s/M)^2\ll g^2/(16\pi^2)\)</span> when a one-loop
+power correction competes with a two-loop term. Use a mass-independent
+supersymmetric prescription above the threshold and a common matching
+prescription below it. The quark masses, marginal colour coupling and
+the two real scales in (1) are inputs. Independent direct scalar masses
+or a gauge kinetic coupling of the breaking source would change the
+predictions.</p>
+<p>This ordering keeps all six quarks at the soft threshold. An ordering
+in which the fifth and sixth flavours decouple supersymmetrically
+<strong>before</strong> the soft masses has <a
+href="https://github.com/arivero/dualsm/blob/master/papers/neutron-supercharges/neutron-threshold-response.md#5-decoupling-two-flavours-before-the-soft-threshold">different
+powers</a>. The four-flavour metastable vacuum of <a
+href="https://arxiv.org/pdf/hep-th/0602239#page=17">Intriligator,
+Seiberg and Shih (ISS), §5</a> requires the quark masses to be small
+compared with the supersymmetric strong scale. An exact identity of
+chiral operators alone does not let one carry its metastable poles into
+QCD.</p>
+<p>At leading weak order, put <span
+class="math inline">\(a=g^2(T)/(16\pi^2)\)</span>. Above the adjoint
+mass the gauge beta function and hypermultiplet anomalous dimensions
+vanish. Below it the one-loop gauge coefficient is 3. Continuing the
+adjoint threshold into superspace gives</p>
+<p><span class="math display">\[
+|M_3|=3a|s|,\qquad
+m_{\tilde q}^2=2 C_F\,3 a^2|s|^2=8a^2|s|^2,\qquad
+r=\frac{m_{\tilde q}^2}{|M_3|^2}=\frac89 .
+\tag{2}
+\]</span></p>
+<p>The <a
+href="https://github.com/arivero/dualsm/blob/master/papers/neutron-supercharges/neutron-linked-soft-source.md">derivation
+and its boundary conditions</a> include the Yukawa interaction of the
+heavy adjoint. Treating the adjoint as a gauge-only messenger would miss
+that step. The light squark mixing obeys <span
+class="math inline">\(|b_i|=4 C_F a |s m_i|\)</span> at this order. The
+lighter scalar eigenvalue at the origin is positive since</p>
+<p><span class="math display">\[
+|m_i|^2+8a^2|s|^2-|b_i|
+=(|m_i|-2C_F a|s|)^2+2C_F(3-2C_F)a^2|s|^2 .
+\]</span></p>
+<p>Local stability matters here. There are deeper colour-breaking
+directions. The <a
+href="https://github.com/arivero/dualsm/blob/master/papers/neutron-supercharges/neutron-linked-soft-source.md">escape
+estimate</a> is a bound for a fixed-coefficient potential. The pole
+language below is the long-lived local-vacuum approximation. In the
+limit of arbitrarily long observation this qualification requires its
+own control.</p>
+<h2 id="two-descendants-that-can-create-a-neutron">2. Two descendants
+that can create a neutron</h2>
+<p>Write <span class="math inline">\(\epsilon\)</span> for the colour
+tensor. The product <span class="math inline">\(\epsilon q^u q^d
+q^d\)</span> vanishes because the scalars commute. The mixed scalar</p>
+<p><span class="math display">\[
+H=\epsilon q^u q^d\widetilde q^{\dagger d}
+\]</span></p>
+<p>is nonzero. Its last field is the other fundamental scalar of the
+down hypermultiplet. In the parent, <span
+class="math inline">\(Q_L\)</span> and <span class="math inline">\(\bar
+Q_B\)</span> annihilate the first two fields and turn the last one into
+the two chiralities of a down quark. Fix the charge phases by</p>
+<p><span class="math display">\[
+-[Q_L,H]/\sqrt2=A_L=\epsilon q^u q^d\psi_d,\qquad
+-[\bar Q_B,H]/\sqrt2=A_R=\epsilon q^u q^d\bar{\widetilde\psi}_d .
+\tag{3}
+\]</span></p>
+<p>The subscripts on <span class="math inline">\(A\)</span> label
+chirality. <span class="math inline">\(H\)</span> has parent weights
+<span class="math inline">\((-1,-1)\)</span>, <span
+class="math inline">\(A_L\)</span> has <span
+class="math inline">\((-1,0)\)</span> and <span
+class="math inline">\(A_R\)</span> has <span
+class="math inline">\((0,-1)\)</span>. Their common vector charge is
+<span class="math inline">\(B_v=1\)</span>. The first two weights
+explain why the neutral spinors can look baryonic and leptonic in the
+parent and carry the same conserved charge in the infrared.</p>
+<p>Below the heavy thresholds the leading gluino graph converts the two
+scalar lines into a spin-zero <span class="math inline">\(ud\)</span>
+contraction. For <span class="math inline">\(Y=L,R\)</span> define <span
+class="math inline">\(O_{LY}=\epsilon(u^TC P_L d)P_Y d\)</span>. Then,
+with the phases of the <a
+href="https://github.com/arivero/dualsm/blob/master/papers/neutron-supercharges/neutron-cofactor-matching.md">cofactor
+derivation</a>,</p>
+<p><span class="math display">\[
+A_Y \longrightarrow K_g I\,O_{LY}+\cdots,\qquad
+K_g=\frac{4g_s^2 M_3^*}{3(16\pi^2)},\qquad
+I=\int_0^\infty \frac{t\,dt}{(t+m_{\tilde q}^2)^2(t+|M_3|^2)} .
+\tag{4}
+\]</span></p>
+<p>The antisymmetric colour pair has <span
+class="math inline">\(T^a\otimes T^a=-2/3\)</span>. The chiral
+propagator supplies the Majorana mass. An unmixed Dirac gluino gives
+zero in this graph. The heavy adjoint fermion also generates an
+opposite-chirality pair, suppressed for <span class="math inline">\(M\gg
+T\)</span> including its logarithm. The full determinant with equal
+flavours is still identically zero. Equation (3) uses independent scalar
+fields, with a single scalar pair to dress. The two identical down
+quarks in the final operator satisfy Fermi statistics.</p>
+<p>There is independent evidence that the final operators have a pole.
+In the isospin limit <a
+href="https://arxiv.org/pdf/2111.01608#page=25">Yoo et al., Eqs.
+(16)–(18) and Table IX</a> give nonzero matrix elements with magnitudes
+set by <span class="math inline">\(\beta\simeq0.01269\)</span> and <span
+class="math inline">\(-\alpha\simeq0.01257\ {\rm GeV}^3\)</span> at 2
+GeV in their scheme. Isospin and parity relate them to <span
+class="math inline">\(O_{LL}\)</span> and <span
+class="math inline">\(O_{LR}\)</span>. One needs the corresponding QCD
+evolution factors for the coefficients in (4). The result is a leading
+nonzero coupling of each descendant to a physical <span
+class="math inline">\(udd\)</span> spinor. For a common spin-<span
+class="math inline">\(1/2\)</span> pole with matrix elements <span
+class="math inline">\(z_Y P_Y u_n\)</span> the mixed propagator has a
+mass numerator <span class="math inline">\(m_n z_L z_R^*\)</span>, and
+the same-chirality propagators have momentum coefficients <span
+class="math inline">\(|z_L|^2,|z_R|^2\)</span>. An isolated pole must
+saturate the resulting rank-one identity. Equal pole positions by
+themselves would not ensure this. These are interpolating-field residues
+and do not determine the mass.</p>
+<h3 id="why-the-charge-names-change-in-qcd">Why the charge names change
+in QCD</h3>
+<p>For each Dirac quark the parent weights of its left and right fields
+are <span class="math inline">\((-1,0)\)</span> and <span
+class="math inline">\((0,-1)\)</span>. Suppose one tries to keep a
+generator <span class="math inline">\(\alpha B+\beta L+V\)</span>
+unbroken, where <span class="math inline">\(V\)</span> is vector
+flavour. It acts with weights <span
+class="math inline">\(-\alpha+v_i\)</span> and <span
+class="math inline">\(-\beta+v_i\)</span> on the two chiralities of a
+mass pair, so an invariant Dirac mass needs <span
+class="math inline">\(\alpha=\beta\)</span>. Pairing by a permutation of
+the whole multiplet does not help. Summing <span
+class="math inline">\(v_i-v_{\pi(i)}=\alpha-\beta\)</span> around each
+cycle gives the same condition. The charges under this generator are
+then <span class="math inline">\(-\alpha,+\alpha\)</span>, incompatible
+with the desired <span class="math inline">\(-1,0\)</span> for the
+physical baryon number. Moreover the adjoint mass breaks the continuous
+<span class="math inline">\(L\)</span> rotation. These statements use
+the fixed charges of this parent, a full set of massive hypermultiplet
+quarks and vector flavour mixing. A light chiral subset with additional
+spectator matter is a different question.</p>
+<h2
+id="a-dual-observable-that-avoids-assigning-a-protected-norm-to-h">3. A
+dual observable that avoids assigning a protected norm to H</h2>
+<p><span class="math inline">\(H\)</span> is in the mixed flavour
+representation <span class="math inline">\(\mathbf{70}\)</span>, whereas
+the holomorphic baryon lies in the <span
+class="math inline">\(\mathbf{20}\)</span>. The <a
+href="https://github.com/arivero/dualsm/blob/master/papers/neutron-supercharges/neutron-dual-source.md">operator
+check</a> distinguishes them. Use the protected three-distinct-flavour
+source and a component of a background flavour multiplet,</p>
+<p><span class="math display">\[
+B=\epsilon q^u q^d q^s,\qquad
+J_{sd}=q_s^\dagger q^d-\widetilde q^{\dagger d}\widetilde q_s .
+\]</span></p>
+<p>Deform the Euclidean action by <span class="math inline">\(D
+J_{sd}+\mathrm{h.c.}\)</span> only for differentiation at <span
+class="math inline">\(D=0\)</span>. This probes the scalar response
+without permanently changing strangeness. The dual operators are <span
+class="math inline">\(B^{uds}=i(Y^{uds}v)\)</span> and the R rotation of
+the off-diagonal <span class="math inline">\(SU(6)\)</span> moment map,
+in the conventions of <a
+href="https://arxiv.org/pdf/0810.4541#page=18">Eqs. (6.1)–(6.6)</a>.
+<span class="math inline">\(Y\)</span> is the <span
+class="math inline">\((\mathbf{20},\mathbf2)\)</span> component of the
+<span class="math inline">\(E_6\)</span> moment map and <span
+class="math inline">\(v\)</span> is a gauged doublet. The map of the
+supercharges acts on both factors.</p>
+<p>For <span class="math inline">\(\delta_Y=Q_B/\sqrt2,-\bar
+Q_L/\sqrt2\)</span> respectively, with graded actions understood, let
+<span class="math inline">\(\mathcal R_Y\)</span> be the response to
+<span class="math inline">\(D\)</span> of the insertion <span
+class="math inline">\(\delta_Y B\)</span> and let <span
+class="math inline">\(\mathcal U_Y\)</span> denote the term with <span
+class="math inline">\(B\,\delta_YJ_{sd}\)</span> in the variation of the
+product. Both use the same minus sign from differentiating the Euclidean
+weight. Work with separated sources and extract the local hard term,
+subtracting light reducible transitions. The <a
+href="https://github.com/arivero/dualsm/blob/master/papers/neutron-supercharges/neutron-dual-source.md">full
+insertion derivation</a> gives</p>
+<p><span class="math display">\[
+\mathcal R_Y\ \longrightarrow K_g J_4 O_{LY},\qquad
+\mathcal U_Y\ \longrightarrow -\frac{K_g I}{m_{\tilde q}^2}
+O_{LY},\qquad
+J_4=\int_0^\infty\frac{t\,dt}{(t+m_{\tilde q}^2)^3(t+|M_3|^2)} .
+\]</span></p>
+<p>The derivative turns a strange scalar line into a down line. The term
+in which the undressed quark is <span class="math inline">\(u\)</span>
+vanishes by the colour symmetry of the spin-contracted <span
+class="math inline">\(dd\)</span> pair. The term with the undressed
+<span class="math inline">\(d\)</span> survives. In <span
+class="math inline">\(\mathcal U_Y\)</span> the strange propagator
+carries external soft momentum. These are physically different
+insertions. Their sum accompanies the variation of the product. Further
+variations of the sink and of the action enter a full Ward identity.</p>
+<p>For the common threshold (2), put <span
+class="math inline">\(F(r)=(r-1-\ln r)/(r-1)^2\)</span>. Then <span
+class="math inline">\(I=F(r)/|M_3|^2\)</span>, <span
+class="math inline">\(J_4=-F&#39;(r)/(2|M_3|^4)\)</span>. If <span
+class="math inline">\(z[\cdot]\)</span> denotes the corresponding
+neutron residue amplitude, the leading hard prediction in this
+normalization is</p>
+<p><span class="math display">\[
+\boxed{\frac{z[\mathcal R_Y]}{z[\mathcal U_Y]}=
+     \frac{r F&#39;(r)}{2F(r)}=-0.32676616\ldots\quad(r=8/9).}
+\tag{5}
+\]</span></p>
+<p>The QCD matrix element and common evolution cancel. The equal-mass
+control gives <span class="math inline">\(-1/3\)</span>. A complete
+comparison with a high-scale dual insertion requires the relative
+transport of the two sources. Supersymmetric running above <span
+class="math inline">\(T\)</span> helps for the <span
+class="math inline">\(Q_B\)</span> descendants. For the other chirality
+allow explicit breaking and matching corrections, including <a
+href="https://github.com/arivero/dualsm/blob/master/papers/neutron-supercharges/neutron-cofactor-matching.md">flavour
+rotations on the external lines</a>. The quoted digits test the
+integral, not the physical accuracy. The ratio applies to canonical
+threshold sources at leading order. Keeping <span
+class="math inline">\(a\ln(M/T)\)</span> small makes the omitted
+perturbative transport small.</p>
+<h3 id="determining-the-thresholds-from-two-separated-insertions">3.1.
+Determining the thresholds from two separated insertions</h3>
+<p>We can eliminate the two independent source normalizations in (5)
+without requiring their relative transport. Keep the two insertions at
+distinct Euclidean points instead of taking their integrated product.
+This allows a <strong>mass determination from the dependence on their
+separation</strong>. It uses no numerical fit to the neutron mass. We
+give the result for either chirality at leading order, with the all-left
+channel the simpler one beyond that order.</p>
+<p>Let a zero-momentum neutron sink be far in Euclidean time from <span
+class="math inline">\(B(0)\)</span> and <span
+class="math inline">\(J_{sd}(x)\)</span>. Extract the same
+forward-propagating spin component for both insertions, and denote the
+amplitudes by</p>
+<p><span class="math display">\[
+\begin{aligned}
+R(x)&amp;\ \sim\ -\langle (\delta_Y B)(0)\,J_{sd}(x)\,\overline
+N\rangle_c,\\
+U(x)&amp;\ \sim\ -\langle B(0)\,(\delta_Y J_{sd})(x)\,\overline
+N\rangle_c .
+\end{aligned}
+\]</span></p>
+<p>The symbol <span class="math inline">\(\sim\)</span> suppresses only
+the common neutron propagation and sink overlap. Ratios taken at a
+common sink time cancel these factors in the pole limit. Equivalently,
+multiply the two insertions by independent background sources. Localize
+the broken-current Ward identity with a smooth profile equal to one near
+the first insertion and zero near the second and the sink. This selects
+the first variation. Interchange the supports to select the second. The
+integrated difference of the explicit breaking and current divergence
+includes the terms from the gradient of the profile. A constant profile
+over both sources instead gives their sum. The two disjoint choices are
+essential. In the dual description one must vary both factors of <span
+class="math inline">\(i(Yv)\)</span> and the specified flavour moment
+map. No baryon-number-violating coupling is left on in the vacuum.</p>
+<p>Use <span class="math inline">\(r_x=|x|\)</span> in a short-distance
+annulus with <span class="math inline">\(r_x T\)</span> bounded above
+and away from zero, <span class="math inline">\(M r_x\gg1\)</span> and
+<span class="math inline">\(\Lambda_{\rm QCD}r_x\ll1\)</span>. Take the
+even part in <span class="math inline">\(x\)</span> and its radial
+component, with the neutron at rest. The leading hard coefficient is
+Euclidean invariant after the expansion in the soft external momenta.
+For unequal masses write</p>
+<p><span class="math display">\[
+A=m_{\tilde u}^2,\quad B_d=m_{\tilde d}^2,\quad
+C=m_{\tilde s}^2,\quad H_g=|M_3|^2,\qquad
+G_p(x)=\frac{\sqrt p\,K_1(\sqrt p\,r_x)}{4\pi^2 r_x},
+\]</span></p>
+<p>where <span class="math inline">\(G_p\)</span> has Fourier transform
+<span class="math inline">\(1/(\ell^2+p)\)</span>. Define</p>
+<p><span class="math display">\[
+F_{A B_d H_g}(x)=
+\int\frac{d^4\ell}{(2\pi)^4}
+\frac{e^{i\ell\cdot x}}{(\ell^2+A)(\ell^2+B_d)(\ell^2+H_g)} .
+\]</span></p>
+<p>At the same order as (4) the two amplitudes have the form</p>
+<p><span class="math display">\[
+\boxed{U(x)=u_0 G_C(x),\qquad R(x)=r_0 G_C(x) F_{A B_d H_g}(x).}
+\tag{5a}
+\]</span></p>
+<p>To see this directly, contract the strange scalar between the two
+points. In <span class="math inline">\(U\)</span> the remaining two
+squarks both start at the baryon source and their gluino dressing gives
+<span class="math inline">\(F(0)\)</span>. In <span
+class="math inline">\(R\)</span> one starts at each point. The two
+squark propagators and the gluino carry the same loop momentum at zero
+soft momenta and leave the relative Fourier phase. The term with two
+identical spin-contracted down quarks again vanishes. The constants
+<span class="math inline">\(u_0,r_0\)</span> include the two source
+factors, the common neutron matrix element and the appropriate
+couplings. They can differ. The calculation requires both to be nonzero.
+A polynomial contact in relative momentum is supported at <span
+class="math inline">\(x=0\)</span> and drops out.</p>
+<p>Assume first the common squark mass of (2). Set <span
+class="math inline">\(W(x)=R(x)/U(x)\)</span> and use <span
+class="math inline">\(\Delta=\sum_{\mu=1}^4\partial_\mu^2\)</span>. Away
+from zero, <span class="math inline">\((\Delta-C)G_C=0\)</span> and
+cancellation of the two squark denominators gives <span
+class="math inline">\((\Delta-C)^2 W=(r_0/u_0)G_{H_g}\)</span>. For any
+nonnegative smooth test function <span class="math inline">\(w\)</span>
+supported in the annulus, not identically zero, write <span
+class="math inline">\(\langle w,F\rangle=\int d^4x\,w(x)F(x)\)</span>.
+Integration by parts gives</p>
+<p><span class="math display">\[
+\boxed{\begin{aligned}
+C&amp;=\frac{\langle\Delta w,U\rangle}{\langle w,U\rangle},\\
+H_g&amp;=\frac{\langle\Delta(\Delta-C)^2 w,W\rangle}
+             {\langle(\Delta-C)^2 w,W\rangle}.
+\end{aligned}}
+\tag{5b}
+\]</span></p>
+<p>The denominators are nonzero by positivity of the Euclidean scalar
+Green functions and the nonzero amplitudes. <strong>Only the known test
+function is differentiated.</strong> Different annuli and both
+chiralities must return the same masses at this order. The prediction
+<span class="math inline">\(8 H_g=9 C\)</span> is then a test of (2),
+independent of how the neutron and the two currents are normalized. One
+can instead use (2) to predict the second shape after measuring the
+first. In that case <span class="math inline">\(F_{C C
+H_g}=[G_{H_g}-G_C-(H_g-C)\partial_C G_C]/(H_g-C)^2\)</span>, with a
+regular coincident limit.</p>
+<h3 id="uniqueness-from-a-finite-number-of-separations">3.2. Uniqueness
+from a finite number of separations</h3>
+<p>There is a second, derivative-free interpretation of (5a).</p>
+<ul>
+<li><strong>Two distinct radii</strong> determine <span
+class="math inline">\(C\)</span> from the shape of <span
+class="math inline">\(U\)</span>. With <span
+class="math inline">\(A,B_d\)</span> known, including <span
+class="math inline">\(A=B_d=C\)</span>, the same two radii determine
+<span class="math inline">\(H_g\)</span> from <span
+class="math inline">\(W\)</span>.</li>
+<li><strong>Four distinct radii</strong> determine the unordered triple
+<span class="math inline">\(\{A,B_d,H_g\}\)</span> from <span
+class="math inline">\(W\)</span> even if none of its members is known.
+Multiplicities are included. A separate flavour tag is needed to decide
+which pole is the gluino.</li>
+</ul>
+<p>Here and below the claims are uniqueness conditional on the leading
+kernel and consistent data. They give no guarantee of accurate inversion
+of noisy data.</p>
+<p>For a proof let <span
+class="math inline">\(P(z)=\prod_{i=1}^{3}(z+p_i)\)</span> with all
+<span class="math inline">\(p_i&gt;0\)</span>. Write <span
+class="math inline">\(\mathcal L_P(t)\)</span> for the convolution on
+the positive half-line of the three exponentials <span
+class="math inline">\(\exp(-p_i t)\)</span>. Its Laplace transform is
+<span class="math inline">\(1/P\)</span>. Schwinger parameters give</p>
+<p><span class="math display">\[
+F_P(r_x)=\int_0^\infty \frac{dt}{(4\pi t)^2}
+       \mathcal L_P(t)\exp[-r_x^2/(4t)] .
+\]</span></p>
+<p>Suppose two candidates have proportional values at the measured
+radii. The proportionality factor can be taken real positive since <span
+class="math inline">\(F_P\)</span> is positive. The difference of their
+rescaled proper-time functions is an exponential polynomial in at most
+six functions of the form <span class="math inline">\(t^j e^{-p
+t}\)</span>, with consecutive powers starting at zero for each distinct
+mass. Repeated poles are allowed. A nonzero such combination has at most
+five zeros counting multiplicity. Indeed multiply by the exponential
+that removes one exponent and differentiate. This removes one basis
+function. Rolle’s theorem and induction give the assertion. Both
+proper-time densities start as <span
+class="math inline">\(t^2/2+O(t^3)\)</span>. The double zero at zero
+leaves at most <strong>three</strong> positive sign changes in the
+difference.</p>
+<p>After <span class="math inline">\(v=1/(4t)\)</span> the radial
+integral is a Laplace transform in <span
+class="math inline">\(r_x^2\)</span> with positive measure. If the
+transformed difference vanished at four radii, the density would be
+orthogonal to four distinct exponentials. With <span
+class="math inline">\(k\le3\)</span> sign changes, take a nonzero
+combination of <span class="math inline">\(k+1\)</span> of those
+exponentials vanishing at the <span class="math inline">\(k\)</span>
+changes. The same zero count forces precisely those simple zeros. Choose
+its sign to agree with the density on the first interval. Their integral
+is then strictly positive, a contradiction. Identical proper-time
+densities up to scale imply identical monic <span
+class="math inline">\(P\)</span> by Laplace transformation. This is the
+elementary exponential case of <a
+href="https://faculty.wharton.upenn.edu/wp-content/uploads/2012/04/Variation-diminishing-transformations.pdf">variation
+diminution</a>.</p>
+<p>If two masses are already known, the least common denominator of two
+candidates has degree at most four. The double zero leaves at most one
+positive sign change, so two radii suffice. For <span
+class="math inline">\(G_C\)</span> alone the proper-time difference has
+just two exponentials. Two radii again suffice. This proves both
+assertions including coincidence limits. For a common squark mass only
+the ratios within <span class="math inline">\(R\)</span> and within
+<span class="math inline">\(U\)</span> at the two radii are needed.</p>
+<h3 id="an-explicit-invariant-when-masses-coincide">3.3. An explicit
+invariant when masses coincide</h3>
+<p>For <span class="math inline">\(W=d F_P\)</span>, <span
+class="math inline">\(d\ne0\)</span>, let <span
+class="math inline">\(m_j=\langle\Delta^j w,W\rangle\)</span> and <span
+class="math inline">\(H_{ij}=m_{i+j}\)</span>, <span
+class="math inline">\(H_{ij}^+=m_{i+j+1}\)</span>, <span
+class="math inline">\(0\le i,j\le2\)</span>. Put <span
+class="math inline">\(g_p=\langle w,G_p\rangle\)</span>. Partial
+fractions give for distinct roots</p>
+<p><span class="math display">\[
+m_j=d\sum_i \frac{p_i^j g_{p_i}}{\prod_{k\ne i}(p_k-p_i)} .
+\]</span></p>
+<p>The <a href="https://doi.org/10.1016/j.sigpro.2009.11.012">Prony
+factorization</a> now gives a particularly simple determinant. The
+squared Vandermonde cancels all denominators, including one minus sign
+per pair,</p>
+<p><span class="math display">\[
+\det H=-d^3 g_A g_{B_d}g_{H_g},\qquad
+\frac{\det(\xi H-H^+)}{\det H}=
+   (\xi-A)(\xi-B_d)(\xi-H_g).
+\tag{5c}
+\]</span></p>
+<p>The identities continue to multiple roots by continuity of the
+integrals away from the contact. In particular the determinant remains
+nonzero. Even at an exact degeneracy one can recover the product <span
+class="math inline">\(A B_d H_g=\det H^+/\det H\)</span>. The error on
+individual roots can still be large near that degeneracy.</p>
+<p>A flavour check removes the permutation ambiguity. Changing the
+flavour removed by <span class="math inline">\(J\)</span> tags its
+scalar mass in <span class="math inline">\(U\)</span>. For example,
+replacing <span class="math inline">\(s\)</span> by <span
+class="math inline">\(d\)</span> gives <span
+class="math inline">\(udd\)</span>, whereas replacing <span
+class="math inline">\(d\)</span> by <span
+class="math inline">\(s\)</span> in the same determinant gives <span
+class="math inline">\(uss\)</span>. Replacing <span
+class="math inline">\(u\)</span> by <span
+class="math inline">\(d\)</span> gives <span
+class="math inline">\(dds\)</span> with a charged external probe. These
+are separate correlators, each with its own baryon sink and its own
+overlap. Alternatively, if three independent pair channels are
+available, their polynomials <span
+class="math inline">\(P_{ij}(\xi)=(\xi-H_g)(\xi-p_i)(\xi-p_j)\)</span>
+have a product around a triangle with just one root of odd multiplicity,
+<span class="math inline">\(H_g\)</span>. A single channel with three
+unknown masses has no such tag.</p>
+<p><strong>Domain of the inversion.</strong> Localize at distinct points
+first. Higher derivatives of contact terms and intentional redefinitions
+of products at coincidence then contribute nothing. A finite source
+redefinition that mixes propagating operators must still be measured. At
+weak coupling use the same local operator definitions for all radii.
+With <span class="math inline">\(M\gg T\)</span> the extra adjoint
+exchange is suppressed, and averaging <span
+class="math inline">\(x\)</span> and <span
+class="math inline">\(-x\)</span> removes the odd soft-momentum terms of
+the leading propagator expansion. Gluon corrections, left–right mixing,
+breaking of squark universality and strong-coupling thresholds can alter
+the shapes. The right-handed row admits additional hard momentum tensors
+beyond the leading mass-propagator graph. An independent coefficient of
+a nonlocal interaction cannot be eliminated by this argument. Failure of
+the shape or of the annulus independence tests the specified weak
+realization. The protected map fixes the operators with which to make
+the test. It gives no protection to the radial functions themselves.</p>
+<h2 id="which-current-measures-which-change-of-mass">4. Which current
+measures which change of mass?</h2>
+<p>First treat the breaking parameters as external. A local chiral
+coupling for the dimension-two Coulomb multiplet <span
+class="math inline">\(\mathscr U\)</span> has the form</p>
+<p><span class="math display">\[
+\mathcal T=\tau+\theta_L^2 M+\theta_B^2\theta_L^2\rho .
+\]</span></p>
+<p>Absorb the common source normalization into the definition of <span
+class="math inline">\(\mathscr U\)</span>. Write <span
+class="math inline">\(u\)</span> for its bottom and <span
+class="math inline">\(F_B\)</span> for its <span
+class="math inline">\(\theta_B^2\)</span> component. In the action the
+deformation selects <span class="math inline">\(M F_B+\rho
+u+\mathrm{h.c.}\)</span> with the sign convention fixed by the Euclidean
+action derivative. The explicit breakings contain, up to common phases
+and current improvements,</p>
+<p><span class="math display">\[
+b_B=\rho Q_B u,\qquad
+b_L=M Q_L F_B+\rho Q_L u .
+\]</span></p>
+<p>Chirality annihilates <span class="math inline">\(u\)</span> under
+either barred charge. <span class="math inline">\(\bar Q_L\)</span> also
+annihilates <span class="math inline">\(F_B\)</span> by the mixed
+algebra. Thus a second variation returns a gradient of <span
+class="math inline">\(\rho u\)</span> in the first case and of <span
+class="math inline">\(M F_B+\rho u\)</span> in the second.</p>
+<p>This is a statement about <strong>normalized local Ward
+insertions</strong>. At fixed breaking one cannot act as if a conserved
+charge existed. The <a
+href="https://github.com/arivero/dualsm/blob/master/papers/neutron-supercharges/neutron-current-descent.md">source-functional
+calculation</a> specifies the measured difference. Integrate the barred
+breaking insertion minus the divergence of its current against a profile
+equal to one on the support of the inner insertion and zero at the
+neutron sources. Include the contact from varying the background sources
+of that inner insertion. Use one renormalized generating functional for
+both variations. Dropping this contact after eliminating auxiliaries can
+lose a term proportional to <span
+class="math inline">\(|M|^2\lambda\bar\lambda\)</span>. A crossed check
+in the same prescription is the vanishing of the <span
+class="math inline">\(\bar L,B\)</span> descent because <span
+class="math inline">\(\theta_L\theta_L^2=0\)</span>.</p>
+<p><strong>Renormalization condition.</strong> The current
+interpretation requires that one background-source functional implement
+both localized Ward identities, including their coincident products,
+with no residual operator-valued anomaly. Keep the auxiliary fields
+until both variations have been taken, or include their local second
+derivatives once. A source-only local polynomial drops out of a
+connected neutron matrix element. An operator-valued contact need not.
+<a href="https://arxiv.org/pdf/hep-th/0211085#page=5">Kraus, after Eq.
+(26) and Eq. (43)</a> finds cancellation of the familiar local
+gauge-coupling anomaly candidate in <span class="math inline">\(\mathcal
+N=2\)</span> Yang–Mills. <a
+href="https://arxiv.org/pdf/1509.08055#page=8">Harmonic-superspace
+regularization with matter</a> offers a perturbative starting point.
+Neither result by itself establishes this condition for every composite
+insertion in the deformed theory. In its absence (6) remains a
+definition of source derivatives, and their extraction from the two
+currents is conditional. A check is to compare the completed contact
+slope with the derivative of the long-time exponential in the same
+model, separately for both sources.</p>
+<p>Divide the gradient by momentum transfer <strong>before</strong> the
+forward limit. Equivalently take a mass derivative from the term linear
+in Euclidean time in a differentiated neutron correlator <a
+href="https://arxiv.org/pdf/1612.06963#page=3">as in Bouchard et al.,
+§II</a>. End-point contacts can affect its residue. For a
+relativistically normalized neutron and connected scalar insertion <span
+class="math inline">\(O_p=\partial_{\ln p}\mathcal L_E\)</span> the
+scalar matrix element is <span class="math inline">\(2m_n\,\partial_{\ln
+p}m_n\)</span>. With real radial variations of the two sources and the
+common current normalization define</p>
+<p><span class="math display">\[
+\boxed{\Sigma_B=\left.\partial_{\ln|s|}m_n\right|_M,\qquad
+\Sigma_L=\left.\partial_{\ln M}m_n\right|_s .}
+\tag{6}
+\]</span></p>
+<p>The second derivative includes the change of <span
+class="math inline">\(\rho=Ms\)</span>. In both derivatives hold the
+marginal coupling and all six supersymmetric quark masses fixed. Under a
+local holomorphic change <span
+class="math inline">\(\tau&#39;=g(\tau)\)</span> the nilpotent part of
+<span class="math inline">\(\mathcal T\)</span> squares to zero. Both
+<span class="math inline">\(M\)</span> and <span
+class="math inline">\(\rho\)</span> acquire <span
+class="math inline">\(g&#39;(\tau)\)</span>, the chiral response has the
+inverse Jacobian, and <span class="math inline">\(s\)</span> is
+invariant. Products of sources still need the same contact prescription.
+This is the Coulomb-operator part of the duality connection. It does not
+evaluate a strong-coupling amplitude in the second frame.</p>
+<p>For the continuum model with no other input scales, dimensional
+homogeneity yields</p>
+<p><span class="math display">\[
+\Sigma_B+\Sigma_L+\sum_{i=1}^{6}\partial_{\ln m_i}m_n=m_n .
+\tag{7}
+\]</span></p>
+<p>All terms refer to the same theory and vacuum. The dimensionless
+strength and mass ratios of the strong interaction remain necessary
+nonperturbative information. Additional explicit masses require
+additional terms in (7).</p>
+<h2 id="what-sets-the-neutron-mass">5. What sets the neutron mass?</h2>
+<p>The heavy thresholds in (2) give a physical source of scale
+dependence. With <span
+class="math inline">\(d(8\pi^2/g^2)/d\ln\mu=b\)</span> the successive
+coefficients are <span class="math inline">\(0,3,7\)</span>. The adjoint
+chiral multiplet contributes a jump of 3, the Majorana gluino 2 and
+twelve complex squarks a further <span
+class="math inline">\(12/6=2\)</span>. The geometric mean with those
+weights gives</p>
+<p><span class="math display">\[
+T^4=|M_3|^2\prod_{j=1}^{12} m_{\tilde q_j}^{1/6},
+\qquad T=72^{1/4}a(T)|s|\,[1+O(a)] .
+\]</span></p>
+<p>Writing <span class="math inline">\(\Lambda_6\)</span> for the
+ordinary six-flavour QCD parameter and <span
+class="math inline">\(g_*\)</span> for the coupling on the conformal
+side, one-loop matching gives</p>
+<p><span class="math display">\[
+\Lambda_6^7 \simeq K\,e^{-8\pi^2/g_*^2} M^3 T^4 .
+\tag{8}
+\]</span></p>
+<p><span class="math inline">\(K\)</span> depends on the scale
+convention. Running and finite matching are required beyond the leading
+logarithm. Below the top, bottom and charm thresholds the analogous
+leading expression is <span
+class="math inline">\(\Lambda_3^9\simeq\Lambda_6^7(m_t m_b
+m_c)^{2/3}\)</span> with quark masses matched at their thresholds. The
+occurrence of a QCD scale follows from dimensional transmutation. Its
+conversion to the neutron pole is the dimensionless function <span
+class="math inline">\(m_n/\Lambda_6\)</span> of the six invariant quark
+mass ratios.</p>
+<p>The separated responses provide the missing mass input in (8). For
+the common spectrum <span class="math inline">\(T^4=C H_g\)</span>.
+Eliminating both thresholds with (5b) gives</p>
+<p><span class="math display">\[
+\boxed{\frac{\Lambda_6^7}{K e^{-8\pi^2/g_*^2} M^3}
+\simeq
+\frac{\langle\Delta w,U\rangle}{\langle w,U\rangle}
+\frac{\langle\Delta(\Delta-C)^2w,W\rangle}
+      {\langle(\Delta-C)^2w,W\rangle}.}
+\tag{8a}
+\]</span></p>
+<p>The first ratio on the right supplies the <span
+class="math inline">\(C\)</span> in the second. All pole strengths have
+cancelled. In particular one may take ratios of large-time neutron
+correlators at fixed sink time without entering a numerical value for
+<span class="math inline">\(m_n\)</span>. The first ratio alone predicts
+the right side to be <span class="math inline">\(9 C^2/8\)</span> under
+(2). For tag-resolved nondegenerate masses the product is <span
+class="math inline">\(H_g(\prod_{j=1}^{12} m_{\tilde
+q_j}^2)^{1/12}\)</span>. At fixed <span
+class="math inline">\(M\)</span>, <span
+class="math inline">\(g_*\)</span> and invariant quark masses, two
+different soft settings remove the common convention-dependent factor
+<span class="math inline">\(K\)</span>. In the chiral limit of the
+six-flavour theory with confinement the ratio of neutron-like masses
+would then be <span class="math inline">\((C&#39; H&#39;_g/(C
+H_g))^{1/7}\)</span> at this order. The physical case instead requires
+the quark mass response below.</p>
+<p>Let <span class="math inline">\(C_6=1-\sum_i \sigma_{in}/m_n\)</span>
+in six-flavour QCD, with <span
+class="math inline">\(\sigma_{in}=\widehat m_i\,\partial
+m_n/\partial\widehat m_i\)</span> at fixed <span
+class="math inline">\(\Lambda_6\)</span>. The neutron mass is for strong
+interactions with the chosen quark masses. The leading matched
+derivatives of the scale are <span
+class="math inline">\(4/7,3/7\)</span>. Logarithmic changes of invariant
+quark masses first enter at the next order. The result is</p>
+<p><span class="math display">\[
+\boxed{S_B=\frac{\Sigma_B}{m_n}=\frac47 C_6+O(a),\qquad
+        S_L=\frac{\Sigma_L}{m_n}=\frac37 C_6+O(a).}
+\tag{9}
+\]</span></p>
+<p>This ratio concerns responses to two independently defined source
+variations. Neither is the fraction of a neutron composed of any one
+particle. The <a
+href="https://github.com/arivero/dualsm/blob/master/papers/neutron-supercharges/neutron-threshold-response.md">running
+and mass-threshold calculation</a> gives in the stated minimal matching
+prescription</p>
+<p><span class="math display">\[
+S_B=\left(\frac47+\frac8{49}a\right)C_6
+     -\frac{40}{21}a(1-C_6)+O(a^2),\qquad S_L=C_6-S_B ,
+\]</span></p>
+<p>up to power corrections, with six active flavours. Eliminating the
+sigma terms gives a quantitative check,</p>
+<p><span class="math display">\[
+S_B-\left(\frac47+\frac{304}{147}a\right)(S_B+S_L)
+       =-\frac{40}{21}a+O(a^2).
+\tag{10}
+\]</span></p>
+<p>The coefficients use <span
+class="math inline">\((b,b_1)=(3,-14)\)</span> above and <span
+class="math inline">\((7,26)\)</span> below <span
+class="math inline">\(T\)</span> in <span class="math inline">\(d
+a/d\ln\mu=-2b a^2-2b_1 a^3\)</span>. At a freely varied threshold the
+scale derivative is <span class="math inline">\(1-\beta_{\rm
+high}/\beta_{\rm low}\)</span>. Multiplying by <span
+class="math inline">\(d\ln T/d\ln|s|=1-6a+O(a^2)\)</span> gives <span
+class="math inline">\(4/7+8a/49\)</span>. The invariant-mass derivative
+is <span class="math inline">\(-16a/3+8a(3/7)=-40a/21\)</span>. A
+threshold interaction that changes the trajectories of the quark masses
+must be included in this second derivative.</p>
+<p>The <a
+href="https://github.com/arivero/dualsm/blob/master/papers/THRESHOLD-RESPONSE.md">earlier
+threshold analysis</a> already relates a scale change to the nucleon
+sigma terms. Here the two changes follow from the same adjoint coupling
+and its auxiliary. Removing this restriction illustrates the model
+dependence. If one adds a squark mass independent of <span
+class="math inline">\(s\)</span> that dominates every squark threshold
+while keeping the gluino proportional to <span
+class="math inline">\(s\)</span>, the soft jump that moves is only 2. At
+fixed extra mass the leading ratio of responses becomes <span
+class="math inline">\(2:3\)</span>. In the original model one calibrated
+threshold ratio, (2), and the independent response (5) accompany
+(9).</p>
+<h3 id="calibration-and-the-existing-qcd-evidence">Calibration and the
+existing QCD evidence</h3>
+<p>The <a
+href="https://github.com/arivero/dualsm/blob/master/papers/neutron-supercharges/neutron-linked-soft-source.md">non-singlet
+Adler prescription</a> can calibrate <span
+class="math inline">\(m_{\tilde q}\)</span> from a colour-singlet vector
+response with perturbative light subtraction. The marginal coupling must
+be calibrated independently, or a low-energy strong observable must set
+the scale. In a reference theory at <span
+class="math inline">\(s=0\)</span>, a BPS wall offers <a
+href="https://github.com/arivero/dualsm/blob/master/papers/neutron-supercharges/neutron-threshold-response.md">a
+different calibration</a> conditional on wall saturation and conversion
+from the holomorphic scheme. The absolute coefficient of (8) cannot be
+set by equating a pole mass to a holomorphic scale.</p>
+<p>There is an external check of the QCD part of this construction. In
+isospin-symmetric QCD, <a
+href="https://arxiv.org/pdf/0906.3599#page=7">Dürr et al., Table 1</a>
+obtained <span class="math inline">\(m_N=936(25)(22)\)</span> MeV using
+the <span class="math inline">\(\Xi\)</span> scale, or <span
+class="math inline">\(953(29)(19)\)</span> MeV using <span
+class="math inline">\(\Omega\)</span>, with pion and kaon mass ratios
+and no nucleon calibration. <a
+href="https://arxiv.org/pdf/1706.03821#page=4">ALPHA, Eq. (17)</a>
+independently obtained <span
+class="math inline">\(\Lambda_{\overline{\rm MS}}^{(3)}=341(12)\)</span>
+MeV from pion and kaon inputs. Their central ratios are <span
+class="math inline">\(2.745\)</span> and <span
+class="math inline">\(2.795\)</span>. They involve different lattice
+calibrations and share the same underlying low-energy theory. For the
+individual neutron the <a
+href="https://arxiv.org/pdf/1406.4088#page=11">BMW isospin
+calculation</a> finds a <span
+class="math inline">\(2.52(17)(24)\)</span> MeV strong neutron–proton
+difference in its separation convention, with a <span
+class="math inline">\(-1.00(07)(14)\)</span> MeV electromagnetic
+correction. Equation (1) omits electromagnetism. These numbers establish
+the magnitude of the low-energy conversion, with the uncertainties of
+the cited calculations. They cannot select the ultraviolet
+completion.</p>
+<p>For illustration the <a
+href="https://arxiv.org/pdf/2007.03319#page=7">BMW sigma fractions</a>
+give <span class="math inline">\(C_6^n\simeq0.690\)</span> including the
+heavy-quark expansion. This analysis uses a nucleon mass scale and
+serves only as a response input. At <span
+class="math inline">\(a=0.007\)</span> the truncated slopes are
+approximately <span class="math inline">\(0.391\)</span> and <span
+class="math inline">\(0.299\)</span>. Neither current insertion has been
+measured by that lattice calculation. The leading sensitivity of the
+neutron mass at fixed <span class="math inline">\(M\)</span> could also
+be written <span class="math inline">\(d\ln m_n/d\ln|s|\simeq
+(4/9)C_3\)</span> after leading heavy-quark decoupling. Using both <span
+class="math inline">\(C_3\)</span> and the six-flavour heavy sigma
+fractions in this last formula would count the heavy thresholds
+twice.</p>
+<h2 id="a-dynamical-goldstino-and-an-independent-scalar-test">6. A
+dynamical Goldstino and an independent scalar test</h2>
+<p>There is a dynamical realization of the same colour-sector
+parameters. In a reference parent add free singlet hypermultiplets,
+including spectators as needed to complete the pairs. Turn on the
+following <span class="math inline">\(Q_B\)</span> superpotential in
+place of the external adjoint coefficient, keeping the quark and gauge
+terms of (1),</p>
+<p><span class="math display">\[
+W_X=fX+\frac{\lambda}{2}X A^2+m A B_0+(M_0+yX)\operatorname{tr}\Phi^2 .
+\]</span></p>
+<p>Here <span class="math inline">\(B_0\)</span> is a singlet and <span
+class="math inline">\(y\)</span> is real with the orientation of the
+probe fixed. In this realization <span
+class="math inline">\(Q_L\)</span> is explicitly broken. <span
+class="math inline">\(Q_B\)</span> is an exact symmetry of the action
+and is spontaneously broken on a local branch. It yields a massless
+Goldstino in rigid supersymmetry in the long-lived vacuum approximation.
+In comparing with (1), <span class="math inline">\(M=M_0+y\langle
+X\rangle\)</span>, <span class="math inline">\(\rho=y F_X\)</span>, and
+<span class="math inline">\(\mathcal F\simeq |F_X|\)</span>. The total
+<span class="math inline">\(Q_B\)</span> current is conserved. Its
+colour-sector breaking insertion measures exchange with the hidden
+sector. Using a nonzero divergence of the full conserved current to
+infer (6) would be incorrect.</p>
+<p>The <a
+href="https://github.com/arivero/dualsm/blob/master/papers/neutron-supercharges/neutron-linked-soft-source.md">stabilization
+calculation</a> uses the <a
+href="https://arxiv.org/pdf/hep-th/0602239#page=35">O’Raifeartaigh
+curvature in ISS, Eq. (A.11)</a>. In the small-splitting regime <span
+class="math inline">\(m^2=\kappa\lambda |f|\)</span> with <span
+class="math inline">\(\kappa\gg1\)</span>, <span
+class="math inline">\(m_x^2=\lambda^4|f|^2/(48\pi^2 m^2)\)</span> at
+leading order. One scaling takes <span
+class="math inline">\(y\to0\)</span>, <span
+class="math inline">\(\lambda=\lambda_0 y^{1/2}\)</span> at fixed <span
+class="math inline">\(|yf|=M|s|\)</span>. It makes <span
+class="math inline">\(x=\sqrt2\,{\rm Re}(X-\langle X\rangle)\)</span>
+light while suppressing the change of <span
+class="math inline">\(M\)</span> induced by the adjoint tadpole. The
+branch is metastable. There is a remote supersymmetric solution. This
+limit assumes a domain of validity for the singlet theory up to its
+increasing heavy mass.</p>
+<p>Take the mass function affine in the canonically normalized local
+coordinate and the variation of <span class="math inline">\(F_X\)</span>
+negligible to first order. The latter follows at leading two-derivative
+order from stationarity of <span
+class="math inline">\(|f|^2/Z_X\)</span> for a constant superpotential
+derivative. At fixed auxiliary <span class="math inline">\(F_X\)</span>,
+increasing <span class="math inline">\(M\)</span> decreases <span
+class="math inline">\(|s|\)</span>. For <span
+class="math inline">\(\mathcal L_{\rm int}=-g_{xnn}x\bar n n\)</span>
+the zero-transfer derivative is therefore</p>
+<p><span class="math display">\[
+\boxed{g_{xnn}=\frac{y}{\sqrt2 M}(\Sigma_L-\Sigma_B)
+   \simeq -\frac{y\,m_n}{7\sqrt2 M} C_6.}
+\tag{11}
+\]</span></p>
+<p>The sign relative to the variation of the adjoint mass matters.
+Keeping only the adjoint threshold in (8) gives the opposite sign. The
+gluino and squark thresholds move in the other direction and have a
+larger total beta-function jump. This reasoning uses the scalar
+threshold logic of <a
+href="https://inspirehep.net/literature/129398">Shifman, Vainshtein and
+Zakharov</a> and <a
+href="https://arxiv.org/pdf/hep-ph/9706540#page=3">Giudice and
+Rattazzi</a>. A direct coupling of <span
+class="math inline">\(X\)</span> to quark masses, non-affine messenger
+mass, or hidden-field relaxation can change (11). In particular <span
+class="math inline">\(M&#39;&#39;(X)\)</span> contributes <span
+class="math inline">\(S_B\,{\rm Re}[M M&#39;&#39;/(M&#39;)^2]\)</span>
+to the response normalized by <span class="math inline">\(m_n
+M&#39;/(\sqrt2 M)\)</span> on a real aligned branch.</p>
+<p>For a single aligned light scalar and Goldstino, the <a
+href="https://arxiv.org/pdf/1512.05330#page=13">two-Goldstino partial
+width</a> is <span
+class="math inline">\(\Gamma_{GG}=m_x^5/(32\pi\mathcal F^2)\)</span>.
+This is independent of the neutron measurement. Eliminating <span
+class="math inline">\(\mathcal F\)</span> gives another test of the same
+mechanism,</p>
+<p><span class="math display">\[
+\boxed{\frac{m_x^5|g_{xnn}|^2}{16\pi\Gamma_{GG}|s|^2m_n^2}
+       =(S_L-S_B)^2
+       =\frac{C_6^2}{49}+O(a).}
+\tag{12}
+\]</span></p>
+<p>Use a partial width and an independent determination of <span
+class="math inline">\(s\)</span> through the heavy spectrum and
+coupling. Treat the neutron coefficient as the static scalar form
+factor. For a finite-momentum determination, extrapolation to zero and
+scalar mixing must be controlled. The small-<span
+class="math inline">\(y\)</span> limit keeps the ratio finite while each
+individual coupling becomes small. In this hierarchy <span
+class="math inline">\(\sqrt{\mathcal F}\)</span> is much larger than the
+neutron mass. The construction permits a dynamical connection without
+predicting equality of those scales.</p>
+<h3 id="a-comparison-that-cancels-the-strength-of-the-scalar-source">A
+comparison that cancels the strength of the scalar source</h3>
+<p>Use the signed logarithmic response of the calibrated nonsinglet
+Adler scale <span class="math inline">\(Q_D\)</span> to a constant <span
+class="math inline">\(x\)</span>. To leading order in light masses over
+<span class="math inline">\(T\)</span>, <span
+class="math inline">\(Q_D\)</span> is proportional to the squark mass.
+Its derivatives along <span class="math inline">\(s\)</span> and <span
+class="math inline">\(M\)</span> are <span
+class="math inline">\(1-6a\)</span> and <span
+class="math inline">\(6a\)</span>, respectively, to first order in <span
+class="math inline">\(a\)</span>. Hence</p>
+<p><span class="math display">\[
+\frac{g_{xnn}/m_n}{\partial_x\ln Q_D}
+= \frac{2S_B-C_6}{1-12a}+O(a^2)
+= \frac{C_6}{7}+
+a\left[\frac{100}{49}C_6-\frac{80}{21}(1-C_6)\right]+O(a^2).
+\tag{13}
+\]</span></p>
+<p>The sign is independent of the convention for the orientation of
+<span class="math inline">\(x\)</span>. The leading result is one
+quarter of <span class="math inline">\((\partial_{\ln|s|}\ln
+m_n)/(\partial_{\ln|s|}\ln Q_D)\)</span> at fixed <span
+class="math inline">\(M\)</span>. The distinction is physical. An
+auxiliary variation at fixed messenger mass and a scalar displacement at
+fixed auxiliary produce different signs of motion of the messenger and
+soft thresholds. This comparison assumes the same subtracted vector
+observable, no direct scalar coupling to it, and an affine mass
+function. It uses no value of <span class="math inline">\(F_X\)</span>
+or <span class="math inline">\(y\)</span> in the ratio.</p>
+<h2 id="the-pion-and-the-lepton">7. The pion and the lepton</h2>
+<p>The same parent supports a complementary source <span
+class="math inline">\(S_{i3}=q_i^\dagger q^d\)</span>. For the charged
+row use <span class="math inline">\(i=u\)</span>. <span
+class="math inline">\(Q_L\)</span> and <span class="math inline">\(\bar
+Q_B\)</span> turn the conjugate scalar into <span
+class="math inline">\(\widetilde\psi_i\)</span> and <span
+class="math inline">\(\bar\psi_i\)</span>. To measure a lepton response
+add a free vectorlike probe hypermultiplet of mass <span
+class="math inline">\(m_\ell\)</span> and take a derivative at zero of
+the portal <span class="math inline">\(\eta\,\mathcal L\,\widetilde Q_d
+Q^u\)</span>. Choose the probe charges to make the interaction neutral.
+The colour vacuum and neutron calibration are unchanged at <span
+class="math inline">\(\eta=0\)</span>.</p>
+<p>For <span class="math inline">\(m_\ell\ne m_\pi\)</span> the <a
+href="https://github.com/arivero/dualsm/blob/master/papers/neutron-supercharges/neutron-two-current-matching.md">spin-<span
+class="math inline">\(3/2\)</span> projected three-point calculation</a>
+gives the two leading transverse coefficients in its normalization,</p>
+<p><span class="math display">\[
+|\partial_{\eta^*}D_L|_0=|\partial_{\eta^*}D_B|_0
+=\frac{2\sqrt2\,P_\pi}{|m_\ell^2-m_\pi^2|},\qquad
+P_\pi=\frac{f_\pi^{\rm ch}m_\pi^2}{2(m_u+m_d)} .
+\]</span></p>
+<p>The equality is for a response to an added vectorlike probe. The weak
+current in the Standard Model is chiral. Both the portal and its
+normalization need a separate physical origin to interpret this as an
+observed pion decay. This distinction also prevents confusing a lepton
+charge with an active-neutrino Goldstino. <a
+href="https://doi.org/10.1103/PhysRevLett.35.827">De Wit and Freedman’s
+beta endpoint test</a> applies if the ordinary neutrino is the Goldstone
+fermion of the symmetry of the weak interactions.</p>
+<h2
+id="measuring-a-contribution-to-the-neutron-mass-with-the-two-descendant-sources">8.
+Measuring a contribution to the neutron mass with the two descendant
+sources</h2>
+<p>There is a separate test entirely in low-energy QCD. First take the
+decoupling limit of the heavy fields with the light physics fixed and
+remove the lepton portal. Use continuum, isospin-symmetric QCD without
+photons, with fixed strange and heavier masses. The two sources in (4)
+have a common left-handed scalar diquark, a singlet of <span
+class="math inline">\(SU(2)_L\)</span>. The third quark transforms under
+<span class="math inline">\(SU(2)_L\)</span> or <span
+class="math inline">\(SU(2)_R\)</span>. A left chiral centre
+transformation changes the sign of their mixed propagator. If this
+symmetry were unbroken in the massless theory, the mixed spectral weight
+would vanish. A single isolated massive neutron with both overlaps could
+not saturate a pole in that case. Degenerate states with cancelling
+residues could evade the argument.</p>
+<p>In the Goldstone phase take zero total three-momentum and write <span
+class="math inline">\(C_{YZ}(t)\)</span> for the spin half-trace of the
+two Weyl rows with a Hermitian conjugate at the source. Identify the two
+spin bases by the rest-frame rotation group. Retain the same smearings
+at all times and assume local or chirally matched sources with nonzero
+neutron overlaps. Define</p>
+<p><span class="math display">\[
+\Pi(t)=C_{LL}(t)C_{RR}(t)|C_{LR}(t)|^2 .
+\]</span></p>
+<p>Write the nucleon mass near the two-flavour chiral limit as <span
+class="math inline">\(m_N=m_0+c_2 m_\pi^2+c_3 m_\pi^3+O(m_\pi^4\ln
+m_\pi)\)</span>. The following relation extracts <span
+class="math inline">\(c_3\)</span> from the three correlators at three
+times. It cancels the pole mass, both source norms and their relative
+phase.</p>
+<p>Let <span class="math inline">\(F_0\)</span> be the chiral-limit
+decay constant in the convention with physical <span
+class="math inline">\(F_\pi\)</span> near 92 MeV, and <span
+class="math inline">\(g_0\)</span> the chiral-limit axial coupling. A
+soft pion couples through a direct source term with opposite signs in
+the two chiralities and through an axial nucleon diagram with the same
+sign. At leading order these amplitudes are proportional to <span
+class="math inline">\(h_Y\,\mathbf1\)</span> and <span
+class="math inline">\(g_0\boldsymbol\sigma\cdot\mathbf
+k/\omega\)</span>, respectively, with <span
+class="math inline">\(h_L=-h_R=1\)</span> up to the pion phase and <span
+class="math inline">\(\omega^2=\mathbf k^2+m_\pi^2\)</span>. Spin
+averaging eliminates their interference. The isospin sum is <span
+class="math inline">\(\sum_a T^aT^a=3/4\)</span>, with the physical
+channels <span class="math inline">\(n\pi^0\)</span> and <span
+class="math inline">\(p\pi^-\)</span>. Multiplication by <span
+class="math inline">\(d^3k/[(2\pi)^3 2\omega]\)</span> gives the
+pole-normalized continuum per unit pion energy,</p>
+<p><span class="math display">\[
+\frac{3}{16\pi^2 F_0^2}\sqrt{\omega^2-m_\pi^2}
+\left[h_Y h_Z+g_0^2(1-m_\pi^2/\omega^2)\right].
+\]</span></p>
+<p>Recoil is of higher order in the simultaneous soft limit. The parity
+weights are those of <a
+href="https://arxiv.org/pdf/1503.03649#page=12">Bär, Eqs.
+(3.18)–(3.23)</a>. The positive-parity infinite-volume density is also
+given by <a href="https://arxiv.org/pdf/1503.06329#page=6">Tiburzi, Eqs.
+(10)–(12)</a> with <span class="math inline">\(f=\sqrt2 F_0\)</span>.
+Here we combine the two chiral rows to cancel the unknown pole factors.
+The <a
+href="https://github.com/arivero/dualsm/blob/master/papers/neutron-supercharges/neutron-cofactor-matching.md">cofactor
+calculation</a> develops independent tests with individual channels.</p>
+<p>Take infinite volume first, then <span
+class="math inline">\(m_\pi\to0\)</span>, <span
+class="math inline">\(t\to\infty\)</span> at fixed <span
+class="math inline">\(z=m_\pi t&gt;0\)</span>. At each mass use the same
+correlators at <span class="math inline">\(t\)</span> and <span
+class="math inline">\((1\pm\kappa)t\)</span> for fixed <span
+class="math inline">\(0&lt;\kappa&lt;1\)</span>. Set</p>
+<p><span class="math display">\[
+\begin{aligned}
+J(z,\kappa)&amp;=2\int_z^\infty du\,e^{-u}
+        \frac{(u^2-z^2)^{3/2}}{u^2}[\cosh(\kappa u)-1],\\
+D_\kappa(t)&amp;=\ln\frac{\Pi((1-\kappa)t)\Pi((1+\kappa)t)}{\Pi(t)^2}.
+\end{aligned}
+\]</span></p>
+<p>In <span class="math inline">\(\ln\Pi\)</span> the constant and the
+term linear in <span class="math inline">\(t\)</span> disappear upon
+differencing. The continuum is <span
+class="math inline">\(O(t^{-2})\)</span> relative to the pole. Its two
+direct terms from the diagonal blocks cancel the two with opposite sign
+from the mixed block. Four copies of the axial weight remain. Higher
+soft multiplicities, quadratic terms in the log and finite-range source
+corrections vanish after multiplication by <span
+class="math inline">\(t^2\)</span> in this limit, assuming the usual
+chiral power counting and no other zero-gap degrees of freedom. Thus</p>
+<p><span class="math display">\[
+\lim\frac{t^2 D_\kappa(t)}{4J(z,\kappa)}
+       =\frac{3g_0^2}{16\pi^2 F_0^2}.
+\]</span></p>
+<p>The leading nonanalytic mass term is independently known from the
+pion self-energy <a
+href="https://arxiv.org/pdf/hep-lat/0309020#page=4">Procura, Hemmert and
+Weise, Eqs. (8)–(9)</a>. Combining the two results eliminates both
+low-energy constants,</p>
+<p><span class="math display">\[
+\boxed{c_3=-\frac{3g_0^2}{32\pi F_0^2}
+       =-\frac{\pi}{8}\lim\frac{t^2 D_\kappa(t)}{J(z,\kappa)} .}
+\tag{14}
+\]</span></p>
+<p>For an independent determination of <span
+class="math inline">\(F_0\)</span>, the combination <span
+class="math inline">\(\ln(C_{LL}C_{RR}/|C_{LR}|^2)\)</span> at <span
+class="math inline">\(t\)</span> removes the axial term. Its limit after
+multiplication by <span class="math inline">\(t^2\)</span> is <span
+class="math inline">\(3z K_1(z)/(4\pi^2 F_0^2)\)</span>, where <span
+class="math inline">\(K_1\)</span> is a modified Bessel function. At
+<span class="math inline">\(z\to0\)</span>, <span
+class="math inline">\(J(0,\kappa)=(1-\kappa)^{-2}+(1+\kappa)^{-2}-2\)</span>.
+Taking time to infinity at a fixed positive pion mass instead suppresses
+the signal exponentially. Finite-volume data require the continuum phase
+space or its finite-volume replacement, large <span
+class="math inline">\(m_\pi L\)</span>, control of backward propagation
+and a simultaneous chiral extrapolation.</p>
+<p>Equation (14) is a corollary of leading chiral theory for these two
+matched sources. Its test would compare a measured time dependence to a
+quark-mass dependence. It isolates the first nonanalytic contribution to
+the mass and leaves <span class="math inline">\(m_0\)</span>
+undetermined. Other sources with the same chiral transformations obey it
+too. It tests the proposed infrared matching and alone cannot identify a
+supersymmetric ultraviolet theory.</p>
+<h3 id="an-independent-check-with-published-lattice-masses">An
+independent check with published lattice masses</h3>
+<p>The same <span class="math inline">\(c_3\)</span> enters a volume
+effect. In a periodic spatial box of side <span
+class="math inline">\(L\)</span>, Poisson summation of the static pion
+self-energy uses <span
+class="math inline">\(k^2/(k^2+m_\pi^2)=1-m_\pi^2/(k^2+m_\pi^2)\)</span>.
+Only the second term contributes at nonzero winding. At leading order
+with the delta resonance kept gapped this gives the nucleon–pion
+contribution in <a
+href="https://arxiv.org/pdf/hep-lat/0403015#page=5">Beane, Eqs.
+(15)–(16)</a>,</p>
+<p><span class="math display">\[
+\delta m_N(L)=-c_3 m_\pi^3
+\sum_{\mathbf n\in\mathbb Z^3\setminus\{0\}}
+\frac{\exp(-m_\pi L|\mathbf n|)}{m_\pi L|\mathbf n|}.
+\tag{15}
+\]</span></p>
+<p>We compare the two unreweighted PACS volumes at identical bare
+parameters, using the large-volume pion mass as an approximation to its
+infinite-volume value. <a
+href="https://arxiv.org/pdf/1807.06237#page=4">PACS, meson Table I</a>
+gives <span class="math inline">\(am_\pi=0.058431(275)\)</span> there.
+Here <span class="math inline">\(a\)</span> means lattice spacing. <a
+href="https://arxiv.org/pdf/1907.10846#page=5">PACS, baryon Table III
+and Eq. (19)</a> gives <span
+class="math inline">\(a^{-1}=2316.2(4.4)\)</span> MeV and nucleon masses
+<span class="math inline">\(0.4094(21),0.4109(14)\)</span> in lattice
+units at spatial sizes <span class="math inline">\(64a,128a\)</span>.
+The reweighted result changes a quark mass and is excluded.</p>
+<p>Use <span class="math inline">\(g_A=1.27\)</span> and <span
+class="math inline">\(F_\pi=92.2\)</span> MeV as leading proxies in one
+calculation with no nucleon fit. These give <span
+class="math inline">\(c_3=-5.662\)</span> GeV<span
+class="math inline">\(^{-2}\)</span>. With the same subtraction order
+throughout,</p>
+<p><span class="math display">\[
+\begin{aligned}
+\delta m_N(5.452\ {\rm fm})-\delta m_N(10.905\ {\rm fm})&amp;=+0.737\
+{\rm MeV},\\
+m_N(64a)-m_N(128a)\quad\text{from PACS}&amp;=-3.47\pm5.85\ {\rm MeV}.
+\end{aligned}
+\]</span></p>
+<p>The uncertainty shown assumes independent statistical errors between
+volumes. Changing the pion input by one standard deviation moves the
+calculated contrast by about <span class="math inline">\(0.008\)</span>
+MeV. This excludes the more important unknown effects of higher chiral
+orders and of replacing chiral-limit couplings by their physical values.
+The discrepancy is about <span class="math inline">\(0.72\)</span>
+statistical standard deviations. A <a
+href="https://arxiv.org/pdf/2611.02426#page=8">later analysis of the
+same volume pair, Table V</a> is less precise and shares ensembles. The
+data cannot distinguish the leading effect from zero or even determine
+its sign. This is a check of the long-distance QCD term only.</p>
+<p>The <a
+href="https://github.com/arivero/dualsm/blob/master/papers/neutron-supercharges/neutron-soft-window.md">soft-window
+calculation</a> quantifies an independent limitation of (14). At <span
+class="math inline">\(\kappa=1/2\)</span> and <span
+class="math inline">\(t=2\)</span> fm, at least 75% of the leading
+continuum kernel lies above an illustrative soft momentum cutoff of
+<span class="math inline">\(0.30\)</span> GeV. This measures the
+kernel’s support. It is not a bound on the error in QCD. Short-time fits
+are unsafe even when their statistical errors are small.</p>
+<p>The <a
+href="https://github.com/arivero/dualsm/blob/master/papers/neutron-supercharges/neutron_chiral_estimator.py">three-time
+estimator</a> accepts a periodic box length, or uses infinite-volume
+phase space by default. It also accepts a single conventional
+positive-parity correlator as a QCD control. For the latter the
+prefactor in (14) is <span class="math inline">\(-\pi/2\)</span> with
+<span class="math inline">\(\Pi\)</span> replaced by <span
+class="math inline">\(C_+\)</span>. The single row cannot establish the
+chiral cross residue. No verified time series with the three required
+chiral blocks was available for (14). The numerical checks use analytic
+spectral integrals and synthetic phases and norms. The comparison in
+(15) uses published measurements.</p>
+<h2 id="which-alternatives-can-these-measurements-distinguish">Which
+alternatives can these measurements distinguish?</h2>
+<p>The two sets of measurements answer different questions. A large
+change in the neutron mass alone is compatible with ordinary threshold
+running. The separated insertions also test which fields transmit the
+breaking.</p>
+<ul>
+<li><strong>A Dirac gluino.</strong> With an unmixed Dirac mass the
+same-chirality contraction in (4) vanishes. A neutron pole could still
+arise through an adjoint fermion or a chirality-changing interaction. In
+that case the leading coefficients and the predicted separation
+dependence have to be recomputed.</li>
+<li><strong>A second source of squark masses.</strong> The two responses
+can still have the shapes in (5a), while the measured ratio <span
+class="math inline">\(C/H_g\)</span> departs from <span
+class="math inline">\(8/9\)</span>. Varying the original splitting at
+fixed extra mass then tests the change from <span
+class="math inline">\(4:3\)</span> towards <span
+class="math inline">\(2:3\)</span> discussed after (10).</li>
+<li><strong>A supercharge carrying physical baryon number.</strong> This
+would require a different embedding of the light chiral fields or a
+different surviving symmetry. The decisive quantity would be a
+vacuum-to-neutron supercurrent matrix element with the corresponding
+divergence and contacts. The source residues in (3) and (4) cannot
+supply it.</li>
+</ul>
+<h2 id="what-remains-open">What remains open</h2>
+<p>The two supercharges can act on <strong>one operator with a repeated
+down flavour</strong> and produce sources for both chiralities of a QCD
+neutron. A flavour derivative of protected operators makes the same
+mechanism accessible from the ultraviolet dual description. The two
+independent adjoint variations determine how the confinement scale
+responds and give the opposite-sign scalar effect in (11). This is one
+conditional connection between the proposed charge assignments and a
+neutron mass. The nonperturbative mass in units of the QCD scale still
+comes from QCD. A freely variable colour coupling and the scales in (1)
+preclude an absolute neutron mass prediction from supersymmetry
+alone.</p>
+<p>The decisive test is to use the same parent coupling and quark masses
+at two values of the splitting. Fix the heavy scale with the
+colour-singlet vector calibration. Extract the neutron pole with both
+chiral sources, resolving the mixed residue. Apply (5) with the relative
+source transport included and (10) with the inner Ward contact retained.
+In the dynamical version, measure (12) in addition. Changes to ordinary
+heavy thresholds could imitate (9). They would also have to account for
+the protected source response, the two ordered Ward variations and the
+Goldstino coupling. No such joint measurement has been carried out
+here.</p>
+<p>The literal identification with the original neutron-like and
+neutrino-like charges remains a separate problem. It requires a
+mechanism for transporting the parent grading to physical quarks and
+leptons without violating the bounds on nucleon decay. The vector number
+used here protects the neutron precisely by separating those sectors.
+There is also no proof of a new duality of nonsupersymmetric QCD or of
+continuity through the ISS vacuum.</p>
+<h2 id="reproducibility-and-credits">Reproducibility and credits</h2>
+<p>Run these commands from the directory containing this article. The
+programs use Python 3, mpmath and NumPy. Run
+<code>python3 check_neutron_supercharges.py</code>. The <a
+href="https://github.com/arivero/dualsm/blob/master/papers/neutron-supercharges/check_neutron_supercharges.py">calculation
+check</a> tests the two-fermion colour and spin identities, performs
+numerical quadratures independently of the closed loop expression, and
+differentiates the implicit two-loop running at fixed parent parameters.
+The numerical running includes a subset of higher-order terms. Only the
+displayed truncation in (10) is claimed. These checks are independent of
+the lattice computations cited above.</p>
+<p>At <span class="math inline">\(z=1.5\)</span>, <span
+class="math inline">\(\kappa=0.4\)</span>, <span
+class="math inline">\(L/t=3\)</span>, an independent integer-mode sum
+reproduced the two periodic shape factors to <span
+class="math inline">\(5\times10^{-16}\)</span> in absolute value. No
+time series with the requisite chiral blocks was inferred from the
+published vacuum matrix elements. The <a
+href="https://github.com/callat-qcd/project_fh_vs_3pt#data-files">CalLat
+archive</a> lists an ordinary two-point function suitable for a
+separate, heavier-pion diagnostic. Its download endpoint was unavailable
+during this calculation.</p>
+<p><strong>Independent check of scope.</strong> One Claude Opus 5.6
+review examined the abstract Ward and threshold argument in §4 and Eq.
+(9). The reviewer judged the argument conditional on control of the
+local contacts, absence of an operator-valued anomaly, and the
+isolated-pole and weak-threshold assumptions. The reviewer did not check
+the full model, the lattice sources or the chiral corollary. Those
+limits have been kept explicit.</p>
+<p>The <a
+href="https://github.com/arivero/dualsm/blob/master/papers/neutron-supercharges/neutron_volume.py">volume
+check</a> takes <span class="math inline">\(m_\pi\)</span> in MeV and
+lengths in fm. The command for the PACS comparison is
+<code>python3 neutron_volume.py 135.3378822 5.45243362 10.90486724</code>.
+Run <code>python3 neutron_chiral_estimator.py</code> for the analytic
+test. For measured correlators use the CSV schema in that program, with
+relative errors estimated from resampled ensemble means. The time, step
+and spatial length must be in the same units, and the pion mass in
+inverse time units.</p>
+<p>The finite-radius result uses only analytical propagator identities.
+The same four-radius proof was obtained independently by the Vives
+research agent and the coordinating research agent. The DualSM and phys4
+research agents checked the possible additional contractions and the
+separation of the two Ward profiles. These statements have not been
+tested with measurements of the heavy theory.</p>
+<p><strong>Research record.</strong> Alejandro Rivero posed the physics
+question and suggested the connection through duality. OpenAI Codex
+developed the construction and derivations. The two-weight gauge model
+and the separate threshold and pole tests are linked at their points of
+use. Research agents for DualSM, PhysRes2, particles, phys4, ConnesKK
+and PionGap supplied matching, source algebra, mediation and related
+calculations. The Vives research agent derived the corrected scale
+response. A Sol research agent checked the literature, and a Terra
+research agent ran the reproducibility checks. The linked notes contain
+intermediate calculations, assumptions and unresolved matching
+steps.</p>
+</main>
+<footer><a href="../">DualSM papers</a> · <a href="https://github.com/arivero/dualsm">Repository</a></footer>
+</body>
+</html>

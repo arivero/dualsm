@@ -4,6 +4,18 @@
 
 The [papers](papers/index.md) and [lectures](lectures/index.md) test proposed relations among gauge duality, flavour masses and generation number. Extending supersymmetric duality to nonsupersymmetric QCD is conjectural.
 
+## How can two supercharges couple to the same neutron?
+
+[Two supercharges and the neutron pole](papers/neutron-supercharges/README.md) · [PDF](papers/neutron-supercharges/neutron-supercharges.pdf) · [LaTeX](papers/neutron-supercharges/neutron-supercharges.tex) · [Discussion](https://github.com/arivero/dualsm/issues/27)
+
+In a mass deformation of six-flavour $\mathcal N=2$ supersymmetric QCD, the two supercharges acting on one scalar operator give sources for the two chiralities of a neutron. Both currents conserve vector baryon number. The neutron pole appears in the baryonic sources. Whether this is the ultraviolet theory of the observed strong interaction remains open.
+
+| Test | Result and assumptions |
+|---|---|
+| [Two separated insertions](papers/neutron-supercharges/README.md#31-determining-the-thresholds-from-two-separated-insertions) | At leading weak order, responses at two separations determine the common squark mass and the gluino mass without knowing the neutron overlap. Four separations suffice for an unordered triple of unequal masses. |
+| [Two changes of scale](papers/neutron-supercharges/neutron-threshold-response.md) | With all six quarks lighter than their superpartners, the leading neutron mass responses to the splitting parameter and the adjoint mass are in the ratio $4:3$. Independent soft masses change that prediction. The absolute mass still needs a strong scale and nonperturbative QCD input. |
+| [Pion contribution](papers/neutron-supercharges/neutron-soft-window.md) | A three-time correlation measurement tests the cubic pion-mass term. The published PACS volume comparison cannot resolve the sign of the leading shift. |
+
 ## Can the same theory count families and predict a mass?
 
 [Three chiral families and a mass test in one confining model](papers/CHIRAL-VACUUM.md) · [PDF](papers/CHIRAL-VACUUM.pdf) · [LaTeX](papers/CHIRAL-VACUUM.tex) · [Family-count question](https://github.com/arivero/dualsm/issues/26)
