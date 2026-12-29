@@ -4,6 +4,25 @@
 
 ## 1. The question and the result
 
+### What the Standard Model supplies
+
+The [Standard Model](https://arxiv.org/pdf/1008.4884#page=3) gauges $SU(3)_c\times SU(2)_w\times U(1)_Y$. With $Q_{\rm em}=T_3+Y$ and all fermions written as left-handed Weyl fields, one observed family has
+$$
+\begin{aligned}
+ Q&=(3,2)_{1/6},&U^c&=(\bar3,1)_{-2/3},&D^c&=(\bar3,1)_{1/3},\\
+ L&=(1,2)_{-1/2},&E^c&=(1,1)_1 .
+\end{aligned}
+$$
+This set cancels the visible gauge anomalies on its own. Repeating it three times fits the observed chiral content, but repeating it any number of times would pass the same anomaly test. After a Higgs doublet acquires a neutral expectation $v/\sqrt2$, each charged mass matrix is $M_f=vY_f/\sqrt2$. Its singular values and the [relative left-handed quark rotation](https://pdg.lbl.gov/2024/reviews/rpp2024-rev-ckm-matrix.pdf#page=1) are physical. The Yukawa matrices are independent inputs. So is the scalar quartic $\lambda$ in $V=-\mu^2 H^\dagger H+\lambda(H^\dagger H)^2$, for which [the tree Higgs mass](https://pdg.lbl.gov/2024/reviews/rpp2024-rev-standard-model.pdf#page=2) obeys $m_h^2=2\lambda v^2$. In particular neither the number three nor a formula for the muon mass follows from visible anomaly cancellation.
+
+### Where we add dynamics
+
+The first hypothesis is that some of these fields are bound states of two new supersymmetric gauge interactions. This goes beyond the Standard Model. The specific reason to try it is an exact result **in supersymmetric gauge theory**. In [supersymmetric $USp(2n)$ gauge theory with $2n+4$ fundamental chirals](https://arxiv.org/pdf/hep-th/9505006#page=6), the regular origin can be described by antisymmetric mesons $M^{ij}=P^iJP^j$, with J the invariant symplectic form and $W\propto\operatorname{Pf}M/\Lambda_h^{2n+1}$. Thus the number of constituents, the gauge rank and the composite representations are linked. The superpotential fixes holomorphic interactions but leaves physical kinetic normalizations to be matched.
+
+We use this result twice, weakly gauge the visible charges and postulate a common mediator and a minimal lift of exotic representations. The extra anomaly equations then constrain the number of families. The choice of matter, the survival of the regular vacuum under soft breaking and the common kinetic boundary for a mass prediction require separate arguments. The first is a model choice, the second is examined in §§4–8, and §9 shows which equality is lost when the boundary is relaxed. These assumptions have no established derivation from ordinary QCD.
+
+### What the construction tests
+
 Can one specify the fields and interactions **before** choosing the family count, follow them to a vacuum with massive charged fermions, and withhold a mass from the input list? There are three separate dangers. An elementary spectator count can already encode the answer. A nonsingular change of variables cannot fill a chiral kernel. And an unknown kinetic coefficient can move a mass even when a holomorphic superpotential looks predictive.
 
 We give a restricted four-dimensional $\mathcal N=1$ gauge theory with a finite ultraviolet cutoff. The visible non-Abelian group, two types of preons, a common mediator and the choice of confinement at a regular origin are hypotheses. The number of surviving families, the two symplectic ranks and the hypercharges of light matter follow. There is a local branch with one light Higgs doublet. All charged Yukawa matrices have full rank at sufficiently large **finite** scale separation, and the weak CP invariant can be nonzero. We exhibit two leading Majorana masses. The construction also has an axial phase and a Goldstino.
