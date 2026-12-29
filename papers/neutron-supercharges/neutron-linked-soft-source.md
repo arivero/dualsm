@@ -113,7 +113,7 @@ $$
 
 for $b=3$. The stronger $m_{\tilde q}^2>|m_i B_i|$ follows from the assumed light hierarchy. With $r_i=1$ the holomorphic bilinear is instead of order $m_i s$. Positivity for $m_i\ll |s|$ would require $|m_i|\lesssim 8a^2|s|$ to leading order. Keeping the light masses independent of $X$ avoids this additional restriction.
 
-The gauge kinetic convention above has $W_\alpha|=-i\lambda_\alpha$ with the $i\sqrt2 g\,q^\dagger T^a\psi\lambda^a$ vertex. In the [real-vertex convention, Eq. (4.8.7)](https://arxiv.org/abs/hep-ph/9709356), put $\lambda=i\lambda_{\rm R}$. Then $W_\alpha|=\lambda_{{\rm R}\alpha}$, the vertex is $-\sqrt2g$, and $M_{\rm R}=-M_\lambda=3as$. At first order in left-right mixing the two real vertices give $2 C_F g^2$, the scalar mass-squared insertion is $-m_i B_i$, and the same-chirality line gives $M_{\rm R}^*$. The chirality-changing threshold at zero external momentum is
+The gauge kinetic convention above has $W_\alpha|=-i\lambda_\alpha$ with the $i\sqrt2 g\,q^\dagger T^a\psi\lambda^a$ vertex. In the [real-vertex convention, Eq. (4.8.7)](https://arxiv.org/abs/hep-ph/9709356), put $\lambda=i\lambda_{\rm R}$. Then $W_\alpha|=\lambda_{ {\rm R}\alpha}$, the vertex is $-\sqrt2g$, and $M_{\rm R}=-M_\lambda=3as$. At first order in left-right mixing the two real vertices give $2 C_F g^2$, the scalar mass-squared insertion is $-m_i B_i$, and the same-chirality line gives $M_{\rm R}^*$. The chirality-changing threshold at zero external momentum is
 
 $$
  \left.\frac{\delta m_i}{m_i}\right|_{\rm LR}

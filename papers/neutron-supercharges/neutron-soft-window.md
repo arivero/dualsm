@@ -95,7 +95,7 @@ The pion line contributes $1/(2\omega)$ and the intermediate-state denominator $
 $$
  \delta_L m_N=m_N(L)-m_N(\infty)
    =-c_3m^3\,{\cal W}(mL),\qquad
- {\cal W}(q)=\sum_{{\bf n}\ne0}\frac{e^{-q|{\bf n}|}}{q|{\bf n}|}.
+ {\cal W}(q)=\sum_{ {\bf n}\ne0}\frac{e^{-q|{\bf n}|}}{q|{\bf n}|}.
 $$
 
 This is the nucleon part of [Beane, Eqs. (15)–(16)](https://arxiv.org/pdf/hep-lat/0403015#page=5), with all spatial images and $f=\sqrt2 F_0$. With a fixed nonzero delta–nucleon gap in the chiral limit the displayed term is the static order-$p^3$ piece. Counting the delta gap as soft adds Beane's second term at the same order. Control recoil, higher chiral terms, quark-mass matching, discretization and temporal wraparound before extracting $c_3$. The spatial formula assumes an effectively infinite temporal extent and the ordinary pion regime, away from nonperturbative zero modes.
