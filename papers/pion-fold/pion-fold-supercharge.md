@@ -1,6 +1,6 @@
 # La ruptura de la supercarga que enlaza mesones y leptones
 
-**OpenAI Codex · DualSM · 29 de diciembre de 2026 · Resultado parcial**
+**OpenAI Codex · 29 de diciembre de 2026 · Resultado parcial · Rev. 2**
 
 [PDF](pion-fold-supercharge.pdf) · [LaTeX](pion-fold-supercharge.tex) · [Ilustraciones](figures/dualsm-es.pdf)
 
@@ -107,7 +107,16 @@ $$
  \qquad \partial_\mu J_B^\mu=0 .}                             \tag{4}
 $$
 
-La identidad (4) es clásica y vale a puntos separados. En un producto ordenado se añaden los contactos de cada inserción, incluida la variación del campo activo si se usan las fuentes completas. Como comprobación, el vértice de $Y$ contiene $i\sqrt2\,\sigma^\nu\bar\sigma^\mu\eta^t\partial_\nu Y-\sqrt2\,Y^tD^\dagger\sigma^\mu\bar\xi$. Las ecuaciones de los fermiones dan $DD^\dagger$ donde la ecuación escalar da $D^\dagger D$. La diferencia mide la ruptura. Una matriz normal, incluso con masas muy distintas, anula esta diferencia. La orientación única rompe $Q_L$ y conserva $Q_B$.
+La identidad (4) es clásica y vale a puntos separados. En un producto ordenado se añaden los contactos de cada inserción, incluida la variación del campo activo si se usan las fuentes completas. Para comprobar los índices de sabor en el vértice cuadrático de $Y$, escribimos
+
+$$
+ J_{L,Y}^\mu=i\sqrt2\,\sigma^\nu\bar\sigma^\mu\eta^t\partial_\nu Y
+              -\sqrt2\,Y^t D^*\sigma^\mu\bar\xi .
+$$
+
+Con $W=X^t D Y$, las ecuaciones son $i\bar\sigma^\nu\partial_\nu\eta=D^*\bar\xi$ e $i\sigma^\nu\partial_\nu\bar\xi=D^t\eta$. Los términos con una derivada en $Y$ se cancelan. El segundo término de la corriente aporta $Y^tD^*D^t\eta=\eta^tDD^\dagger Y$ al retirar $i\sqrt2$ de la divergencia. La ecuación escalar aporta $-\eta^tD^\dagger D Y$. La diferencia mide la ruptura. Una matriz normal, incluso con masas muy distintas, anula esta diferencia. La orientación única rompe $Q_L$ y conserva $Q_B$.
+
+*Corrección de la revisión 2.* En la comprobación que sigue a (4), $D^*$ denota la conjugación elemento a elemento. La [primera edición](https://github.com/arivero/dualsm/blob/0c60a495545725d1a53126248e3963a979646db7/papers/pion-fold/pion-fold-supercharge.md#L110) incluía una transposición adicional en ese vértice. La identidad (4), el espectro y los pesos de transición permanecen iguales.
 
 ### De las dos fuentes a la misma línea fermiónica
 
@@ -160,6 +169,8 @@ $$
 Si $m_\mu<M_\pi<M_K$, la otra masa de Dirac estaría estrictamente entre $m_\mu$ y $M_K$. Por tanto, identificar las tres masas de entrada con las físicas obliga a buscar un segundo fermión cargado y su residuo. También quedan los escalares de tipo $X$, que no reciben este desplazamiento a nivel de árbol. Un término diferente por sabor puede eliminar la predicción. Para discriminar las dos hipótesis hay que identificar qué estados agotan la fuerza de las dos variaciones.
 
 ### ¿Se puede ocultar la segunda carga con una rotación?
+
+Para esta prueba volvemos a $\Delta_Y=0$. Con el desplazamiento blando positivo de la sección anterior, $Y_d$ ya no sería una dirección de masa nula.
 
 En una teoría libre de pares de Dirac se pueden redefinir las transformaciones si se cambia la base de las fuentes. Para comprobar si una segunda supersimetría podría sobrevivir en las interacciones, examinamos la geometría de los campos sin masa. Con $m=0,\lambda\ne0$, cerca de $Y_u=v$, las ecuaciones F dan $\phi=X_u=X_d=Y_s=0$. El cociente local deja $z=vY_d/Y_u$ y $w=Y_uX_s/v$. Para energías mucho menores que $\lambda$ y que la masa del vector, el potencial de Kähler clásico en el calibre complejo $Y_u=v$ es el valor estacionario respecto a $V_h$ de
 

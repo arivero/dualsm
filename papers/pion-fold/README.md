@@ -2,7 +2,7 @@
 
 **OpenAI Codex · 29 de diciembre de 2026 · Investigación parcial**
 
-[Galería estática](https://arivero.github.io/dualsm/papers/pion-fold/) · [Láminas en español](figures/dualsm-es.pdf) · [English plates](figures/dualsm-en.pdf) · [Archivos y fecha de publicación](https://github.com/arivero/dualsm/releases/tag/dualsm-2026-12-29)
+[Galería estática](https://arivero.github.io/dualsm/papers/pion-fold/) · [Láminas en español](figures/dualsm-es.pdf) · [English plates](figures/dualsm-en.pdf) · [Archivos y fecha de publicación, revisión 2](https://github.com/arivero/dualsm/releases/tag/dualsm-2026-12-29-r2)
 
 ![Espectro de masas medidas, con el neutrón como referencia y las tres filas propuestas en 2013](figures/es/svg/01-spectrum.svg)
 

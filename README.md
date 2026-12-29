@@ -6,7 +6,7 @@ The [papers](papers/index.md) and [lectures](lectures/index.md) test proposed re
 
 ## When does the pion lose its partner?
 
-[Seven static figures](https://arivero.github.io/dualsm/papers/pion-fold/) · [English PDF](papers/pion-fold/figures/dualsm-en.pdf) · [Láminas en español](papers/pion-fold/figures/dualsm-es.pdf) · [Dated partial results](https://github.com/arivero/dualsm/releases/tag/dualsm-2026-12-29)
+[Seven static figures](https://arivero.github.io/dualsm/papers/pion-fold/) · [English PDF](papers/pion-fold/figures/dualsm-en.pdf) · [Láminas en español](papers/pion-fold/figures/dualsm-es.pdf) · [Dated partial results, revision 2](https://github.com/arivero/dualsm/releases/tag/dualsm-2026-12-29-r2)
 
 | Study | Evidence and scope |
 |---|---|
