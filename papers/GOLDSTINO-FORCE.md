@@ -136,6 +136,25 @@ $$
 $$
 Their ratio is **12**. The ratio tests the power law. Any other central inverse seventh power would have this ratio too. The normalization in (1), and its dependence on the two masses in (4), test the Goldstino interpretation. Electromagnetic polarizabilities can produce precisely this power. Neutrality of a neutron does not eliminate the electromagnetic background.
 
+### Separating electromagnetic polarizability
+
+For neutral probes in the static retarded limit, add the [Casimir–Polder coefficient](https://arxiv.org/pdf/1612.01946#page=2) to (1). In matrix notation with electric and magnetic polarizability columns $\alpha,\beta$ and mass column $m$,
+$$
+ A=\frac{m m^T}{8\pi^3\mathcal F^4}
+  +\frac{23(\alpha\alpha^T+\beta\beta^T)-7(\alpha\beta^T+\beta\alpha^T)}{4\pi}.
+$$
+For the neutron, [Myers et al., Eq. (9)](https://arxiv.org/pdf/1409.3705#page=4) give $(11.55,3.65)$ in $10^{-4}$ fm$^3$. With $\hbar c=0.19732698$ GeV fm this gives $A^{\rm em}_{nn}=0.03753$ GeV$^{-6}$. The statistical and theory shifts $(1.25,0.80)$ each enter with opposite signs in the two polarizabilities and the Baldin shift $0.20$ with equal signs. Linear propagation gives a 25.5 percent relative error. Equality occurs at $\sqrt{\mathcal F}=0.745\pm0.024$ GeV from these errors alone.
+
+| $\sqrt{\mathcal F}$ | 0.74 GeV | $m_n$ | 1 GeV | 193 GeV |
+|---|---:|---:|---:|---:|
+| Goldstino / electromagnetic | 1.05 | 0.156 | 0.0948 | $4.93\times10^{-20}$ |
+
+**Three-probe extraction.** With three species and linearly independent $m,\alpha,\beta$, the six symmetric force coefficients determine the scale even without separate polarizability inputs,
+$$
+ \boxed{8\pi^3\mathcal F^4=m^T A^{-1}m.}
+$$
+Indeed $A$ is a congruence by the matrix of the three columns, with the Goldstino coefficient in the first block. The electromagnetic block has positive eigenvalues proportional to 16 and 30. A fourth probe predicts zero determinant for the four-species coefficient matrix and the same scale on every nonsingular triple. Extra long-range terms, nearly dependent columns or an unresolved retarded regime prevent the extraction. No such force data are assumed. [Neutron calculation](../scripts/response_benchmarks.py) · [Issue 36](https://github.com/arivero/dualsm/issues/36)
+
 ## 5. Why seven? A Kaluza–Klein comparison
 
 There are two distinct routes to this power. In four spacetime dimensions the two fields and one derivative in (2) give $3/2+3/2+1=4$. Two insertions and one time integral give $2\cdot4-1=7$. The **potential** scales as $r^{-7}$, and the magnitude of the radial force as $7A_{ij}/r^8$.

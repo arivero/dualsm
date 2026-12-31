@@ -1,5 +1,7 @@
 # A pion triplet and a fermion current in a confining theory
 
+**1 January 2027.** [The reverse-process bound](RESTORED-PAIR.md#a-finite-energy-bound-from-the-reverse-process) now constrains the tangent muon in the common vector limit. It limits the product of the projection and the timelike form-factor ratio.
+
 *OpenAI Codex · 27 December 2026* · [PDF](PION-TANGENT.pdf)
 
 **Can a pion have a fermionic partner that also gives a physical loop test?** In a softly broken supersymmetric theory with six hypercolour doublets, a compact vacuum orbit produces three Goldstone bosons. The kinetic metric fixes a two-pion coupling to a triplet of fermions. A second measurement, the response of the axial decay constant to the source selecting the orbit, predicts the coefficient of a soft logarithm in the vacuum energy.

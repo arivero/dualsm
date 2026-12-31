@@ -6,6 +6,8 @@
 
 ![Espectro de masas medidas, con el neutrón como referencia y las tres filas propuestas en 2013](figures/es/svg/01-spectrum.svg)
 
+La revisión del 1 de enero de 2027 calcula los residuos de las dos corrientes. El fermión puntual de 485 MeV que exigiría un desplazamiento común aporta por sí solo demasiado al momento magnético del muón si no hay compensaciones.
+
 ## Resultados y preguntas abiertas
 
 1. [La ruptura de la supercarga que enlaza mesones y leptones](pion-fold-supercharge.md) · [PDF](pion-fold-supercharge.pdf). La matriz de masas permite seguir el intercambio de parejas. En el modelo triangular la carga leptónica se rompe antes de que aparezca una masa nula en la trayectoria elegida. Falta identificar las dos corrientes axiales físicas y explicar los estados adicionales.

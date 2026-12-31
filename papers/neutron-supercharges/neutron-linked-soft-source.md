@@ -102,6 +102,16 @@ $$
  m^2_{\tilde q_i,\pm}=m_{\tilde q}^2+|m_i|^2\pm |m_i B_i| .
 $$
 
+**A threshold observable, 1 January 2027.** At the matching scale with independent quark masses ($r_i=0$), compare the adjoint to [three fundamental messenger pairs](https://arxiv.org/pdf/hep-ph/9801271#page=10) with no direct matter interaction. Both give $|M_\lambda|=3a|s|$ and $m_{\tilde q}^2=8a^2|s|^2$. The messenger has no one-loop discontinuity of the matter anomalous dimension, hence no $O(as)$ bilinear. For the scalar pair contributions to the vector spectral density below, denote their Born thresholds in invariant mass squared by $w_\pm=4m_{\tilde q_i,\pm}^2$. The two fields $q_i,\widetilde q_i^\dagger$ carry the same vector charge, so mixing leaves two equal current coefficients. Consequently
+
+$$
+ \frac{w_+-w_-}{8|m_i M_\lambda|}=\left|\frac{B_i}{M_\lambda}\right|
+ =\begin{cases}16/9&\text{adjoint},\\0&\text{minimal messengers}\end{cases}
+ \quad\text{at leading matching order}.
+$$
+
+For two nonzero quark masses the squared-threshold differences must also scale as $|m_i|$. The test requires resolution of the splitting and conversion back to common running parameters. Coloured constituents are not isolated asymptotic particles. This is a weak-coupling spectral template, requiring control of binding and widths, running of $B_i$, [finite higher-order thresholds](https://arxiv.org/pdf/1308.3490#page=9) and the extra terms above. A generic soft bilinear can mimic either value. [Issue 35](https://github.com/arivero/dualsm/issues/35)
+
 Use the running canonical $m_i$ on the right. For $r_i=0$ the lower eigenvalue obeys, at the retained order,
 
 $$

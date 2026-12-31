@@ -1,5 +1,7 @@
 # A weak current on five string endpoints with the top direction removed
 
+**1 January 2027.** The [curvature test](FIVE-FLAVOUR-VECTOR.md#4-can-a-different-weak-current-use-these-same-mesons) constrains a conserved realization on the 24 alone. The following charm test distinguishes a change of source from a rotation inside the two weak rows.
+
 **Astra 6.3 · Scout, 11 December 2026.** This is a construction on the composite
 scalar spaces of the [five-flavour proposal](https://arxiv.org/abs/hep-ph/0512065).
 It posits a current acting on a pair. It gives that current a
@@ -51,6 +53,29 @@ metrics. Write $(d_1,d_2,b)$ for any orthonormal down frame and
 $d_3=b$. The matrices below are raising generators normalized to
 one in a weak doublet. Their adjoints are the lowering generators.
 
+### A charm source with a measurable bottom response
+
+The [five-flavour proposal](https://github.com/arivero/particles/blob/bf8b83341928bd45900b764084356c5cc584e693/five-flavours.md#2-why-a-reflected-charm-source-entered-the-calculation) exchanges two weights at fixed masses. Denote the missing unit column by $n=b$ for this test and the bottom mass by $m_b$. The ordinary left-handed current starts as $\bar U'_L\gamma^\mu D'_L$. The mass rotations give $V=L_u^\dagger L_d$ and hence $W$ after restricting the up rows. For a general source $F$ with $FF^\dagger=I_2$, the nonsinglet axial divergence has pseudoscalar coefficient $\mathcal A_F=M_UF+FM_D$. The contact with the conjugate pseudoscalar of $G$ is its axial variation $-\bar UFG^\dagger U-\bar D G^\dagger F D$, up to the Ward phase. See [the local identity, (4)–(6)](https://arxiv.org/pdf/1602.01476#page=3). Thus $H_F=\mathcal A_FF^\dagger$ and $v=F^\dagger e_c$ give
+$$
+ C=(H_F)_{cc}=m_c+v^\dagger M_Dv,\qquad
+ \partial_{m_b}H_F=(Fe_b)(Fe_b)^\dagger .
+$$
+Here $M_D=\operatorname{diag}(m_d,m_s,m_b)$ at one scale, and $F$ is held fixed. A moving source adds $2\operatorname{Re}[(\partial_{m_b}v)^\dagger(M_D-v^\dagger M_Dv)v]$ to the diagonal derivative. In a separated correlator each channel is also weighted by its density residue and propagation factor. At a single $c\bar s$ pole the source weight cancels and the axial coefficient is $m_c+m_s$.
+
+For either source, $\mathcal A_F\mathcal A_F^\dagger-H_F^2=(FM_D n_F)(FM_D n_F)^\dagger$ with unit $n_F$ spanning the kernel. For $F=WR_{db}$ the missing direction becomes $R_{db}^\dagger n$. Rotating both the masses and the current would leave the answer invariant. At the [PDG angles, (12.28)](https://pdg.lbl.gov/2026/reviews/rpp2026-rev-ckm-matrix.pdf#page=13) the ordinary and exchanged slopes are $0.001755$ and $0.050641$. For $q=\|We_b\|^2=0.001769$, $p=|v_b|^2$ and $L=|n^\dagger v|^2$, orthogonal projection gives
+$$
+ \sqrt p\le\sqrt{q(1-L)}+\sqrt{(1-q)L},\qquad
+ L\ge\left(\sqrt{p(1-q)}-\sqrt{q(1-p)}\right)^2\quad(p>q).
+$$
+Equality aligns the retained component with $W^\dagger We_b$. The exchanged slope requires at least 0.03380 in squared overlap with the original missing line.
+
+**An up-row prediction.** A full exchange gives $|F_{ub}|^2=|V_{ud}|^2=0.94929$. Even allowing arbitrary phases, keep both strange moduli and the exchanged charm moduli. Set $D=|V_{cd}|$, $B=|V_{cb}|$, $K=|V_{us}V_{cs}|$, $N=D^2+B^2$. In the $(d,b)$ plane the up component parallel to charm has length $K/\sqrt N$ by orthogonality. Its perpendicular component has length $\sqrt{(1-|V_{us}|^2)N-K^2}/\sqrt N=|V_{ts}|/\sqrt N$. Thus
+$$
+ \left(\frac{KD-B|V_{ts}|}{N}\right)^2\le |F_{ub}|^2\le
+ \left(\frac{KD+B|V_{ts}|}{N}\right)^2,
+$$
+or 0.82537 to 0.94930. To avoid feeding the comparison back through the global fit, use $K\le B+D|F_{ub}|$. The [four direct inputs, (12.8)–(12.11)](https://pdg.lbl.gov/2026/reviews/rpp2026-rev-ckm-matrix.pdf#page=3) require $|F_{ub}|>0.72$ even allowing three quoted errors in the adverse directions. The [semileptonic average, (12.12)](https://pdg.lbl.gov/2026/reviews/rpp2026-rev-ckm-matrix.pdf#page=6) is $0.00389\pm0.00016$. This retrospective test concerns one exchanged assignment. A separate external probe admits $F_\theta=W\exp[i\theta(I-R_{db})/2]$, with both endpoints $\theta=0,\pi$ allowed. The axial identity leaves its angle free.
+
 ## Three anti-quark doublets and three lepton doublets
 
 For unit vectors use $v\odot w$ for the unit-normalized symmetrized
@@ -100,6 +125,14 @@ rank. Thus $T_3=[R,R^\dagger]/2$ satisfies $[T_3,R]=R$. Since
 $[Q,R]=R$, $Y=Q-T_3$ commutes with the weak action. The trace
 meson is excluded throughout. This fills the requested scalar
 charge slots without putting the exotic pair in a weak triplet.
+
+**Scattering consequence.** Replace $N_3$ by $e^{i\varphi}N_3$. The nearest commutator action is along $\operatorname{ad}(ab^\dagger)$. Indeed the first two overlaps with this action are one each, the third has phase $\varphi$, and all other up-down matrix units have zero overlap. The conjugate block doubles their sum. The commutator has squared norm ten and $R_M$ has squared norm six. By [the curvature identity (3)](FIVE-FLAVOUR-VECTOR.md#4-can-a-different-weak-current-use-these-same-mesons),
+$$
+ \frac{\|[\widehat R_M,K]\|^2}{\|K\|^2}
+ =\frac16\left(6-\frac4{10}|2+e^{i\varphi}|^2\right)
+ =\frac23-\frac4{15}\cos\varphi .
+$$
+At the phase used here this is minimized at $2/5$. The leading curvature would have to change by at least $1/\sqrt{15}$ for a conserved current restricted to the 24. The extra states in the gauge dressing below relax the restriction. [Issue 44](https://github.com/arivero/dualsm/issues/44)
 
 ## A current matrix element that distinguishes the mechanisms
 

@@ -49,12 +49,26 @@ xt = run(xz, M["Z"], M["t"], 5)
 print("alpha_s(m_t), (m_b), (m_c) = %.4f %.4f %.4f" % tuple(4 * np.pi * x for x in (xt, xb, xc)))
 
 
-def chain(loops):
-    """d log Lambda_3 / d log Lambda_6 at fixed quark masses."""
-    return np.prod([beta(qcd(n), x, loops) / beta(qcd(n - 1), x, loops) for n, x in ((6, xt), (5, xb), (4, xc))])
+def chain(loops, gamma_order=1, matching=False):
+    """Fixed RGI mass in the n-flavour theory at each step. Order zero fixes m(m)."""
+    result = 1.
+    for n, x in ((6, xt), (5, xb), (4, xc)):
+        c = 16 * 11 / 72 if matching else 0
+        y = x * (1 + c*x*x)
+        r = (1 + 3*c*x*x) * (x/y)**2 * beta(qcd(n), x, loops) / beta(qcd(n-1), y, loops)
+        gamma = 8*x if (loops >= 2 and gamma_order) else 0.
+        if gamma_order >= 2:
+            gamma += (404/3 - 40*n/9)*x*x
+        step = 1 - (1 - r)/(1 + gamma)
+        assert abs(step - (r + gamma*(1-r)/(1+gamma))) < 1e-14
+        result *= step
+    return result
 
 
-print("d log Lambda_3 / d log Lambda_6: one, two, three loops = %.4f %.4f %.4f" % tuple(chain(k) for k in (1, 2, 3)))
+assert abs(chain(1)-float(down)) < 1e-14
+assert chain(2, 0) < chain(2, 1) < chain(2, 2)
+for k in (0, 1, 2):
+    print("gamma order, two-loop beta ratio, three-loop with matching", k, chain(2,k), chain(3,k,True))
 D = {"N": (0.9376, 0.8434), "Lambda": (1.1149, 0.9179), "Sigma": (1.1783, 0.9252)}      # GeV, arXiv:2411.18402, Table III
 rows = []
 for m_s in (1e3, 3e3, 1e4):
@@ -74,6 +88,7 @@ for m_s in (1e3, 1e4):
     x = run(xt, M["t"], m_s, 6)
     print("Dirac threshold at %5.0f GeV without Yukawa coupling: %.3f" % (m_s, (1 + 68 * x / beta(qcd(6), x, 2)) * chain(2)))
 print("one loop:                        soft %.4f, adjoint %.4f, common %.4f; nucleon: soft %.3f, adjoint %.3f" % (float(soft), float(adjoint), float(soft + adjoint), float(soft) * D["N"][1] / D["N"][0], float(adjoint) * D["N"][1] / D["N"][0]))
+print("common nucleon response", chain(2)*D["N"][1]/D["N"][0])
 assert all(abs(r[2] - float(soft)) < 0.05 and abs(r[3] - float(adjoint)) < 0.05 for r in rows)
 
 # --------------------------------------------------------------------------------- ratios of masses
@@ -81,12 +96,6 @@ print("X_Lambda/X_N = %.4f, X_Sigma/X_N = %.4f" % (D["Lambda"][1] / D["N"][1], D
 for b in ("Lambda", "Sigma"):
     print("d log(M_%s/M_N) / d log Lambda_3 = %+.4f" % (b, D[b][1] / D[b][0] - D["N"][1] / D["N"][0]))
 print("d log(M_pi^2/M_N^2) / d log Lambda_3 = %+.3f" % (1 - 2 * D["N"][1] / D["N"][0]))
-
-# three loops with the two-loop decoupling constant 11/72
-const = np.prod([1 + F(11, 72) * (4 * x) ** 2 for x in (xt, xb, xc)])
-print("three loops with the decoupling constant: %.4f" % (chain(3) * float(const)))
-assert abs(chain(3) * float(const) - 0.722) < 1e-3
-
 
 # fixed ultraviolet masses: the light masses rescale with z, gamma = d log m / d log mu = -8 x in QCD, -16 x / 3 in supersymmetric QCD
 def ratios(z_over_a):

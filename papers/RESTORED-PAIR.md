@@ -387,6 +387,39 @@ The prediction requires $s_c,m_\mu^2\ll m_{\rm radial}^2,m_{\rm extra}^2,(4\pi F
 
 **Threshold matching.** The literal limit at fixed nonzero Coulomb coupling is not the short-range threshold limit. Ladder exchange produces a P-wave Coulomb factor above threshold and pionium poles below. One needs a Coulomb-subtracted nonrelativistic threshold fit, including radiation and the beam profile, or an intermediate window $\alpha^2\ll |x|\ll1$ with uncertainties from $\alpha/\sqrt{|x|}$ and the higher short-distance powers controlled. A tabulated dimuon cross section already undressed by deleting the charged-pion vacuum polarization cannot be used directly in (M2). Neither can a photon luminosity calibration that fits away the same cusp. A reference such as two-photon production can calibrate the luminosity with its own radiative corrections. This test remains meaningful when all neutral thresholds obey $M_N+m_\mu>m$.
 
+### A finite-energy bound from the reverse process
+
+**1 January 2027.** Continue the single vector structure as a hypothesis on the physical short-range $J=1$ wave. Write $F_\mu/F_e=1-ZP$ with $Z=s/(2e^2F^2)$ and $P=p F_C/F_e$. The parameter $p$ denotes a projection in the amplitude. Identifying it with the mixing probability in a specific portal requires that portal's current matching. A single measured pion cross section constrains the complex product $P$, including phases.
+
+Let $R_\pi=3s\,\sigma(e^+e^-\to\pi^+\pi^-)/(4\pi\alpha^2)$ and $r_\mu=\beta_\mu(1+2m_\mu^2/s)$. In the common Dirac vector limit the crossed muon process gets the flux and spin factor $(1+2m_\mu^2/s)/\beta_\mu$. Detailed balance then gives
+$$
+ \sigma(\pi^+\pi^-\to\mu^+\mu^-)
+ =\frac{4r_\mu}{\beta_\pi^2}\,\sigma(e^+e^-\to\pi^+\pi^-)|1-ZP|^2
+ \le\frac{12\pi}{s\beta_\pi^2}.
+$$
+The inequality is the spinless inelastic partial-wave ceiling $\pi(2J+1)/k_\pi^2$, from the norm of the off-diagonal entries of one unitary scattering column. It applies after separating universal long-range radiation. Thus
+$$
+ \boxed{|P-1/Z|\le \frac{3}{2\alpha Z\sqrt{r_\mu R_\pi}} .}
+$$
+
+With $F=92$ MeV, the [SND Born rates, Table 1](https://arxiv.org/pdf/2004.00263#page=15) give the following central values. The last column also assumes $P=1$ and the leading elastic two-pion discontinuity. It diagnoses where that extrapolation becomes too large.
+
+| Energy (MeV) | Pion rate (nb) | Maximum $\lvert P\rvert$ | $\alpha R_\pi Z/3$ |
+|---:|---:|---:|---:|
+| 565.2 | 244.3 | 1.063 | 0.450 |
+| 585.0 | 265.0 | 0.920 | 0.560 |
+| 604.8 | 344.7 | 0.730 | 0.832 |
+| 644.6 | 464.2 | 0.520 | 1.446 |
+
+At 604.8 MeV substituting even $328.8-3(8.7+3.0)$ nb from the smaller physical column gives $|P|<0.80$. This is a sensitivity test without a confidence interpretation. An undiminished contact sharing the pion form factor cannot be the full vector wave throughout this range. Rescattering, another exchange or a resolved vertex can suppress the effective ratio. A low-energy normalization at zero momentum does not fix that ratio on the cut.
+
+**The dispersive ambiguity.** In the same-phase unit-contact extrapolation, cutting the pion pair adds $I(s)=\alpha R_\pi Z/3$ to $\operatorname{Im}G$. Take a subtraction at zero. Linear interpolation of $I$ in $s$ over the eight SND points from 525.1 to 664.5 MeV gives the following diagnostic contribution to the real part from this interval alone,
+$$
+ \Delta\operatorname{Re}G_{[a,b]}(s)=\frac{s}{\pi}\operatorname{PV}
+ \int_a^b\frac{I(t)}{t(t-s)}\,dt .
+$$
+For $I(t)=At+B$ between successive knots $l,h$, the contribution is $[(As+B)\log|(h-s)/(l-s)|-B\log(h/l)]/\pi$. At 605, 625 and 645 MeV the real contributions are $0.361,0.189,-0.209$ and the imaginary ones $0.834,1.065,1.456$. The [KLOE-2 dimuon data divided by the fixed-charge simulation, Table 2](https://arxiv.org/pdf/1609.06631#page=14), give $1.015(10)(11),1.022(9)(14),1.011(9)(12)$ for the squared moduli in the corresponding 10 MeV bins. We use only the directly measured column. For a bin-centre estimate without other absorptive terms the first value requires a total real part of magnitude 0.565. The latter two would require a negative square. Contributions beyond the window, subtractions and other cuts are undetermined. The exact partial-wave bound above avoids that dispersive ambiguity. A precision fit would have to integrate the response over the experimental bins with matched radiation and the actual $F_C/F_e$. [Reproduction](../scripts/response_benchmarks.py) · [Issue 38](https://github.com/arivero/dualsm/issues/38)
+
 ## What would identify the pair?
 
 The restoration computation asks which two scalar poles exhaust the charged supercurrent residues at fixed lepton mass. The axial current tests which of those poles actually carries the pion. The Goldstino test requires an additional spontaneous-breaking completion. The threshold scan measures an independent pion–muon interaction. Even success in one test would leave the others to be explained in the same model. The constructions here lack a chiral electroweak matching and a derivation of the observed QCD spectrum. Neither proximity in mass nor a shared massless endpoint fixes the assignment.

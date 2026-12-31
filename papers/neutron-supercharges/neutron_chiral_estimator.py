@@ -1,4 +1,4 @@
-"""Euclidean three-time test of Eq. (14) in neutron-supercharges.md.
+"""Euclidean three-time test of Eq. (14) in papers/neutron-supercharges/README.md.
 
 Input CSV columns: t, C_LL, C_RR, Re_C_LR, Im_C_LR. Use the same
 time units for t and 1/m_pi. All three rest-frame spin half-traces

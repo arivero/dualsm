@@ -1,4 +1,4 @@
-"""Leading finite-volume check for the pion contribution in neutron-supercharges.md.
+"""Leading finite-volume check for the pion contribution in papers/neutron-supercharges/README.md.
 
 This is a fixed-order diagnostic, using physical gA,Fpi as leading proxies.
 The inputs do not include nucleon masses. Distances are in fm, masses in MeV.

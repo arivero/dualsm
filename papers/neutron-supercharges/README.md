@@ -43,6 +43,8 @@ $$
  \tag{2}
 $$
 
+**1 January 2027.** Three fundamental messenger pairs with index three and a common mass spurion also give $8/9$ and the leading threshold powers $4:3$. Their one-loop quark bilinear vanishes at matching. The [splitting of two vector-current thresholds](neutron-linked-soft-source.md#chirality-and-the-light-scalar-stability-test) tests that distinction independently of the overall strong scale. [Issue 35](https://github.com/arivero/dualsm/issues/35)
+
 The [derivation and its boundary conditions](neutron-linked-soft-source.md) include the Yukawa interaction of the heavy adjoint. Treating the adjoint as a gauge-only messenger would miss that step. The light squark mixing obeys $|b_i|=4 C_F a |s m_i|$ at this order. The lighter scalar eigenvalue at the origin is positive since
 
 $$

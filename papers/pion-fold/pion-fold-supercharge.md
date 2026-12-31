@@ -1,6 +1,6 @@
 # La ruptura de la supercarga que enlaza mesones y leptones
 
-**OpenAI Codex · 29 de diciembre de 2026 · Resultado parcial · Rev. 2**
+**OpenAI Codex · 29 de diciembre de 2026 · Resultado parcial · Rev. 3, 1 de enero de 2027**
 
 [PDF](pion-fold-supercharge.pdf) · [Ilustraciones](figures/dualsm-es.pdf)
 
@@ -168,6 +168,23 @@ $$
 
 Si $m_\mu<M_\pi<M_K$, la otra masa de Dirac estaría estrictamente entre $m_\mu$ y $M_K$. Por tanto, identificar las tres masas de entrada con las físicas obliga a buscar un segundo fermión cargado y su residuo. También quedan los escalares de tipo $X$, que no reciben este desplazamiento a nivel de árbol. Un término diferente por sabor puede eliminar la predicción. Para discriminar las dos hipótesis hay que identificar qué estados agotan la fuerza de las dos variaciones.
 
+**Contraste con el momento magnético, 1 de enero de 2027.** El desplazamiento común exige $m_{\ell'}=485.18$ MeV. Para un fermión de Dirac puntual de carga unidad, la [polarización sustraída a momento espacial, (3)–(7)](https://arxiv.org/pdf/1504.02228#page=2) aporta
+$$
+ \Delta a_\mu=2(\alpha/\pi)^2\int_0^1dx\,(1-x)\int_0^1dz\,z(1-z)
+ \log\left[1+\frac{m_\mu^2x^2 z(1-z)}{m_{\ell'}^2(1-x)}\right]
+ =5.4151\times10^{-9}.
+$$
+El [promedio mundial](https://arxiv.org/pdf/2606.17323#page=2) menos la [predicción de 2025, (9.4)](https://muon-gm2-theory.illinois.edu/white-paper-25/) da $(0.385\pm0.637)\times10^{-9}$, sumando errores en cuadratura. Es un contraste retrospectivo de una asignación. Si el resto de la predicción se mantiene fijo y no hay compensaciones, la discrepancia es de 7.9 desviaciones. Los escalares cargados tampoco la compensan por polarización del vacío. Una interacción adicional puede contribuir con otro signo.
+
+El integrando decrece con la masa. Exigir que la adición quede por debajo del valor central más dos errores requiere $h>0.8896$ GeV. Si las dos correcciones escalares son diagonales en la base de masas, $h^2=m_\mu^2+M_K^2-M_\pi^2+\Delta_\ell-\Delta_h$. Hace falta $\Delta_\ell-\Delta_h>0.556\ {\rm GeV}^2$. Con dos correcciones no negativas sigue siendo $h\le M_K$. Una corrección pesada negativa, un vértice resuelto, otra línea ligera o una cancelación cambian el contraste. Desplazar sólo los $X$ deja el problema del fermión. [Cálculo](../../scripts/response_benchmarks.py) · [Discusión 37](https://github.com/arivero/dualsm/issues/37)
+
+**Prueba de la fila de encanto.** Si se sustituye el sabor activo por $c$ y se identifican las dos masas escalares con [el $D$ cargado](https://pdg.lbl.gov/2026/tables/rpp2026-tab-mesons-charm.pdf) y [el $D_s$](https://pdg.lbl.gov/2026/tables/rpp2026-tab-mesons-charm-strange.pdf), la misma hipótesis con $\ell=m_\tau$ exige otra línea cargada, $h=1.88049$ GeV. Es una extrapolación del modelo. Con $r=2\sqrt{h\ell}/(h+\ell)$ y $t=(h-\ell)/(h+\ell)=0.02832$, la fila pesada de (6) tiene residuos reducidos en el orden $(\bar Q_B,Q_L)$
+$$
+ R_{h\to\ell}=\begin{pmatrix}0&0\\0&t^2\end{pmatrix},\qquad
+ R_{h\to h}=\begin{pmatrix}1&r\\r&r^2\end{pmatrix}.
+$$
+Cada polo tiene rango uno y la suma tiene valores propios $1\pm r$. La fuente de sabor $S_{sc}$ excita ambas líneas escalares con pesos $\ell/(h+\ell)$ y $h/(h+\ell)$. Falta medir los residuos axiales antes de identificar los estados.
+
 ### ¿Se puede ocultar la segunda carga con una rotación?
 
 Para esta prueba volvemos a $\Delta_Y=0$. Con el desplazamiento blando positivo de la sección anterior, $Y_d$ ya no sería una dirección de masa nula.
@@ -186,6 +203,41 @@ $$
 $$
 
 Por tanto $-\partial_i\partial_{\bar j}\log\det g=\delta_{i\bar j}/v^2$ en el origen. Un modelo sigma rígido de dos derivadas en cuatro dimensiones con dos supersimetrías intactas exigiría una [geometría hiperkähler](https://doi.org/10.1007/BF01208280) y curvatura de Ricci nula. Véase [la derivación de Kuzenko, §2](https://arxiv.org/pdf/0910.5771#page=7). Las interacciones distinguen las dos supersimetrías a este orden aunque el espectro ligero sea degenerado. Es un resultado local a nivel de árbol. Eliminar campos de masa $\lambda$ y después tomar $\lambda\to0$ queda fuera de su dominio.
+
+### Qué se conserva al proyectar las dos corrientes
+
+Fijemos una componente de espín en reposo y un estado escalar normalizado $|P\rangle$ de masa $M$ preparado con $S_{sc}=q_s^\dagger q_c$. Las dos variaciones **sin conjugar**, divididas por $\sqrt2$, dan $q_s^\dagger\psi_c$ y $\widetilde\psi_s q_c$. En una ventana de estados físicos escribamos $g_{Bn}=\langle n|Q_{B\uparrow}|P\rangle=\sqrt{2c}\,x_n$ y $g_{Ln}=\sqrt{2s}\,y_n$. Aquí $c>s>0$ son masas supersimétricas. Para $a=c\sum|x_n|^2$, $d=s\sum|y_n|^2$, $k=\sqrt{cs}\sum x_n y_n^*$, la rotación $Q_\pm=(Q_B\pm Q_L)/\sqrt2$ da
+$$
+ R_\pm=\begin{pmatrix}
+ a+d+2\Re k&a-d-2i\Im k\\a-d+2i\Im k&a+d-2\Re k
+ \end{pmatrix},\qquad \det R_\pm=4(ad-|k|^2).
+$$
+El par libre en el umbral da $(a,d,k)=(c,s,0)$. Una línea reducida da determinante nulo. Sus dos proyecciones de espín tienen un único elemento reducido.
+
+Con $\tilde g_{In}=\langle n|Q^\dagger_{I\downarrow}|P\rangle$ y $X=g\tilde g^\dagger$, al sumar el espectro y los dos órdenes con las cargas exactas se obtiene
+$$
+ gg^\dagger+(\tilde g\tilde g^\dagger)^T=2M I,\qquad X-X^T=2Z\varepsilon .
+$$
+La rotación $U$ lleva $g$ a $Ug$, $\tilde g$ a $U^*\tilde g$ y $X$ a $UXU^T$. La otra rotación, entre $Q_{B\uparrow}$ y $e^{i\arg Z}Q_{L\downarrow}^\dagger$, da anticomutadores $2(M\pm|Z|)$ con [carga central de sabor](https://arxiv.org/pdf/hep-th/9408099#page=10) $|Z|=c-s$ en el sector neutro de calibre. Su cociente sólo da $c/s$ a $M=c+s$. Si una sola línea agota ambos órdenes, rotando su columna a $(r,0)^T$ se obtiene $\tilde g=(0,t)^T$, $|r|^2=|t|^2=2M$ y por tanto $M=|Z|$. Un multiplete largo necesita más fuerza cargada a la misma masa.
+
+En el [vacío de Higgs de dos sabores](https://arxiv.org/pdf/0901.4144#page=7) de $U(2)$, $q=v_H I$, $\sqrt2 g\Phi_0=-\operatorname{diag}(s,c)$, la parte lineal de $S_{sc}/(\sqrt2 v_H)$ es $(\delta q_{sc}+\delta q_{cs}^*)/\sqrt2$. Es ortogonal a la órbita de calibre. Sean $z=c-s$, $h=g_2 v_H$. Los bloques fermiónicos, salvo fases, son $\left(\begin{smallmatrix}\pm z&h\\ h&\mp z\end{smallmatrix}\right)$, con $M^2=h^2+z^2$. En la base izquierda $(\psi_{sc},\chi_{sc},\widetilde\psi_{sc},\lambda_{sc})$, la rotación derecha por la matriz de masas dividida por $M$ da
+$$
+ g=\sqrt M\begin{pmatrix}1&0&0&0\\0&0&1&0\end{pmatrix},\qquad
+ \tilde g=M^{-1/2}\begin{pmatrix}0&0&-z&h\\z&h&0&0\end{pmatrix}.
+$$
+Así $R_\pm=MI$ y $X=z\varepsilon$ a nivel de árbol. Las dos cargas se conservan incluso con masas distintas. En el [vacío abeliano](https://arxiv.org/pdf/hep-th/0212293#page=13) con sólo $q_c$ condensado, $S_{sc}/v_H$ da $q_s^\dagger$, el residuo sin rotar es $\operatorname{diag}(0,2M)$ y el segundo escalar cargado es $\widetilde q_s q_c/v_H$.
+
+**Contactos.** Con $Y=S(z)S^\dagger(w)$ y $\mathcal D_x$ la divergencia menos la inserción explícita de ruptura $B_I$, la segunda variación ordenada contiene, salvo fases de continuación,
+$$
+\begin{aligned}
+ \mathcal D_x\mathcal D_y G_{I\bar J}
+ &=\partial_\nu^y[\delta_{xy}\langle(\delta_I\bar J_J^\nu)Y\rangle]
+ -\delta_{xy}\langle(\delta_I\bar B_J)Y\rangle\\
+ &\quad-\sum_{a,b=z,w}\delta_{xa}\delta_{yb}
+ \langle\bar\delta_{J,b}\delta_{I,a}Y\rangle+\mathcal L_{I\bar J}.
+\end{aligned}
+$$
+La suma graduada incluye dos variaciones del mismo extremo y las de extremos distintos. La variación de corriente contiene la traslación o, con dos corrientes sin conjugar, la carga central. En el [funcional de fuentes](../neutron-supercharges/neutron-current-descent.md) cada bloque coincidente admite derivadas de deltas por operadores locales permitidos. Hay seis pares simples, tres pares dobles, cuatro triples y una coincidencia total. Se incluyen una sola vez las derivadas explícitas de fuentes, los auxiliares, las ecuaciones de movimiento y los términos de mejora, además de cualquier anomalía. Los contactos giran igual que el producto de corrientes. Un contacto con operadores puede conservar polos externos, pero no propaga entre los cuatro tiempos separados. La proyección de sabor y la de corriente son independientes, como se ve en la [prueba de la fila de encanto](../FIVE-ENDPOINT-CURRENT.md#a-charm-source-with-a-measurable-bottom-response).
 
 ## 4. Qué prueba el pión físico
 

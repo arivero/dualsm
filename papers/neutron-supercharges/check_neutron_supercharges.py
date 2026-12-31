@@ -1,4 +1,4 @@
-"""Independent checks for the two SUSY-breaking responses in neutron-supercharges.md.
+"""Independent checks for the two SUSY-breaking responses in papers/neutron-supercharges/README.md.
 
 Use Python 3 and mpmath. These checks cover colour, Fermi statistics,
 threshold integrals and RG derivatives. They do not simulate QCD.
