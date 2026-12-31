@@ -6,11 +6,14 @@
 
 **Result.** In the specified real common-portal model every solution in the entire independent marginal box has $9.25<\delta<9.34$, positive signed charm when the signed top is positive, and one of the two current patterns below. Both patterns occur, even fixing the three lepton inputs at their central values. These are outer enclosures of the images, without a claim that every point of the displayed intervals is realized. The proof does not track the original 48 central roots.
 
+The comparison selects classes. In an illustrative uniform interval from 400 to 470, 61.13 percent of targets are within 2.55 of one of the [48 central values](BISECTOR.md#7-the-full-set-and-the-price-of-compatibility). The independent observables are the currents. With the extra universal coupling and equal-link hypotheses of [the winding calculation](WINDING-FAMILY.md#conditioning-the-winding-on-the-muon), the classes also give disjoint intervals for $K_2/K_3$.
+
 Normalize the left up current of a neutral family pole by $\operatorname{tr}J^\dagger J=2$, and set $p_i=(I-J^2)_{ii}$ in the up mass basis. The overall sign of $J$ in the signed entries below is conventional. For the ratio use either one ordered channel in each pair or both charge orientations in each pair.
 
 | Quantity | Class A | Class B |
 |---|---:|---:|
 | Signed up spectrum $(u,c,t)$ | $+,+,+$ | $-,+,+$ |
+| $K_2/K_3$ with the winding hypotheses | 0.6631 to 0.6769 | 0.6336 to 0.6466 |
 | $p_t$ | $0.04653$ to $0.04751$ | $0.04392$ to $0.04511$ |
 | $p_u$ | $0.000040$ to $0.000052$ | $0.07413$ to $0.07576$ |
 | $J_{tt}$ | $-0.8054$ to $-0.8020$ | $-0.8039$ to $-0.8006$ |

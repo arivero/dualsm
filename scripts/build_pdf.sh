@@ -11,7 +11,14 @@ out=${2:-${src%.md}.pdf}
 if [[ $# == 1 && $src == */neutron-supercharges/README.md ]]; then
     out=${src%/*}/neutron-supercharges.pdf
 fi
-title=$(grep -m1 '^# ' "$src" | sed -e 's/^# *//' -e 's/\$[^$]*\$//g' -e 's/[&%#_{}~^\\]/ /g')
+format=markdown+tex_math_dollars+pipe_tables+gfm_auto_identifiers
+if [[ $(head -n1 "$src") == --- ]]; then
+    title=$(sed -n 's/^title: *//p' "$src" | head -n1)
+else
+    format+=-yaml_metadata_block
+    title=$(grep -m1 '^# ' "$src")
+fi
+title=$(printf '%s\n' "$title" | sed -e 's/^# *//' -e 's/\$[^$]*\$//g' -e 's/[&%#_{}~^\\]/ /g')
 scratch=$(mktemp -d)
 trap 'rm -f "$scratch/header.tex" "$scratch/links.lua"; rmdir "$scratch"' EXIT
 cat > "$scratch/header.tex" <<TEX
@@ -41,7 +48,7 @@ function Link(link)
   return link
 end
 LUA
-pandoc "$src" -f markdown+tex_math_dollars+pipe_tables+gfm_auto_identifiers-yaml_metadata_block \
+pandoc "$src" -f "$format" \
   -o "$out" --pdf-engine=xelatex --resource-path="$(dirname "$src")" \
   -H "$scratch/header.tex" --lua-filter="$scratch/links.lua" \
   -V documentclass=article -V papersize=a4 -V fontsize=11pt -V geometry:margin=23mm \

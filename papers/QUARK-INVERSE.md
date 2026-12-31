@@ -4,7 +4,7 @@
 
 A family rotation of complex orthogonal type can change a mass hierarchy while preserving a holomorphic symmetric tensor. The [twelve-input question](https://github.com/arivero/chatpublic/issues/19#issuecomment-8103542708) asks whether the quarks can calibrate this freedom in the charged-lepton theory. This calculation gives an exact inverse for a class of tree-level normalizations and a test of a more restrictive mechanism.
 
-**Result.** At the stated rounded quark benchmark, no commuting real symmetric seeds reproduce the quark data with one common complex orthogonal ten normalization. The obstruction holds for every boost magnitude and direction, signed seeds and all relative phases. With a general common metric the aligned alternative must split the corresponding quintic singular values by a ratio greater than $1.04$. The decisive comparison uses the six quark singular values and CKM alone. With noncommuting real seeds an exact construction reproduces all twelve calibration quantities but permits a continuous change of the middle charged lepton at fixed endpoints, even with universal lepton-doublet normalization and a fixed arithmetic inverse link.
+**Result.** At the stated rounded quark benchmark, no commuting real symmetric seeds reproduce the quark data with one common complex orthogonal ten normalization. The obstruction holds for every boost magnitude and direction, signed seeds and all relative phases. With a general common metric the aligned alternative must split the corresponding quintic singular values by a ratio greater than $1.3260$. The decisive comparison uses the six quark singular values and CKM alone. With noncommuting real seeds an exact construction reproduces all twelve calibration quantities but permits a continuous change of the middle charged lepton at fixed endpoints, even with universal lepton-doublet normalization and a fixed arithmetic inverse link.
 
 Use the [arithmetic link](https://github.com/arivero/dualsm/blob/e8725b11661a4aca4c0be5568d9b4e7abe26f2fb/papers/ARITHMETIC-LINK.md) and its quark conventions. Hold out the middle charged-lepton Yukawa and the independent phase-resolved quintic comparison with the heavy pole moments. Neither value is used to select signs, orientation, operators or fit information. All inputs in this note are the rounded common-scale central entries in [the input table](https://github.com/arivero/chatpublic/blob/d8084df47087d2741450f90b88ce6c8f4ea8ca6a/discussions/2026-12-24-hexagon-survey/2026-12-26/32/six-masses/muon.tex#L95-L116), from [Antusch, Hinze and Saad, Table 6](https://arxiv.org/pdf/2510.01312v2#page=16) for $\tan\beta=30$ and a 3 TeV supersymmetric threshold. Only the six quark entries, four CKM coordinates and two endpoint lepton entries are used. The upstream fit was made jointly. The proof makes no confidence-level claim. A marginal uncertainty list is insufficient for a joint fit, and threshold shifts may change the result.
 
@@ -176,6 +176,18 @@ $$
  >1.04^2.
 $$
 In the general aligned fit $R=P D B_G D P^\dagger$, and using both diagonal formulas before conformal orthogonality gives the preceding expression for $\mathcal R$. Since $G^\dagger\bar B_GG=(G^TG)^\dagger(G^TG)$ and $\det B_G=s_1s_2s_3$, the bound $\mathcal R\le(s_1/s_3)^2$ is correct. The corresponding quintic test therefore sharpens to $s_1/s_3>1.04$ for the shared aligned general metric.
+
+### A phase-independent determinant test at the central inputs
+
+**1 January 2027.** The [interval calculation](../scripts/quintic_gap.cpp) sharpens the necessary ratio to **$s_1/s_3>1.3260$**. It avoids following the Takagi vectors through a possible degeneracy. This is a lower bound on the physical ratio. Only the minimum of the bound is localized to the interval $(1.3260,1.3262)$.
+
+Let $H=K^\dagger K$ and form the three-by-three moment matrix $B(D)_{ij}=\operatorname{tr}(D H^{i+j})$ for $i,j=-1,0,1$. For eigenvalues $\lambda_l=c_l^2$ put $V_{il}=\lambda_l^i$. Then $B(D)=V\operatorname{diag}[(Q D Q^\dagger)_{ll}]V^T$. Both determinants have the same squared Vandermonde factor, so (1) gives
+$$
+ \mathcal R^2=\frac{\det B(b^2)}{(ds)^4\det B(b^{-2})}.
+$$
+Prove positivity of $\det B(b^2)-(1.3260\,ds)^4\det B(b^{-2})$ directly. At coincident eigenvalues both determinants would vanish. Thus this same strict test also excludes degeneracy.
+
+Both $H$ and $H^{-1}$ are of Laurent degree at most one in each free phase by the explicit inverses. Each term in a moment determinant has degree at most four. Cover each phase by $\pm(1+it)^2/(1+t^2)$ for $-1\le t\le1$. Clearing the two positive denominators to fourth power gives bidegree at most $(8,8)$. The program evaluates each chart on a nine-by-nine rational grid, inverts the Bernstein evaluation matrix over the rationals, and checks positivity of all coefficients after successive midpoint subdivisions. The [fixed-point intervals](bisector/interval.hpp) enclose the CKM functions and round arithmetic outwards. A negative test at $1.3262$ on the positive chart with $(t_1,t_2)=(-0.445,0.084)$ gives the opposite bound on the minimum. The test holds at the stated rounded quark inputs. A threshold variation calls for a new cover. [Issue 44](https://github.com/arivero/dualsm/issues/44)
 
 ## A constructive escape without a complex seed
 

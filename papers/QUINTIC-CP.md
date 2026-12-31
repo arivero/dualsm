@@ -1,5 +1,7 @@
 # Weak CP from a shared family metric and the heavy mass it requires
 
+**1 January 2027.** [The later inverse test](QUARK-INVERSE.md) excludes commuting real quark seeds at the stated central inputs for any common complex orthogonal ten normalization. The tests with additional down mixing have different hypotheses.
+
 *OpenAI Codex · 27 December 2026 · Conditional analytical construction*
 
 A complex kinetic term can carry a physical quark phase while leaving the holomorphic family quintic unchanged. What can one still measure about the kinetic transformation? We give an inverse using the **relative orientation** of the quintic and the two Yukawa matrices. It tests a real quark seed and gives a sharp lower bound on the mass increase required of an added vectorlike down quark when that seed cannot reproduce the data on its own.
@@ -106,7 +108,7 @@ $$
 $$
 With a free boost this last equation gives $|t|$. The three elementary symmetric functions then agree after setting the common scale, proving sufficiency for this lepton spectrum. With a separately determined boost the equation is an independent consistency check.
 
-The required shape can in principle be read from the calibrated Higgs sector. Fitting it with all three charged leptons would use the target. An arbitrary lepton doublet map or unequal direction cosines would invalidate this cancellation. We leave the muon value unused. A pole-mass comparison would additionally require radiative matching and running.
+The required shape can in principle be read from the calibrated Higgs sector. Fitting it with all three charged leptons would use the target. An arbitrary lepton doublet map or unequal direction cosines would invalidate this cancellation. The inverse itself leaves the muon value unused. A pole-mass comparison would additionally require radiative matching and running.
 
 ### If the quark sector fixes the boost instead
 
@@ -145,6 +147,8 @@ $$
  \frac{y_e+y_\mu+y_\tau}{(\sqrt{y_e}+\sqrt{y_\mu}+\sqrt{y_\tau})^2}\ge\frac23,
 $$
 with equality only at zero boost. The sign follows by factoring the same quadratic, whose leading coefficient is positive. If the boost is the only origin of weak CP violation, a nonzero weak CP invariant requires the strict inequality. CP violation from an additional complex down partner can instead survive at zero boost. These are tree-level statements about running parameters. Neither an uncalibrated change of lepton metric nor an extrapolation to pole masses preserves the conclusion automatically.
+
+**Retrospective comparison, 1 January 2027.** In the [bisector units](BISECTOR.md#7-the-full-set-and-the-price-of-compatibility) the electron and tau inputs $(2.1128,7889)$ give a ceiling of $472.235$. The middle input $445.15$ lies 5.736 percent below it. Inverting all three gives $p=0.00208963$ and $a=1.103737$. This is a calibration with one tested inequality. The same fractional deficit at the pole inputs $(0.51099895069,105.6583755,1776.93)$ MeV is $-0.0000241$, consistent with zero at the tau uncertainty. The change between these two input sets is 5.738 percentage points. Attributing it to a boost in addition to the evolution implicit in the high-scale inputs would double count it. Separating a threshold contribution requires a specified high-scale boundary condition and radiative matching. [Calculation](../scripts/response_benchmarks.py) · [Issue 32](https://github.com/arivero/dualsm/issues/32)
 
 ## A uniform hierarchy bound on the equal-component branch
 
@@ -234,6 +238,29 @@ $$
  \ \ge\ \frac{1+\delta}{1-\delta}.
 $$
 Equality is possible with orthogonal $a,b$ of length $\sqrt\delta$. This test requires an independent bare mass calibration or mixing measurement. With several pairs the same lower bound applies to $\lambda_{\max}(K)$. Indeed $X_0\ge\bar X$ by reality and $X_0\le\lambda_{\max}(K) X$. In the whitened frame $\bar X'$ and $X'$ commute and their largest generalized eigenvalue is $(1+\delta)/(1-\delta)$. For common bare mass this is a bound on the largest heavy squared mass in bare units. For arbitrary $M$ it constrains the norm of $M^{-1}h$.
+
+### The measured lepton calibration and the cost of one pair
+
+With the three central lepton inputs above, use the resulting $a=1.1037365\ldots$ together with the [central quark convention](QUARK-INVERSE.md#a-two-phase-inverse-problem). The up seed stays real diagonal. For **one complex down pair and an arbitrary real down seed**, the global minimum satisfies
+$$
+ \boxed{2.1134 < \min m_H/|M| < 2.1135}.
+$$
+This bounds the required mixing norm $\|h\|/|M|$ from below by 1.8618. A mass-resolved test needs an independent determination of the bare mass. All three lepton inputs were used. This is a central-input constraint on a heavy state, with no error envelope for running or thresholds.
+
+**Cover of the up seeds.** Let $P,Q,R$ be the elementary symmetric functions of the three signed diagonal entries of the up seed. Let $S_1,S_2$ be the sum and pair sum of the three squared up singular values, with the largest normalized to one. The determinant fixes $|R|$ to their unsquared product. Since $g^2$ has diagonal entries $a$ and the real parts of its squared off-diagonal entries are $(1-a^2)/2$, the traces of the Gram matrix and its inverse give
+$$
+ S_1=a^2P^2+(1-3a^2)Q,\qquad
+ S_2=a^2Q^2+(1-3a^2)RP.
+$$
+After eliminating $Q$ this is a quartic in $P$. For each sign of $R$, sign changes within 0.01 on either side of $\sqrt{S_1}/a$ give two positive roots. Negating the seed gives the other two from the opposite product sign. The cubic with coefficients $P,Q,R$ gives three distinct real entries in disjoint absolute ranges. Sort their magnitudes. Reflections and permutations of the equal-component axis reduce to the two signs of $t$.
+
+**Cover of the remaining phases.** For the up Gram $H$ and eigenvalues $\lambda_i$, normalize column $i$ of $\prod_{j\ne i}(H-\lambda_j I)$ to obtain column $i$ of $L$. The code verifies nonzero norms. In the up mass frame use $N=Z V b^2 V^\dagger Z^\dagger$ with quark data $V,b$ as above and $Z=\operatorname{diag}(z_1,z_2,1)$. Then $X=g^{-1}LNL^\dagger g^{-1}$. On an aligned diagonal seed the cyclic product of off-diagonals must be real and nonpositive, including zero edges. Each of 17,948 visited phase boxes either subdivides or excludes this condition by its imaginary or real part. This eliminates the diagonal restriction at these inputs.
+
+For the surviving general real seed, the minimum at each $X$ exceeds $h_0>1$ exactly when
+$$
+ \det\operatorname{Re}X>\det X\,(h_0+1/h_0)^2/4.
+$$
+Each entry has Laurent degree one in either phase. Substitute $z_j=\pm(1+it_j)^2/(1+t_j^2)$ with $|t_j|\le1$ and clear both denominators cubed. The [Bernstein procedure](QUARK-INVERSE.md#a-phase-independent-determinant-test-at-the-central-inputs) checks positivity for $h_0=2.1134$ on 623 final patches. For $R<0$, negative middle entry, negative $t$ in $g$, and both chart signs negative, $(t_1,t_2)=(-0.13022,-0.18012)$ gives the opposite strict inequality at $2.1135$. The orthogonal construction above attains the pointwise minimum. [Certificate and compilation command](../scripts/quintic_partner.cpp) · [Issue 32](https://github.com/arivero/dualsm/issues/32)
 
 ### Universal seed and two heavy pairs
 

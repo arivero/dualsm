@@ -388,6 +388,22 @@ $$
 $$
 The extra Yukawa cap is needed only for the first $1/z$ log units. At the input cap $\alpha_i\le1/4$, $a+F(a)$ increases for $a\ge4$ since $|F'|\le3/(\pi^2 ba)<1$. Thus $A_\Sigma\ge16+A_*+2F(4)$, giving 26.1538 for $\Gamma=1$ or 26.8793 for $\Gamma=0.2$. Without the extra premise retain 25.4697. Neither figure is a precision exclusion after finite matching. The link superpotential and transported Yukawas include irrelevant interactions whose actual ultraviolet completion can change the charged spectrum and these equations.
 
+### Required budget after rematching unequal sites
+
+**1 January 2027.** The marginal value 25.470 cannot be compared directly to a determinant evaluated at equal couplings. Keep the §8 ansatz, including $V_t=C$, $\omega=-1$, and the other net colour thresholds at zero. Denote the equal-site right side by $S_0$. For fixed $M_S,D_5$ the differences fix $g_{\rm diag}C$ and $\rho$. Both products of vector masses pick up the same factor $[(S/5)^5/\prod_i A_i]^{1/2}$ at unequal couplings with $S=\sum A_i$. Consequently
+$$
+ S_0=S+\frac5{2\pi}\log\frac{(S/5)^5}{\prod_i A_i}.
+$$
+Each partial derivative lies between $1-5/(8\pi)$ and $1+5/(8\pi)$ for $A_i\ge4$. For the strict barrier the minimum takes the four other $A_i=4$ and $A_D=A_*$. With the neighbours included, first minimize over $A_D\ge A_*+F(A_C)+F(A_E)$. Even after substitution both neighbour derivatives remain positive since $|F'|\le3/(4\pi^2 b)<0.48$. Hence the minimum again takes all four other inverse couplings at four, now with $A_D=A_*+2F(4)$.
+
+| Necessary condition | Minimum $S$ | Minimum $S_0$ | First $M_S$ in TeV for $D_5=Q$ |
+|---|---:|---:|---:|
+| Strict | 25.4697 | 25.7458 | 3.7003 |
+| Neighbours with $\Gamma=1$ | 26.1538 | 26.4799 | 4.9355 |
+| Neighbours with $\Gamma=0.2$ | 26.8793 | 27.2593 | 6.6873 |
+
+The [one-loop calculation](../scripts/response_benchmarks.py) gives $S_0=25.47081$ at 3.32 TeV, insufficient after rematching. At 3 TeV with $D_5=0.3Q$ from changing the doublet product alone, $S_0=25.91222$ clears only the first test. At 7 TeV with $D_5=Q$, $S_0=27.37703$ clears all three. In the stated matching ansatz $d\log(m_8/Q)/d\log M_S=-2/9$ and $d\log\rho/d\log M_S=1/18$, so $d\log(M_{X3}/Q)/d\log M_S=-5/36$. The colour equation then gives $dS_0/d\log M_S>0$. Increasing $A_D$ continuously from the minimizing configuration solves the determinant equation there. This constructs admissible initial data for the inequalities. Existence of a full ultraviolet trajectory remains open. [Issue 34](https://github.com/arivero/dualsm/issues/34)
+
 ## 11. How changing the graph alters the constraint
 
 Use cycle B→C→D→B and tails A→B and E→C. Leave A and B unchanged, put three active ten pairs at leaf E, and split five of the nine Higgs pairs as $5_E,\bar5_C$ with mass $\bar5_C\Sigma_{EC}5_E$. Leave four whole at C. Put two complementary ten pairs and three matter five pairs at D. E has index $9+5/2+5/2=14$, C has $15/2+5/2+4=14$, and D has $5+6+3=14$. Anomalies cancel at both new endpoints. A marginal $\bar{10}_E 5_E 5_E$ with distinct five labels and the triangle trace are now allowed by visible gauge symmetry. The former uses three heavy legs and need not induce a new tree light Yukawa. Its auxiliary charges and nodal symmetry need a new assignment. Between sites E and D the new tail-to-cycle current resistance is $V_{EC}^{-2}+2/(3V_a^2)$. Subtract the known tail contribution before the harmonic test. Retaining equal index alone proves neither perturbativity nor the desired texture. A new coupled trajectory analysis is essential.

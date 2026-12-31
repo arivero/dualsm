@@ -820,4 +820,17 @@ $$
 $$
 The equation follows by taking the second diagonal of the column Gram and using the product. If the primary direction is the common line of the two heavy planes, then $\tan\theta=|V_{td}/V_{cd}|$ at leading order. Thus an extra rank by itself does not solve the mixing problem. The mass and Higgs projections in this alternative have to give that ratio with their own anomaly budget and a stable vacuum. Fitting the crossed coefficients would give up the prediction.
 
+**A crossed pair with a specified projection, 1 January 2027.** This scout tests the simplest symmetric coupling of the extra ten in [issue 47](https://github.com/arivero/dualsm/issues/47). Give $T',\bar T'$ charges $-2m,+2m$ under the gauged X and the new Higgs doublets $H'_u,H'_d$ charges $+2m,-2m$. Use $M'\bar T'T'+\lambda\bar T'(P_1P_2)_{\bf10}$ and a common coefficient for $(Y_U T'_Q+T'_U Y_Q)H'_u$. These are extra hypotheses on the global gradings and the equality of the two vertices. They preserve the local gauge anomalies since both new pairs are vectorlike, including the even weak-doublet count. They add $(18/5,4,3)$ to the positive matter coefficients in unified hypercharge, weak and colour order. The incomplete Higgs pair has $\operatorname{tr}Y\mathcal Q=4m$, spoiling the cancellation of §4. Completing it to a five pair gives $(4,4,4)$ and cancels that trace above all partner masses. Split thresholds still need matching.
+
+On the §3 branch $t_h=1$. At leading order in the small $m_{XY}$ tilt the normalized symmetric $12$ has length one on U and length $\sqrt N$ on Q after projection. For $\xi=|\lambda\mathcal L_A/M'|$ in this normalized tensor convention, the extra row sets $T'=-\lambda\mathcal L_A\langle 12_{\rm sym},T_A\rangle/M'$. The canonical elementary fraction of the second line is $\xi n/\sqrt{1+\xi^2 n^2}$ for length $n$. The primary fractions and the Higgs overlap cancel. Hence
+$$
+ \left|\frac{B'}{C'}\right|=\sqrt{\frac{N(1+\xi^2)}{1+N\xi^2}},\qquad
+ N=1-\tfrac12(B+C_x)^2 .
+$$
+The antisymmetric off-diagonal lift $B=-C_x$ predicts unity at any nonzero mixing. The two-by-two column Gram then predicts $\tan\theta=\sqrt{m_c/m_t}=0.06068$ against $0.03814$ at the printed inputs. This is one retrospective test. Relaxing antisymmetry needs $N\le0.1586$ for the required ratio 0.39814, independently of the mixing magnitude. There is also a constraint insensitive to that change. If the two rank-two planes intersect on the primary line, the null up and down states are both orthogonal to it. Its squared down overlap is therefore
+$$
+ a_d=\frac{m_b^2|V_{us}|^2+m_s^2|V_{ub}|^2}{1-|V_{ud}|^2}.
+$$
+This follows by taking the unit vector orthogonal to the $(V_{us},V_{ub})$ row in the strange-bottom plane. The second projection leaves the primary column unchanged. Thus $\sqrt{a_d}=2.8626$ GeV still exceeds the tau mass in the common-column prescription. A change to the relative lepton normalization or to that plane is required as well. A stationary extension needs the new Higgs mixing, its auxiliary response and a positive scalar Hessian. Neither the trace cancellation nor the fermion projection establishes those conditions.
+
 The present construction derives the family count within a specified class and gives a common weak vacuum in which the projected mass relations can actually be calculated. Its simple flavour extrapolation fails. A microscopic derivation of the observed Standard Model masses, including the muon, remains open.

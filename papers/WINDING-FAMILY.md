@@ -203,6 +203,17 @@ If the repeated ordinary-CP norm of TWO-WINDOWS Part II is imposed on the up leg
 | 41 | 14.61850 | 0.000374 | 319.51754 | 3.240936 | 0.555475 |
 | 44 | 20.84052 | 0.001040 | 262.55021 | 3.966297 | 0.502120 |
 
+### Conditioning the winding on the muon
+
+**1 January 2027.** Under the same common coupling and reflection as (1), the [two compatible classes](TWO-WINDOWS.md) predict **disjoint** current ratios after using the muon to select the class. These are outer intervals over the full marginal box, with the additional equal-link assumption of (2).
+
+| Signed up class | $K_2/K_3=m_3/m_8$ |
+|---|---:|
+| A, $+,+,+$ | $0.6631$ to $0.6769$ |
+| B, $-,+,+$ | $0.6336$ to $0.6466$ |
+
+To recover $L$ without following the cubic roots, put $q=y_l/y_h$, $m=y_m/y_h$. The determinant in §3 gives $U_*^3=x^4u^4/(q^2m^2)$. Enclose $L^2=U_* /(1+x^4+u^4)$ on every surviving lepton cell. In the notation of the quark solver the columns of $F^{-1}$ are $(u-\beta r)/\sqrt a,\sqrt a\,r,r\times u$, where $u,r$ here are the real orthonormal transverse rows. Sum $v^T\operatorname{Re}(N')v$ over these columns $v$ to recover $d^2/y_b^2$. The three cosines entering this trace must come from the same signed phase solution as the weak current. The [interval code](bisector/window.cpp) uses the existing quadratic Taylor enclosures for these cosines. It then uses (2) with the bottom and tau intervals. The [output](bisector/window.txt) retains rational endpoint assertions. No relative gauge coupling was fitted. A measured ratio strictly between 0.6466 and 0.6631 would miss both classes with these assumptions. [Issue 44](https://github.com/arivero/dualsm/issues/44)
+
 ## 6. What remains free and how to falsify the construction
 
 The embedding $\chi=\chi_F=1/5$, $d_2=2/3$ of the earlier construction gives $0.747<|y_*|<0.958$ on the 48 central branches. The largest weak block coupling $|b y_*|$ is below 2.36. The bare coupling is defined with the normalized $S_U$. If one clears its trace denominator the bare coefficient is rescaled. The measured Yukawas, the relative winding determination and the static ratios are unchanged. No matter VEV is needed, and the holomorphic cubic vanishes with its link derivatives in the selected vacuum. The pre-existing link determinant scale, the two confinement scales, the absolute mixing scales, the gauge couplings and the Higgs masses are independent. Current normalization does not fix them.

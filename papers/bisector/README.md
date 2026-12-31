@@ -42,3 +42,13 @@ cmp couplings.tsv envelope.tsv
 ~~~
 
 [The additional cells](couplings.tsv) use the same integer floors and scale as the central table. After the ID and portal coefficient they enclose the six-pair up strength, lower and upper bounds on the down strength, the lepton strength, the minimum up strength in the neutral class, and the magnitude of the real contraction coefficient. Restore the light mixing and Higgs factors as in the paper before comparing microscopic couplings.
+
+## Current windows with the muon included
+
+[The two-window calculation](../TWO-WINDOWS.md) uses [window.cpp](window.cpp) and [window.txt](window.txt) for the full marginal box. Run from this directory with assertions enabled.
+
+~~~sh
+g++ -std=c++17 -O3 window.cpp -lgmpxx -lgmp -o /tmp/dualsm-window
+/tmp/dualsm-window > /tmp/dualsm-window.txt
+cmp window.txt /tmp/dualsm-window.txt
+~~~

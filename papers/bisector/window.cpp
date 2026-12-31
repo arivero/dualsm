@@ -1,81 +1,6 @@
 // Full-box bisector current certificate. Build with assertions enabled.
 // Adapted fixed-point interval primitives from the associated central-input certificate.
-#ifdef NDEBUG
-#error "The interval certificate requires assertions"
-#endif
-#include <gmpxx.h>
-#include <algorithm>
-#include <array>
-#include <cassert>
-#include <initializer_list>
-#include <iostream>
-#include <stdexcept>
-#include <string>
-#include <vector>
-using namespace std;
-using Z=mpz_class;
-// All interval endpoints are integers in units of 2^-BITS.
-// Right shift of a negative GMP integer rounds toward minus infinity.
-constexpr int BITS=160;
-const Z U=Z(1)<<BITS;
-struct I {
- Z l,h;
- I(long k=0):l(k*U),h(l){}
- I(Z a,Z b):l(a),h(b){assert(a<=b);}
- int sign()const{return l>0?1:h<0?-1:0;}
- I operator-()const{return I(-h,-l);}
- I operator+(const I&b)const{return I(l+b.l,h+b.h);}
- I operator-(const I&b)const{return I(l-b.h,h-b.l);}
- I operator*(const I&b)const{
-   Z a0=l*b.l,a1=l*b.h,a2=h*b.l,a3=h*b.h;
-   return I(min(min(a0,a1),min(a2,a3))>>BITS,-((-max(max(a0,a1),max(a2,a3)))>>BITS));
- }
- I inv()const{
-   if(!sign()) throw runtime_error("division by zero");
-   Z a,b,w=U*U;
-   mpz_fdiv_q(a.get_mpz_t(),w.get_mpz_t(),h.get_mpz_t());
-   mpz_cdiv_q(b.get_mpz_t(),w.get_mpz_t(),l.get_mpz_t());
-   return I(a,b);
- }
- I operator/(const I&b)const{return (*this)*b.inv();}
-
- long prec()const{Z w=h-l;return BITS-(long)mpz_sizeinbase(w.get_mpz_t(),2);}
-};
-I rat(long a,long b){return I(a)/I(b);}
-// The Taylor remainder is smaller than one unit for all four angles.
-I trig(I x,int n){I term=n?x:I(1),sum=term;
- for(int k=1;k<=48;k++){term=-term*x*x/I((2*k+n-1)*(2*k+n));sum=sum+term;}
- static_assert(BITS<=350);return sum+I(-1,1);
-}
-struct C{
- I a,b; C(I r=0,I i=0):a(r),b(i){}
- C operator+(C q)const{return {a+q.a,b+q.b};}
- C operator-(C q)const{return {a-q.a,b-q.b};}
- C operator*(C q)const{return {a*q.a-b*q.b,a*q.b+b*q.a};}
- C conj()const{return {a,-b};}
- I abs2()const{return a*a+b*b;}
-};
-using V=array<I,3>;
-#include <cstdio>
-#include <cmath>
-#include <limits>
-#include <iomanip>
-#include <fstream>
-using std::string;
-I box(long l,long h,long scale=1){return I(rat(l,scale).l,rat(h,scale).h);}
-I mag(const I& a){return a.sign()==1?a:a.sign()==-1?-a:I(Z(0),max(Z(-a.l),a.h));}
-I sq(I a){a=mag(a);return a*a;}
-I root(I a){assert(a.h>=0);Z u,v,w;w=max(a.l,Z(0))*U;mpz_sqrt(u.get_mpz_t(),w.get_mpz_t());w=a.h*U;mpz_sqrt(v.get_mpz_t(),w.get_mpz_t());return I(u,v+1);}
-bool intersect(I&a,I b){a.l=max(a.l,b.l);a.h=min(a.h,b.h);return a.l<=a.h;}
-I half(I a,int side){Z m=(a.l+a.h)>>1;return side?I(m,a.h):I(a.l,m);}
-I hull(I a,I b){return I(min(a.l,b.l),max(a.h,b.h));}
-I exact(I a){Z m=(a.l+a.h)>>1;return I(m,m);}
-double val(Z t){return ldexp(t.get_d(),-BITS);}
-double mid(I a){return val(a.l+a.h)/2;}
-double wid(I a){return val(a.h-a.l);}
-ostream& operator<<(ostream& o,const I&r){return o<<"["<<val(r.l)<<","<<val(r.h)<<"]";}
-I trigmon(I x,int n){assert(x.l>=0&&x.h<I(1).h*6/5);return hull(trig(I(x.l,x.l),n),trig(I(x.h,x.h),n));}
-I bound(long a,long width,long den){return box(a-width,a+width,den);}
+#include "interval.hpp"
 using Inputs=array<I,6>;
 Inputs downbox(){
  return {bound(52,1,1)/bound(60000,700,1), bound(103,2,1)/bound(6000,70,1),
@@ -275,7 +200,7 @@ void screen(){
 I cr(I x){assert(x.l>=0);Z a=x.l*U*U,b=x.h*U*U,l,h;
  mpz_root(l.get_mpz_t(),a.get_mpz_t(),3);mpz_root(h.get_mpz_t(),b.get_mpz_t(),3);return {l,h+1};}
 long visits=0;
-I out(0);bool first=true;
+I out(0), leptonNorm(0);bool first=true;
 void lept(I x,I q,I m,int depth=0){
  visits++;
  I u=I(2)*(I(1)+x)-root(I(3)*(I(1)+I(4)*x+sq(x)));
@@ -293,6 +218,10 @@ void lept(I x,I q,I m,int depth=0){
  if(!intersect(d,I(3)*(B-A)/(I(2)*D)))return;
  if((I(12)*D*(A+B)-I(16)*sq(D)-I(9)*sq(B-A)).sign())return;
  if(d.l>rat(925,100).h && d.h<rat(934,100).l){
+ // The determinant gives the largest squared singular value H.
+ // Normalize by the squared Frobenius norm of the lepton seed.
+ I norm=root(H/(I(1)+a+b));
+ leptonNorm=first?norm:hull(leptonNorm,norm);
  if(first)out=d;else out=hull(out,d);first=false;return;}
  if(depth>32){cerr<<x<<q<<m<<d<<endl;abort();}
  I* select=&x;
@@ -360,7 +289,7 @@ J input(I a,int i){J r(exact(a));r.d[i]=size(a-r.m);return r;}
 using JJ=array<J,3>;
 struct JetSet{
  JJ n,m;J cycA,cycB,del;
-JJ x,y,r,p,u,A,B; I t;J pt,pu,jt,ju,jct2,juc2,jut2;
+JJ x,y,r,p,u,A,B,axis; I t;J pt,pu,jt,ju,jct2,juc2,jut2;
  int l,j,k;
  JetSet(Vec inputs,int sign,int branch){
  array<J,dim> w;
@@ -427,6 +356,7 @@ JJ x,y,r,p,u,A,B; I t;J pt,pu,jt,ju,jct2,juc2,jut2;
  uraw[1]=root((J(1)-ss)*(X-xc)/((J(1)-alpha)*(J(1)-xc)))*ss.range().sign();
  uraw[2]=root((J(1)-tm)*(J(1)-X)/((J(1)-xu)*(J(1)-xc)))*tm.range().sign();
  assert(ss.range().sign() && tm.range().sign());
+ axis=uraw;
  auto amp=[&](int i,int j){return sq(uraw[i]*uraw[j]+r[i]*r[j]-(J(3)/a)*(mh*uraw[i]-r[i])*(mh*uraw[j]-r[j]));};
  jct2=amp(1,2);juc2=amp(0,1);jut2=amp(0,2);
  for(int i:{j,k}){
@@ -474,6 +404,29 @@ struct Sol{
  residual=sa-ca*(q.cycB/q.cycA);
  }
 };
+// K2/K3 = sqrt(d L / y_tau) under the winding ansatz.
+// Only Re N enters the trace because the three columns of F^{-1} are real.
+I winding(const JetSet& q, const Sol& sol, I bottom) {
+ J beta=(J(8)+sq(q.del))/6, a=beta+(J(1)+q.del)/3;
+ JJ cosine, col[3];
+ cosine[q.l]=sol.v;
+ for(int i:{q.j,q.k}) cosine[i]=q.A[i]*sol.v+q.B[i];
+ J norm2(0);
+ for(int i=0;i<3;i++){
+   int j=(i+1)%3,k=(i+2)%3;
+   col[0][i]=(q.axis[i]-beta*q.r[i])/root(a);
+   col[1][i]=root(a)*q.r[i];
+   col[2][i]=q.r[j]*q.axis[k]-q.r[k]*q.axis[j];
+ }
+ for(const auto& v:col)for(int i=0;i<3;i++){
+   int j=(i+1)%3,k=(i+2)%3;
+   norm2=norm2+sq(v[i])*q.n[i]+J(2)*v[j]*v[k]*cosine[i]*q.m[i];
+ }
+ I range=norm2.range();
+ assert(range.sign()==1 && leptonNorm.sign()==1);
+ return root(root(range)*leptonNorm*bottom/bound(7889,8,1));
+}
+
 long extra=0;int maxd=0;
 void rec(Vec x,int depth=0){
  extra++;maxd=max(maxd,depth);
@@ -512,6 +465,9 @@ int main(){
  if(code==2 && !br && mask==1){rec(inputBox());checked++;cout<<" extra cells "<<extra<<" depth "<<maxd;continue;}
  assert(s.dot.sign()==1);
  assert((code==0&&br==0&&mask==7)||(code==1&&br==1&&mask==4));
+ I wind=winding(d,s,inputBox()[6]);
+ assert(code==0 ? inside(wind,6631,6769,10000) : inside(wind,6336,6466,10000));
+ cout<<" winding "<<wind;
  cout<<" surviving sign mask "<<mask<<" pt "<<d.pt.range()<<" pu "<<d.pu.range()<<" jt "<<d.jt.range()<<" ju "<<d.ju.range();
  I pt=d.pt.range(),pu=d.pu.range(),ct=d.jct2.range(),uc=d.juc2.range(),ut=d.jut2.range();
  if(code==0) {
