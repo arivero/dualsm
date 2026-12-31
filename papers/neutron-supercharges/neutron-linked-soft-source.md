@@ -1,6 +1,6 @@
 # An adjoint mass as a common source for the gluino and the squarks
 
-[Two supercharges and the neutron pole](README.md)
+[Two supercharges and the neutron pole](README.md) · [PDF](neutron-linked-soft-source.pdf)
 
 This is a scout for the neutron problem. In the $SU(3)$ theory of the [two-charge construction, §§2–3](https://github.com/arivero/physres2/blob/8f403927e76d7f50b95b7b97866885feec8c3b1d/results/two-weight-chain/README.md#L20-L83), one mass superfield can set the soft spectrum. The observable that can fix its magnitude is a vector-current threshold with no nucleon external leg. The construction requires the **unbroken colour** branch to flow to QCD. The original pole calculation used a fully Higgsed vacuum. Continuation of those poles and their charge matrix elements is an additional problem.
 
@@ -25,8 +25,6 @@ $$
 $$
 
 The large supersymmetric mass $M$, the UV marginal coupling and the six quark masses are independent inputs. For changes of $M$ at fixed parent keep the six UV quark masses and the coupling at a fixed multiple of $M$ fixed. Assume weak coupling through the superpartner thresholds. Assume the canonical UV Lagrangian has **only** the stated spurion coupling. This last boundary condition is essential.
-
-A circle twist offers a useful check on this choice. In five-dimensional minimal supersymmetry a phase $\exp(2\pi i\omega\sigma_2)$ in $SU(2)_R$ shifts the two gaugino momenta and the hypermultiplet scalar momenta to $(n\pm\omega)/R$. The hyperinos are singlets. The free lowest levels give equal absolute masses $|\omega|/R$ for both gauginos and the two scalars. The ordinary parity projection retaining one gaugino drops the adjoint chiral zero mode before the deformation. On an unprojected circle its $A_5$ component shifts by $\partial_5\alpha$ under a local gauge transformation. A polynomial mass for the complete chiral adjoint is therefore unavailable as a local bulk operator. Additional Wilson-line dynamics or boundaries would have to generate it. The four-dimensional source above retains the specified parent and its independent supersymmetric adjoint threshold.
 
 ## Matching the adjoint
 

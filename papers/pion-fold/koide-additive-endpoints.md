@@ -255,17 +255,7 @@ Hay otro coste al introducir el color. Con $g,\Lambda$ comunes en las dos copias
 
 ### Una traslación de carga no basta
 
-En el uso original de mesones y diquarks cabe añadir a la carga de cada constituyente una constante multiplicada por el número vectorial de constituyentes. Desaparece en las diferencias mesónicas y traslada las sumas de dos quarks por una constante. En la copia de mesones con color externo haría falta introducir el desplazamiento relativo de los dos extremos por separado. Se puede probar directamente qué espectros alcanza cualquier transferencia afín.
-
-Sea $x=(\sqrt{m_e},\sqrt{m_\mu},\sqrt{m_\tau})$ en la rama positiva. Si las raíces con signo de las tres masas de tipo down son $a x_i+b$ en cualquier orden, su vector pertenece al plano generado por $x$ y $\mathbf 1$. Su máxima fracción cuadrática en la coordenada $i$ es la norma cuadrada de la proyección de $e_i$ sobre ese plano. Con
-$u=(x_\mu-x_e)/(x_\tau-x_e)$ y $w=\min(u,1-u)$, la normal es proporcional a $(1-u,-1,u)$. Por tanto
-
-$$
- \max_i\frac{(a x_i+b)^2}{\sum_j(a x_j+b)^2}
- \le 1-\frac{w^2}{2(1-w+w^2)} .
-$$
-
-Esta cota vale incluso sin imponer Koide. Con los valores centrales de las [tablas 2 y 3 de Huang y Zhou](https://arxiv.org/pdf/2009.04851#page=10) en el modelo estándar completo a $M_Z$ se tiene $w>2/9$ y $m_b>40(m_s+m_d)$. La primera desigualdad sitúa la fracción máxima por debajo de $65/67$. La segunda exige más de $40/41$. La contradicción excluye esa transferencia afín directa a esa escala. Falta calcular la evolución desde el confinamiento. Una segunda dirección de sabor o un umbral diferente para cada familia cambia el problema. El primer término independiente que se puede construir con la misma matriz es $H^2-\tfrac13\operatorname{tr}(H^2)I$. Conmuta con $H$, por lo que cambiaría las jerarquías sin explicar por sí mismo la mezcla de quarks.
+Si las raíces con signo de las masas de tipo down son $a x_i+b$ con $x=(\sqrt{m_e},\sqrt{m_\mu},\sqrt{m_\tau})$, en cualquier orden, su máxima fracción cuadrática es a lo sumo $1-w^2/[2(1-w+w^2)]$, con $u=(x_\mu-x_e)/(x_\tau-x_e)$ y $w=\min(u,1-u)$, incluso sin imponer Koide. Con los valores centrales a $M_Z$ de [Huang y Zhou, tablas 2 y 3](https://arxiv.org/pdf/2009.04851#page=10) ($w>2/9$, $m_b>40(m_s+m_d)$) eso da menos de $65/67$ frente a los $40/41$ necesarios, lo que excluye la transferencia afín directa a esa escala. Falta la evolución desde el confinamiento. Una segunda dirección de sabor o un umbral distinto para cada familia cambia el problema.
 
 ### El triplete inverso en el plegado
 

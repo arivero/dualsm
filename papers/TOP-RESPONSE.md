@@ -22,25 +22,7 @@ The model is a test of the **coloured contributions**. Other electroweak loops, 
 
 # 1 · What can live in the infrared?
 
-A statement about mild pole displacements can be made without specifying couplings. Two states obtained from a common mass by shifts at most $\rho$ differ by at most $2\rho$. A model top scalar at the [1.883 GeV paired point](https://github.com/arivero/physres2/blob/1116208b43b3d7bd4e57ff7b412dfa7eaa4de03c/results/diquark_fermions.md) and a 172.6 GeV top would require at least 85 GeV of common-seed radius. The paired point is illustrative. This comparison tests an identification with the physical endpoint.
-
-## A current version
-
-In a finite box let $|t\rangle$ be a stable energy eigenstate and $Q$ a trial odd operator with nonzero image. Normalize its energy distribution $dW$ to one. Then
-$$
- \int(E-E_t)^2\,dW(E)=
- \frac{\|[H,Q]|t\rangle\|^2}{\|Q|t\rangle\|^2}.
-$$
-If the right side is at most $\rho_Q^2$, the fraction below $E_0<E_t$ is at most $\rho_Q^2/(E_t-E_0)^2$. For the illustrative gap $172.6-10$ GeV and $\rho_Q=0.30$ GeV this is $3.41\times10^{-6}$. This current condition is stronger than a mass comparison. For colour it needs the same gauge completion on both sides. The real top is unstable. A physical implementation must specify the spectral packet or turn off the decay interaction.
-
-## A momentum version
-
-For a fixed elementary top Yukawa the radial derivative of its Euclidean determinant contains
-$$
- I(L)=\int_0^{L^2}\frac{s\,ds}{s+m_t^2}
- =L^2-m_t^2\log(1+L^2/m_t^2).
-$$
-The ratios $I(L)/I(m_t)$ at $0.3,1,10$ GeV are $1.49\times10^{-11},1.84\times10^{-9},1.83\times10^{-5}$. A symmetry of the infrared states alone would leave almost the entire elementary top response to be matched. A composite top or Higgs changes the kernels. [Gherghetta and Pomarol, Eq. (32)](https://arxiv.org/abs/hep-ph/0302001) provide a useful propagator example.
+A mild shift cannot pair the illustrative [1.883 GeV scalar](https://github.com/arivero/physres2/blob/1116208b43b3d7bd4e57ff7b412dfa7eaa4de03c/results/diquark_fermions.md) with a 172.6 GeV top. The common-seed radius must reach at least 85 GeV. For a stable top state and an odd operator $Q$ with $\|[H,Q]|t\rangle\|\le\rho_Q\|Q|t\rangle\|$ the fraction of its strength below $E_0<E_t$ is at most $\rho_Q^2/(E_t-E_0)^2$, that is $3.40\times10^{-6}$ below 10 GeV for $\rho_Q=0.30$ GeV. A composite top or Higgs changes the momentum kernels.
 
 
 <!-- page -->

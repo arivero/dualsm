@@ -803,61 +803,9 @@ The tests rule out using the leading relations as a description of the measured 
 
 ### Why changing only the common normalization is insufficient
 
-Allow arbitrary fixed interior $\chi_Q,\chi_U$ and relative nonzero h magnitudes, keeping the axes, the zero in (3) and the same soft source. The numerator $2u+a(\chi_Q+\chi_U)$ in the leading projected integral cancels one factor at a time. Thus the first relation of (24) becomes
-$$
- \frac{m_c}{m_t}\sim\frac{\mathcal P\tau^2}{a^2}V_Q V_U
- \sqrt{\chi_Q\chi_U}\,[J_0(\chi_Q)+J_0(\chi_U)] .
-$$
-For $k\ge1$ one has $1/(k+2)\le\binom{2k}{k}4^{-k}$ by comparing successive ratios from $k=1$. Expanding in $1-\chi$ gives $J_0(\chi)\le\chi^{-1/2}-1/2$. The entire probability factor is therefore bounded above by $\sqrt{\chi_Q}+\sqrt{\chi_U}-\sqrt{\chi_Q\chi_U}\le1$.
+With the same axes, zero in (3) and soft source, unequal projections keep the probability factor at most one and, at independently fixed geometry, the ceiling 18 of (26). Since $V_QV_U\le2\sqrt6R\sqrt{1+R^2}$ with $R=|V_{cd}/V_{ud}|$ ($1.161$ at central inputs), the leading charm coefficient needs $|\tau|$ of order one, outside the expansion.
 
-The ceiling 18 in (26) also survives unequal projections whenever the geometry is independently fixed. For clarity write $b=\chi_Q,c=\chi_U$ just in this paragraph. Put $w_b(x)=x/[1-(1-b)x]$ and $M_j=J_j(b)+J_j(c)$. The same expansion of the resolvents replaces the function in (26) by
-$$
- \sqrt{bc}\frac{M_0^3}{M_0M_2-M_1^2}
- \le\sqrt{bc}\,[G(b)+G(c)],\qquad
- G(b)=\frac{J_0(b)^3}{J_0(b)J_2(b)-J_1(b)^2}.
-$$
-Indeed $G(b)=J_0(b)^2/\min_h\int w_b(x)(x-h)^2\,dx$. The minimum for the sum is at least the sum of the minima. Apply Cauchy to the two terms. The estimate
-$$
- G(b)\le18/\sqrt b-9
-$$
-then gives the upper bound $18(\sqrt b+\sqrt c-\sqrt{bc})\le18$.
-
-Here is an elementary verification. Set $b=e^{-2z'}$ with $z'\ge0$, $v'=1-b$, $w'=2z'-1+b$. Multiply the difference $(18/\sqrt b-9)(J_0J_2-J_1^2)-J_0^3$ by $e^{8z'}v'^6$. The result is
-$$
- e^{8z'}\left[9(2e^{z'}-1)
-   \left(\frac{(1+2b)w'}6-\frac{v'^2}4\right)v'^2-w'^3\right].
-$$
-Through degree six the series vanishes. For $n\ge7$ its nth derivative at zero is
-$$
-\begin{aligned}
- &9^n(4n-45)/6-8^n P_n/64+21\cdot7^n\\
- &\quad-6^n(n^2/3-7n/3+27/2)-5^n(18n/5+18)\\
- &\quad+4^n(3n/4+12)+3^n(4n+3)-2^n(3n+5/2)+3/2 ,
- \qquad P_n=n^3-15n^2+86n-304 .
-\end{aligned}
-$$
-For $n=7,\ldots,15$ direct substitution gives respectively
-$$
-\begin{gathered}
- 16128,\ 537600,\ 10564608,\ 161456640,\ 2149188096,\\
- 26569872384,\ 317918475264,\ 3775987627776,\ 45041094074112 .
-\end{gathered}
-$$
-From 16 the first two terms have positive sum. Check the initial pair at 16, then use
-$$
- 9(4n-41)P_n-8(4n-45)P_{n+1}
-  =4j^4+91j^3+647j^2+2338j+11024>0,\quad j=n-16 .
-$$
-The three remaining negative terms divided in magnitude by $7^n$ are decreasing from 16 and their sum there is below 7. This proves the estimate including the endpoint by continuity.
-
-The absolute charm test also has a geometric bound independent of the lepton data. Put $R=|V_{cd}/V_{ud}|$. By (23)–(25),
-$$
- D_x^2=\frac{\alpha R^2(5\alpha-2)^2}{4(1-\alpha)+R^2(5\alpha-2)^2},
- \qquad V_QV_U=\frac{4\sqrt2 B^2|D_x|^3\sqrt{1+R^2}}{\sqrt\alpha R}.
-$$
-At positive k the maximum of $x/(4x+k)^{3/2}$ is $1/(6\sqrt{3k})$. Taking $x=1-\alpha$ and $k=R^2(5\alpha-2)^2$ gives $V_QV_U\le2\sqrt6 R\sqrt{1+R^2}$. The central inputs give a bound of $1.161$. Using the leading absolute charm coefficient would require $|\tau|$ of order one even with the most favourable projection. In the actual expansion $\tau=2r\sum\epsilon_i^2/(8\pi^2)\ll1$. Tuning near a zero of $W_Q$ could enlarge the double ratio but cannot supply the needed absolute charm mass in this approximation.
-
-There is also a genuine microscopic freedom in the **first** down and lepton masses. In a common F frame let $G=[G_2\ \ 0]$ with null $n_F=e_3$. The missing entries at first order in the F splitting involve $G c^\dagger c n_F$. Replace $c$ by $c(I+n_F v^\dagger)$ with $v\perp n_F$. This keeps G, b and $\det c$ fixed and adds $(n_F^\dagger c^\dagger c n_F)Gv$ to that vector. The E projection kills the first column at one tilt while the Q projection does not. Thus the two first masses are independently variable at this order. A common origin of the plane by itself cannot predict their ratio.
+There is a genuine microscopic freedom in the **first** down and lepton masses. In a common F frame let $G=[G_2\ \ 0]$ with null $n_F=e_3$. The missing entries at first order in the F splitting involve $G c^\dagger c n_F$. Replace $c$ by $c(I+n_F v^\dagger)$ with $v\perp n_F$. This keeps G, b and $\det c$ fixed and adds $(n_F^\dagger c^\dagger c n_F)Gv$ to that vector. The E projection kills the first column at one tilt while the Q projection does not. Thus the two first masses are independently variable at this order. A common origin of the plane by itself cannot predict their ratio.
 
 ### The next physical construction
 

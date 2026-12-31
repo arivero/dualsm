@@ -54,9 +54,7 @@ The normalization of $S$ is absorbed in $\lambda$. At the origin all F and D ter
 
 The anomaly is now $3-3=0$. There are no additional neutral mesons. This is a supersymmetric matter sector with scalar partners. It leaves the Higgs sector, breaking of the unified group, supersymmetry breaking and the fate of these scalars to be constructed.
 
-**A constraint on symmetry breaking.** The four remaining units of one-loop gauge coefficient exclude an elementary adjoint, which costs five. In fact no extra elementary chiral multiplet with a nontrivial $SU(5)$ action can acquire a vacuum value preserving the standard $SU(3)\times SU(2)\times U(1)$ subgroup within that budget. The only possible irreducibles with $0<T<4$ are the five, ten, fifteen and their conjugates. To check this, $T\ge\dim(R)/10$ limits the dimension to less than 40, leaving only the adjoint and the symmetric cube and its conjugate in addition. They have indices 5 and 14. The allowed representations all transform nontrivially under the centre, contained in the Standard Model subgroup.
-
-Gauging just the Standard Model subgroup from the start with these complete multiplets also fails the test. The subgroup indices for colour and weak isospin are still 11 in the electric theory, while the gauge contributions fall to 9 and 6. The resulting coefficients are $-2$ and $-5$. Boundary breaking or a different ultraviolet gauge sector changes the problem.
+Within the four remaining index units no elementary chiral multiplet can break $SU(5)$ to the Standard Model group. Boundary breaking and other ultraviolet gauge sectors lie outside this statement.
 
 ## A second consequence from confinement
 

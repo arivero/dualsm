@@ -80,19 +80,7 @@ If the unbroken mass matrix annihilates this direction, then $\sigma=\|\delta{\c
 
 ## Interference with another gauge or matter coupling
 
-Other neutral couplings can interfere. Normalize the full $B_c$ row to the photon coupling. For each chirality and flavour $\beta$ let the vector of amplitudes across the neutral mass eigenstates be
-$$
- Y_\beta f_\beta+r_\beta,\qquad
- \sum_\beta |Y_\beta|^2=1,\quad
- r_\beta\perp f_\beta,\quad \sum_\beta\|r_\beta\|^2\le\rho^2 .
-$$
-Here $f_\beta$ is the unit photino vector in that basis or its conjugate. Its squared light projection is $W$ in both cases. Project on the normalized light part of $f_\beta$. Its component perpendicular to $f_\beta$ has length $\sqrt{1-W}$. The triangle inequality in the space of $\beta$ gives a lower bound on the light amplitude,
-$$
- \left(\sqrt W-\rho\sqrt{1-W}\right)_+ .
-$$
-Its square replaces $W$ on the left of the width bound. If $\sigma\le0.3$ GeV then $W(4)\ge1-(0.3/4)^2$. Destructive interference would require $\rho\ge13.29$ in these units.
-
-This argument allows arbitrary phases. It assumes additional amplitudes orthogonal to the photino and the same two-body kinematics. A suppressed photino vertex itself, broad continua, or an electromagnetic interaction external to the supersymmetric sector require a new matching calculation. A Goldstino coupling is a different observable, as in [the two-sector test](https://github.com/arivero/physres2/blob/fc9478b4f33bb9645a0a4d063774193e1ca91b53/results/goldstino-pairs/README.md).
+Orthogonal neutral couplings with the same two-body kinematics and arbitrary phases hide $W(4)$ at $\sigma\le0.3$ GeV only if their norm reaches $\rho\ge13.29$ in photon units. A suppressed photino vertex, broad continua or an electromagnetic interaction outside the supersymmetric sector need a new matching calculation. A Goldstino coupling is a different observable ([two-sector test](https://github.com/arivero/physres2/blob/fc9478b4f33bb9645a0a4d063774193e1ca91b53/results/goldstino-pairs/README.md)).
 
 
 <!-- page -->
@@ -155,30 +143,7 @@ Adding the largest two gives $|C_e|<0.000925$ and $|C_\mu|<0.503$ uniformly, als
 
 # 6 · When the electron mass is purely radiative
 
-Assume one photino, the full width test of §2 and an isolated pair with squared masses $r<t$ supplying the whole electron mass. No other chirality source or dipole is included. This is a more specific branch than §4. The mass bound there gives $4.49<M<364$ GeV, with the upper limit from $z/\sinh z$ at $z=\log(M/S)$.
-
-Put $q=M^2$ and $D_j=(1-x)q+xj$. The zero-momentum mass difference and the leading internal flip involve
-$$
- I=\frac{F(\sqrt t)-F(\sqrt r)}{t-r}
- =\int_0^1\frac{q(1-x)\,dx}{D_r D_t},\qquad
- J=\int_0^1\frac{x^2(1-x)\,dx}{D_r D_t}.
-$$
-The first identity follows by parts. The light and heavy cross products $u_i^*v_i$ have opposite signs. Choosing the mass real and positive fixes the sign of the internal moment to be positive, as in [Baker, Cox and Volkas, Eqs. (5)–(8)](https://arxiv.org/abs/2103.13401) for unit scalar charge. Dividing by the generated mass gives $\Delta a_{\rm int}=2m_e^2 J/I$ at leading order. Keeping the electron mass inside the dipole only increases $J$. Putting it in the mass integral increases $I$ by at most a factor $1/(1-\epsilon)$ with $\epsilon=m_e^2/m_\pi^2$, by differentiating the logarithm with respect to the scalar squared mass.
-
-## A uniform lower bound
-
-$qJ/I$ is the mean of $x^2$ with density proportional to $(1-x)/(D_rD_t)$. Increasing either scalar mass tilts that measure towards small $x$. Increasing $q$ tilts it towards large $x$, by the monotone ratio of densities. Let $E(L)$ use $r=t=S^2$ and $M=L$. The negative external flip costs at most $2a_S m_e^2/(3M^2)$. For $L\le M\le H$,
-$$
- \Delta a_e\ge \frac{2m_e^2}{H^2}\left[(1-\epsilon)E(L)-a_S/3\right].
-$$
-
-| $[L,H]$, GeV | $E(L)$ | Lower bound in $10^{-12}$ |
-|:---|---:|---:|
-| 4.49–100 | 0.113329 | 5.89 |
-| 100–300 | 0.685555 | 3.97 |
-| 300–364 | 0.779035 | 3.06 |
-
-This exceeds the comparison scale in §1. The historical $B,B_c$ choice at 6.3 GeV gives $2.41\times10^{-9}$. Several signed contributions, extra mass sources or resolved vertices can change the conclusion.
+Assume one photino, the full width test of §2, an isolated meson pair supplying the whole electron mass and no other chirality source or dipole. Then $4.49<M<364$ GeV and, at leading order and central inputs, $\Delta a_e\ge3.06\times10^{-12}$, above the $2\times10^{-12}$ comparison scale of §1. The historical $B,B_c$ choice at 6.3 GeV gives $2.41\times10^{-9}$. Several signed contributions, extra mass sources or resolved vertices can change the conclusion.
 
 
 <!-- page -->

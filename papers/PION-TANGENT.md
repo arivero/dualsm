@@ -6,7 +6,7 @@
 
 **Can we identify the charged partner directly with the electron?** The simplest version fails by a large margin. At 360 MeV the fully resolved tree model on its stable pure D branch gives a rate ratio to pointlike photon exchange above 183 at every angle, assuming a pointlike photon vertex. A light radial fermion can reduce the rate if the stability assumption is relaxed. The same coupling then opens an independent charged-pion decay. We give both the angular and lifetime tests, with the detector and matching assumptions separated.
 
-The tangent connection is the matter coupling of the [Coleman–Wess–Zumino](https://doi.org/10.1103/PhysRev.177.2239) and [Callan–Coleman–Wess–Zumino](https://doi.org/10.1103/PhysRev.177.2247) nonlinear realization. Compare the [Weinberg–Tomozawa vertex](https://arxiv.org/pdf/1105.2919#page=12) and the [pion–lepton effective theory with weak spurions](https://arxiv.org/pdf/hep-ph/9909284). Supersymmetric tangent-bundle fermions are standard in [nonlinear sigma models](https://researchconnect.stonybrook.edu/en/publications/geometrical-structure-and-ultraviolet-finiteness-in-the-supersymm/). Here we specify the confining action, the particular tangent representation and the physical consequences of identifying its charged state. In (P1)–(P10) the model and its branches are fixed before the comparison section. The light mass used later to illustrate a possible fit was chosen retrospectively.
+The tangent connection is the matter coupling of the [Coleman–Wess–Zumino](https://doi.org/10.1103/PhysRev.177.2239) and [Callan–Coleman–Wess–Zumino](https://doi.org/10.1103/PhysRev.177.2247) nonlinear realization. Compare the [Weinberg–Tomozawa vertex](https://arxiv.org/pdf/1105.2919#page=12) and the [pion–lepton effective theory with weak spurions](https://arxiv.org/pdf/hep-ph/9909284). Supersymmetric tangent-bundle fermions are standard in [nonlinear sigma models](https://researchconnect.stonybrook.edu/en/publications/geometrical-structure-and-ultraviolet-finiteness-in-the-supersymm/). Here we specify the confining action, the particular tangent representation and the physical consequences of identifying its charged state. In (P1)–(P10) the model and its branches are fixed before the comparison section. The light mass, 27.5 MeV, was chosen retrospectively.
 
 ## The current and the production rate
 
@@ -330,39 +330,7 @@ The analogous polynomial in $x^2$ takes value $2(Zd)^2$ at $1/z^2$. The fit beco
 
 ### A comparison that retains the scattering angle
 
-[CMD-3 Table V, LOW2020](https://arxiv.org/pdf/2302.08834v3#page=54) gives at 400.059 MeV the dressed, no-FSR rate equivalent to $R=2.168\pm0.039\pm0.014$, or $108.12\pm1.94\pm0.70$ nb. In our conventions $a=0.0605437$, $b=0.0573243$ in GeV², $\beta=0.71634$, $Z=103.102$, and $\sigma_0\simeq49.87$ nb. The heavy pointlike limit ${\cal F}=1$ gives $R=10424.8$, approximately $5.20\times10^5$ nb. The measured value is an effective cross section under the experiment's conventions. It must not be used for ${\cal F}$ inside the prediction as well.
-
-| M (GeV) | $R_{\min}$ for arbitrary ${\cal F}$ | R with ${\cal F}=1$ |
-|---:|---:|---:|
-| 0.020 | 0.511 | 0.521 |
-| 0.0275 | 1.689 | 2.158 |
-| 0.0305 | 2.464 | 3.587 |
-| 0.050 | 13.24 | 31.43 |
-| 0.100 | 79.98 | 350.7 |
-| 0.200 | 164.7 | 2026 |
-| 0.400 | 81.52 | 5682 |
-| 1.000 | 5.540 | 9274 |
-| 1.255 | 2.425 | 9667 |
-| 1.300 | 2.127 | 9716 |
-
-If the published number were a full-angle Born ratio applicable to this process, even a deliberately loose ceiling $R\le2.4$ would exclude **the whole interval $30.5\ {\rm MeV}\le M\le1.255\ {\rm GeV}$** for the specified neutral exchange and arbitrary angle-independent ${\cal F}$. This ceiling is a sensitivity illustration, without a confidence-level interpretation. The two roots for the central rate are about 29.44 MeV and 1.2934 GeV. To see the interior exclusion without a scan, write $A_x=a-bx>0$. The variance is half the mean over independent x and y of the square of
-$$
- f(x)-f(y)=\frac{M^2 b(x-y)}{(M^2+A_x)(M^2+A_y)}.
-$$
-Its magnitude increases for $M^2<a-b$ and decreases for $M^2>a+b$ by differentiation. In the remaining interval the projection on x gives $\operatorname{Var}f\ge d^2 z^2/5$ since $\langle xf\rangle\ge d z/5$. The minimum of the resulting floor over that interval is at one endpoint and equals 4.38. The endpoint entries in the table therefore suffice.
-
-Even where the heavy solution passes the variance test, $|{\cal F}|\ge ZdH_1-\sqrt{2.4}$ is at least about 97 for $M\ge1.255$ GeV. At this lower heavy edge the loop parameter $g^2/(16\pi^2)=M^2/(16\pi^2F^2)$ already exceeds 1.17. Neither the necessary electromagnetic amplitude nor perturbative control is supplied by the canonical calculation. The variance test alone cannot exclude an arbitrarily tuned constant amplitude in the infinite-mass limit.
-
-The light branch merits a fair comparison. A **retrospective** choice $M=27.5$ MeV and ${\cal F}=1$ gives the following Born-equivalent numbers.
-
-| $\sqrt s$ (MeV) | CMD-3 published R | Calculated R |
-|---:|---:|---:|
-| 326.980 | $1.677\pm0.114\pm0.018$ | 1.390 |
-| 360.352 | $1.781\pm0.035\pm0.015$ | 1.763 |
-| 380.968 | $1.950\pm0.034\pm0.016$ | 1.974 |
-| 400.059 | $2.168\pm0.039\pm0.014$ | 2.158 |
-
-These agreements in three totals do not establish an acceptable spectrum. At 400.059 MeV $Zd=1.2720$, $z=0.9351$, and the pointlike amplitude vanishes at $x=-0.291$. At $x=-0.8,+0.8$ the differential ratios are respectively **0.074 and 16.4**. A selection designed for a symmetric P wave may not accept this alternative at the published efficiency. The CMD-3 extraction uses a pion-to-Bhabha yield ratio, radiative modeling and efficiencies. Its background and charge-asymmetry treatment must be reevaluated with this angular template. KLOE and BABAR ISR cross sections are bare and FSR inclusive, with different cuts and normalizations. They are not interchangeable with these dressed numbers. No detector-level exclusion or statistical fit has been obtained.
+If [CMD-3 Table V](https://arxiv.org/pdf/2302.08834v3#page=54) at 400.059 MeV, $R=2.168\pm0.039\pm0.014$, were a full-angle Born ratio for this process, an illustrative ceiling $R\le2.4$, with no confidence-level meaning, would exclude $30.5\ {\rm MeV}\le M\le1.255$ GeV for the specified neutral exchange and any angle-independent ${\cal F}$ ($R_{\min}=2.464$ and $2.425$ at the endpoints). A heavier state needs $|{\cal F}|\gtrsim97$ with $g^2/(16\pi^2)>1.17$. The variance test cannot exclude a tuned constant amplitude in the infinite-mass limit. A retrospective light choice $M=27.5$ MeV, ${\cal F}=1$ reproduces three published totals but with differential ratios $0.074$ and $16.4$ at $x=\mp0.8$. No detector-level fit has been made.
 
 ## Crossing and an open decay channel
 
@@ -375,16 +343,7 @@ $$
 $$
 This sign is the opposite of the timelike change in the amplitude bracket expressed at positive $Q^2$. The apparent spacelike slope depends on the beam energy. A difference of apparent form factors at the same $Q^2$ and two beam energies removes an arbitrary common electromagnetic form factor, provided the spacelike amplitudes are real and their signs are set by continuity.
 
-For orientation at [NA7's 300 GeV beam](https://ricerca.sns.it/retrieve/e3aacdfe-2eef-4c98-e053-3705fe0acb7e/A-measurement-of-the-space-like.pdf#page=25), use $m_e=0.511$ MeV for recoil and $\hbar c=0.19733$ GeV fm for units. The 27.5 MeV trial mass gives $\Delta r^2\simeq-0.395\ {\rm fm}^2$. With the independent [lattice QCD radius](https://doi.org/10.1103/PhysRevD.104.074502) $0.430(5)(13)\ {\rm fm}^2$, this would leave about $0.035\ {\rm fm}^2$ rather than the roughly $0.43\ {\rm fm}^2$ inferred by NA7. At $Q^2=0.015,0.023\ {\rm GeV}^2$ the extra amplitudes are $0.0268,0.0423$. A linear independent hadronic radius model then gives apparent squares about 0.998 and 1.000, compared with NA7's $0.944\pm0.007,0.914\pm0.007$ statistical and a common 0.9 percent normalization uncertainty. These discrepancies are diagnostic if the model retains the independent hadronic form factor. They are conditional on matched QED and isospin conventions, the spacelike shape, and no new electron vertex. A fully arbitrary hadronic form factor can absorb a change at one beam energy. NA7's fitted radius is model-dependent, and the linear estimate is not a fit to its data.
-
-There is also a tree-level decay whenever $M+m_e<m$. For massless electrons and the stated Dirac pair, set $g=M/F$. Then
-$$
- \Gamma(\pi^\pm\to e^\pm+\text{neutral partner or antipartner})
- =\frac{g^2m}{8\pi}\left(1-\frac{M^2}{m^2}\right)^2 .
-$$
-Each of two helicity channels has squared amplitude $g^2(m^2-M^2)$, with the corresponding neutral charge state. At the 27.5 MeV trial point the summed width is about **0.458 MeV**, implying microscopic decay before an ordinary charged-pion track could be observed. This is inconsistent with treating those pions as stable detector particles in the comparison. A laboratory beam at $E_\pi=300$ GeV would have mean vacuum decay length $(E_\pi/m)\hbar c/\Gamma$ about $9.3\times10^{-10}$ m. Existence of the charged-pion beam itself tests this escape independently of an electromagnetic form factor. This is a kinematic and coupling consequence of the canonical assignment. Suppressing the decay would also change the crossed exchange strength.
-
-The [PDG mean life](https://pdg.lbl.gov/2025/listings/rpp2025-list-pi-plus-minus.pdf#page=3) is $(2.6033\pm0.0005)\times10^{-8}$ s. With [CODATA](https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf#page=45) $\hbar=6.582119569\ldots\times10^{-22}$ MeV s, the total measured width is about $2.53\times10^{-14}$ MeV. The proposed partial width exceeds this by a factor of about $1.8\times10^{13}$. No branching-ratio limit on a particular sterile-neutrino model is needed. If the two channels are merely diluted by a common probability $p$, retaining the neutral exchange and no other interfering amplitudes, the total width alone requires $p\lesssim5.6\times10^{-14}$ at this illustrative mass. The production contribution then changes accordingly. This condition is distinct from the rate bound for a heavy mediator.
+There is also a tree-level decay whenever $M+m_e<m$. Neglecting $m_e$ in the width and using $g=M/F$ gives $\Gamma(\pi^\pm\to e^\pm+\text{neutral})=\frac{g^2m}{8\pi}(1-M^2/m^2)^2$. At the retrospective $M=27.5$ MeV this is $0.458$ MeV, about $1.8\times10^{13}$ times the measured total width, so a light mediator that reduces the rate is excluded by the [charged-pion lifetime](https://pdg.lbl.gov/2025/listings/rpp2025-list-pi-plus-minus.pdf#page=3).
 
 ## Pion scattering near a light radial state
 
@@ -408,12 +367,6 @@ $$
 $$
 The crossed terms use the corresponding Mandelstam argument in each Kronecker structure. The Adler zero and its derivative survive for any nonzero M, but the radius of the derivative expansion around the zero is set by $M^2$. At the charged threshold $s=4m^2$ the ratio to the normalized leading chiral prediction is about $-0.0128$ for 27.5 MeV and has magnitude below 0.016 for $M\le30.5$ MeV. The physical scattering theorem cannot be inferred merely from the existence of the formal Adler zero in this regime.
 
-More directly a local minimum of the pure-D action requires
-$$
- \boxed{m_0^2<2\delta<M^2.}
-$$
-The light exchange branch has no such interval. A small electron-mass tadpole alone cannot bridge the difference. Adding the separate stabilizer $c_S\delta|S|^2$ can remove the S tachyon, but leaves the tree charge-exchange amplitude and the charged-pion decay above unchanged. It introduces another soft operator whose loop matching must be specified. Raising only the radial scalar mass with an independent invariant quartic could restore a scalar hierarchy. It would cease to follow from the same supersymmetric multiplet, and it would leave the open charged-pion decay if the neutral Yukawa vertex were retained.
-
-The nominal hierarchy $s,m^2\ll2\delta\ll M^2$ is much stronger than local stability. It fails on the entire light solution. In the exact chiral theory with J, the splitting spurion and R-breaking sources removed, the limits $m_0\to0$ then $\delta/M^2\to0$ at fixed nonzero M are consistent with a separate soft logarithm. In those limits the three imaginary partners are the only newly massive real scalars with slopes $s_\eta=2\,d\ln F^2/d\ln|u|$. Their coefficient of $\delta^2\ln\delta$ is $3s_\eta^2/(64\pi^2)$, as in (P6)–(P7), assuming a regular low-energy expansion and no other massless interacting sectors. At $M\to0$ before the soft limit the radial fields cannot be integrated out and this argument does not apply. Likewise extrapolating at fixed physical explicit pion mass toward zero splitting leaves the stable branch. The conditional logarithm does not validate the proposed identification of the charged tangent state with the electron.
+A local minimum of the pure-D action requires $m_0^2<2\delta<M^2$, and the light exchange branch has no such interval. A stabilizer $c_S\delta|S|^2$ removes the $S$ tachyon but leaves the amplitude above and the charged-pion decay unchanged. The soft logarithm (P6)–(P7) requires $m_0\to0$ and then $\delta/M^2\to0$ at fixed nonzero $M$. It does not validate the electron identification.
 
 A more general noncanonical theory can change the radial mass relation, the off-shell neutral vertex or the spectrum of exchanges. The exact variance bound assumes a single undressed neutral exchange of the specified strength and an angle-independent extra vector amplitude. The stability and scattering calculations assume the displayed canonical potential. Distinguishing these scopes makes the model testable without assigning the exclusions to confinement or supersymmetry in general.

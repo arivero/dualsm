@@ -526,27 +526,7 @@ The last inequality follows by squaring the individual upper bounds with weights
 
 ### Can a projected spin multiplet supply the down tensor?
 
-The portal with three nonzero components of the dual vector can leave exactly the complementary three Cartan weights light. On an outer consecutive triple the compressed raising map has coefficients $\sqrt5,\sqrt8$ up to orientation. A generic Vandermonde kernel does not select this triple. The Hilbert-space quotient $4\|R^2\|_F^2/\|R\|_F^4$ is $160/169$ for these weights, unlike the saturated ten value of one. Similarity of the nilpotent algebras does not give unitary equivalence.
-
-As a sharper optional hypothesis impose a balanced module pairing $S^T D_5=D_5 R$ with $R_{01}=w_1$, $R_{12}=w_2$ positive and other entries zero. The $w_1,w_2$ here are shift coefficients, distinct from the probabilities $w_j$ indexed by quark flavour. The solution and its determinant constraint are
-
-$$
- D_5=\begin{pmatrix}
- 0&0&a'\\0&a'/w_2&c'\\ a'/(w_1w_2)&c'/w_2&d'
- \end{pmatrix},
- \qquad \sqrt{H_{00}}=|a'|=(d s b\,w_1 w_2^2)^{1/3}.             \tag{F5}
-$$
-
-This gives 0.011585 or 0.010712 for the two orientations, exceeding (F4). Dividing both raising coefficients by $\sqrt2$ to compare with the raw spin-one generator still fails. Even two unit shifts require about 0.00443. This excludes these normalizations independently of rephasing or any right-handed frame. The anomaly and rank selection did not require a balanced pairing.
-
-If the spin coefficients carry a common factor $\xi$ the bound becomes $\xi<0.166$ for either orientation as a necessary condition. Additional exact CKM tests follow by eliminating $a',c',d'$ from the Gram matrix,
-
-$$
- \frac{(H^{-1})_{22}}{H_{00}}=\frac{(w_1/w_2)^{2/3}}{(d s b)^{4/3}},\qquad
- \frac{(H^{-1})_{12}}{(H^{-1})_{22}}=-\frac{H_{01}}{H_{00}} .
-$$
-
-Indeed $H_{11}-|H_{01}|^2/H_{00}=H_{00}/w_2^2$ and $H_{12}-H_{10}H_{02}/H_{00}=H_{01}/w_2^2$. These constraints are in the frame with the shift entries real. A free scale or a different projection needs separate treatment. There is no exclusion here of all possible intertwiners.
+A balanced pairing $S^TD_5=D_5R$ with positive entries $R_{01}=w_1$, $R_{12}=w_2$ and all other entries of $R$ zero forces $\sqrt{H_{00}}=(dsb\,w_1w_2^2)^{1/3}$, which violates (F4) for the projected spin-$5/2$ values $\sqrt5,\sqrt8$ in either orientation and for unit shifts. A common factor $\xi$ on the coefficients needs $\xi<0.166$ and must also satisfy $(H^{-1})_{22}/H_{00}=(w_1/w_2)^{2/3}/(dsb)^{4/3}$ and $(H^{-1})_{12}/(H^{-1})_{22}=-H_{01}/H_{00}$ in the frame with real shift entries. Other intertwiners are not excluded.
 
 ## The charged link and a one-direction deformation
 
@@ -626,7 +606,7 @@ $$
  x_+<(A+y_c)t,\qquad |U_{0t}|\le A/t.
 $$
 
-Using the extreme input values gives $|U_{0c}|<0.071$, $|U_{0t}|<0.00259$, $|U_{0u}|>0.997$. With the supplied angles the triangle bounds widen to $0.153<|v_s|<0.297$ and $|v_b|<0.0089$. The down row remains below $0.00192$ while the smaller of the two normalized predictions in (F5) remains above $0.0105$. The endpoint quotient obeys $0.2990<a_0<0.3194$. Using the extrema in the two submatrix bounds and in the residue gives the conservative box
+Using the extreme input values gives $|U_{0c}|<0.071$, $|U_{0t}|<0.00259$, $|U_{0u}|>0.997$. With the supplied angles the triangle bounds widen to $0.153<|v_s|<0.297$ and $|v_b|<0.0089$. The down row remains below $0.00192$ while the smaller balanced-pairing value $(dsb\,w_1w_2^2)^{1/3}$ remains above $0.0105$. The endpoint quotient obeys $0.2990<a_0<0.3194$. Using the extrema in the two submatrix bounds and in the residue gives the conservative box
 
 $$
  \boxed{0.003758<y_m<0.004154,\qquad 8.80<|g_l|^2/y_l^2<11.18}.

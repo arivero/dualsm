@@ -48,15 +48,7 @@ The distinct spin-one versus spin-zero **light-pair** subtraction is $(M_{\Sigma
 
 ### Does the lepton normalization predict bottom?
 
-Test first an exact common finite-mass gap. The measured differences from $A_\ell$ are $-0.626$ MeV for charm and $-7.734$ MeV for bottom. Before including the lepton uncertainty, conservative linear error bounds on the two gaps are 0.185 and 0.329 MeV. Their ratios to $H_N$ are 1.00080 and 0.97809. Try the natural escape suggested by heavy-quark symmetry. Use an observable heavy-mass coordinate $x_Q=1/\bar M_Q$ with $\bar M_Q$ in GeV and posit $\Delta_Q=A_\ell+b x_Q$. Replacing $1/m_Q$ by $1/\bar M_Q$ is a leading-power choice. Matching coefficients, logarithmic effects and higher powers are omitted in this specific two-term model. Fix its one slope from charm. The bottom value then follows without using the bottom **baryon** mass in the calibration:
-
-$$
-\Delta_b^{\mathrm{calc}}=A_\ell+
- \frac{\bar M_c}{\bar M_b}(\Delta_c-A_\ell)=313.6174\ \mathrm{MeV},
-\qquad \Delta_b-\Delta_b^{\mathrm{calc}}=-7.5011\ \mathrm{MeV}.
-$$
-
-For $X=\bar M_c$, $Y=\bar M_b$, write the residual as $R=M_{\Lambda_b}-Y-A_\ell-(X/Y)(M_{\Lambda_c}-X-A_\ell)$. Its derivatives in $(M_{\Lambda_b},M_{\Lambda_c},A_\ell,X,Y)$ are $(1,-X/Y,X/Y-1,(2X-M_{\Lambda_c}+A_\ell)/Y,-1+X(\Delta_c-A_\ell)/Y^2)$. Using $\sigma_R\leq\sum_i|\partial_i R|\sigma_i$ for arbitrary input correlations gives **0.407 MeV** as an upper bound on its linearized experimental standard uncertainty. The mismatch rules out this fixed-intercept affine law at that accuracy. The numerical test is retrospective. Both gaps were published before this calculation.
+An exact common gap misses $A_\ell$ by $-0.626$ MeV at charm and $-7.734$ MeV at bottom, against linear error bounds of 0.185 and 0.329 MeV before lepton uncertainty. With $x_Q=1/\bar M_Q$ and $\bar M_Q$ in GeV, the leading-power affine law $\Delta_Q=A_\ell+b\,x_Q$ fixed at charm gives 313.617 MeV at bottom, 7.50 MeV above the data. The input uncertainty is at most 0.407 MeV. The test is retrospective.
 
 Two further fits show what more spectroscopy could decide. Freeing the affine intercept gives $\Delta=301.9175+22.3099x$ in MeV, with $x$ in GeV$^{-1}$. The two points determine both coefficients. Its static extrapolation is 17.1 MeV below the quoted lattice central value, whose systematic error is unquantified here. Alternatively fix the intercept to $A_\ell$ again and add a quadratic term. This is a scout fitted to the charm and bottom data:
 

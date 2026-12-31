@@ -73,17 +73,7 @@ $$
 
 The [measured masses](https://pdg.lbl.gov/2026/tables/rpp2026-sum-leptons.pdf) give a quotient within $1.2\times10^{-5}$ of $\frac23$ at two standard deviations of the tau mass. If the relation holds for these pole masses, $|ac/b^2|\lt1.5\times10^{-4}$, four orders of magnitude below (2). The quotient of masses run to a high scale differs from $\frac23$ by about $10^{-3}$. The bound is then of order $10^{-2}$ and still excludes (2).
 
-For the exchange potential (3) is out of its range, and the exact equations decide. In the even form they read
-
-$$
- P(s+h_i)-P(s-h_i)=\nu\quad(i=1,2,3),\qquad \sum_i\left[P(s+h_i)+P(s-h_i)\right]=0,\qquad\sum h_i=0 .
-$$
-
-With $A_i,B_i$ the square roots of $\mu^2-4\kappa(s\pm h_i)$, the sum $A_i^2+B_i^2$ and the difference $A_i-B_i$ are the same for the three $i$. So $A_i+B_i$ is the same up to a sign, and $h_i$ is proportional to it. So each $h_i$ equals $+k$ or $-k$ with one number $k$. Three such numbers add to zero only for $k=0$, and every $h_i$ vanishes. The cubic solution has its centre at $|s|=\mu^2/2\kappa$, outside the radius $\mu^2/4\kappa$ in which the expansion converges.
-
-A quartic coupling $\frac\lambda4\operatorname{tr}P^4$ of the adjoint changes (2) to $2-\lambda\mu/\kappa^2$. At $\lambda=2\kappa^2/\mu$ the quartic term vanishes. The quintic term then has $d\thinspace a^2/b^3=-5$ and shifts $w/S^2$ by $\frac{3a^2d}{8b^3}=-\frac{15}8$ at first order. So one tuned coupling does not rescue the exchange.
-
-The exclusion assumes that the exchange is the only source of the quadratic term. An independent term $\frac{a_0}2\operatorname{tr}Y^2$, for example from a second adjoint without a cubic coupling, gives $ac/b^2=2(1-a_0\mu)$. The centre of the solution moves to $|s|=|1-a_0\mu|\thinspace\mu^2/2\kappa$, inside the radius of convergence. The lepton masses then require $|1-a_0\mu|\lt0.75\times10^{-4}$. The two quadratic terms have to cancel to this accuracy.
+For the exchange potential the expansion (3) is outside its range. The exact equations force $h_i=0$ for every $i$, so the octet solution disappears. A quartic coupling $\frac\lambda4\operatorname{tr}P^4$ tuned to $\lambda=2\kappa^2/\mu$ removes the quartic term but leaves a first-order quintic shift of $w/S^2$ by $-\frac{15}8$. An independent quadratic term $\frac{a_0}2\operatorname{tr}Y^2$ can meet the lepton mass test only if $|1-a_0\mu|\lt0.75\times10^{-4}$.
 
 **Consequence.** The norm $w=S^2$ needs every single-trace term of degree four or higher to be absent or suppressed at $s=-a/2b$. Any function of $\operatorname{tr}Y^2$ may be added: the second equation minus $2S$ times the first gives $w=S^2$ as before. Other quartic terms with several traces, such as $\operatorname{tr}Y\operatorname{tr}Y^3$, need their own estimate. For an elementary nonet the cubic term is the last renormalizable one. A quartic $c_4\operatorname{tr}Y^4/4M_\ast$ from a higher scale is harmless if the nonet mass satisfies $a/M_\ast\lt1.5\times10^{-4}\thinspace b^2/|c_4|$.
 

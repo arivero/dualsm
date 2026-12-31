@@ -191,37 +191,7 @@ In the isotriplet, strange and neutral octet directions these are $0.87273,0.531
 
 # 7 · Can the radial response select the mass?
 
-Keep the original soft mass $s_d^2\|\Phi\|^2$. Along the determinant surface let $v=(u,u,r/u^2)$ and $b=r/u^2$. The dimensionless inverse-metric norm of the cofactor is
-$$
- D(u)=\frac{u^2(2u^4w+u^2 b^2w+u^2+2b^2)}
- {4u^4w^2+4u^2w+b^2w+1}.
-$$
-For shifted quark sources $(L,L,S)$ the radial potential divided by $a^2$ is
-$$
- -\mu^2\frac{D(1)^2}{D(u)}+s_d^2(2u^2+b^2)
- -2t_0(2Lu+Sb)-2\ell(2Lub+Su^2).
-$$
-As in the companion, put $E=\frac12\partial_u(V/a^2)$ and $A=E_u$. Stationarity at $u=L=1,S=q$ gives, in GeV units,
-$$
- s_d^2=0.578625-0.228810\,\mu^2,\qquad
- A=11.46803-7.52661\,\mu^2.
-$$
-
-## Required stiffness
-
-Use the logarithmic coordinates $Y=(\log(M_\pi/F_\pi),\log(M_K/F_\pi))$. Set $\alpha=\partial_uY$, $\beta=\partial_u\log R$. In the shifted configuration take
-$$
- \begin{aligned}
- F_\pi &=2au\sqrt{1+wb^2},&\quad F_K&=a(u+b)\sqrt{1+wu^2},\\
- M_\pi^2&=\frac{L(t_0+\ell b)}{u(1+wb^2)},&
- M_K^2&=\frac{(L+S)(t_0+\ell u)}{(u+b)(1+wu^2)} .
- \end{aligned}
-$$
-With $\sigma_K$ from the lattice interpolation and $\sigma_\pi$ from the model's slope ratio, the remaining derivative requires
-$$
- A=-4(1+q)(rt_0-\ell)(\beta-\sigma\cdot\alpha)/\sigma_K=13.25490 .
-$$
-The inferred $\mu^2$ is negative. The response fails a test independent of the lepton assignment. One can raise $A$ by adding an invariant quadratic in the displaced radial norm. Its coefficient is then new input. A quartic in the scalar fields alone can also spoil loop cancellations. We next resolve the kinetic term with complete multiplets.
+Keeping the soft mass $s_d^2\|\Phi\|^2$, stationarity of the radial potential gives the stiffness $A=11.46803-7.52661\,\mu^2$ in GeV units, while the lattice response $\sigma_K=0.4032$ with the model's $\sigma_\pi$ requires $A=13.25490$. The inferred $\mu^2$ is negative at central inputs, whatever the lepton assignment. An invariant quadratic in the displaced radial norm can raise $A$, with a new coefficient. A quartic in the scalar fields alone can spoil loop cancellations. We next resolve the kinetic term with complete multiplets.
 
 <!-- page -->
 
@@ -278,55 +248,13 @@ Thus $f_-=-2F_b(1,-\zeta)[{\cal B}(d_S,-\zeta)-t I]^{-1}G$. The two pole numerat
 
 # 10 · A tower cannot dilute the light vertex arbitrarily
 
-Allow any number of copies with $M_j\ge M_0>M_K$. In one flavour channel let $A=(1,\alpha_1,\ldots)$ be the supersymmetric zero-mode direction and $B=(1,b_1,\ldots)$ the light scalar direction. Assume one common gauge charge, finite norms and an unchanged light fermion. Rephase each heavy field so $\alpha_j\ge0$. If only the original scalar receives a squared-mass insertion, $b_j/\alpha_j=(1-t/M_j^2)^{-1}$ for its pole $t$.
-
-Regard these ratios, including the first ratio one, as a variable $X$ with probabilities proportional to $A_j^2$. For $1\le X\le d$,
-$$
- \frac{|\langle A,B\rangle|^2}{\|A\|^2\|B\|^2}
- =\frac{(E X)^2}{E X^2}\ge\frac{4d}{(1+d)^2}
- =1-\left(\frac{t}{2M_0^2-t}\right)^2 ,
- \qquad d=\frac{1}{1-t/M_0^2}.
-$$
-Indeed $(X-1)(X-d)\le0$ bounds the second moment and the minimum over the mean is elementary. For $M_0=1$ GeV the pion retains at least 99.9915% and the kaon 98.0578% of the pointlike gauge strength. In §9 the corresponding values are 99.9962% and 99.4317%.
-
-This comparison concerns the direction of the fermionic zero mode. A mass deformation preserving it has the same projection. It excludes heavy cofactor mixing alone as a source of the tiny vertex needed for an open [photino decay](COMPOSITE-PHOTINO.md). Further fermion mixing or a gauge interaction outside the supersymmetric sector changes the problem.
-
-## The measured angle also costs coupling
-
-Apply the same inequality to the pion and kaon scalar directions. Their component ratios are $1$ and $r(M_j^2-k)/(M_j^2-p)$. For $r\ge1$ the ratio of largest to smallest is at most $\max(r,(M_0^2-p)/(M_0^2-k))$. The measured overlap requires a range ratio at least
-$$
- r_*=\frac{1+\sqrt{1-f^2}}{1-\sqrt{1-f^2}}=1.67417 .
-$$
-For $M_0\ge0.8$ GeV this forces $r\ge r_*$.
-
+For any number of copies with $M_j\ge M_0>M_K$, one common gauge charge, an unchanged light fermion and a squared-mass insertion only on the original scalar, a channel with pole $t$ keeps a fraction $(\mathbb E X)^2/\mathbb E(X^2)\ge4d/(1+d)^2=1-[t/(2M_0^2-t)]^2$ of the pointlike gauge strength, $d=1/(1-t/M_0^2)$. Here $X$ is the scalar-to-fermion component ratio weighted by squared zero-mode components. The bound is 98.0578% for the kaon at $M_0=1$ GeV. Cofactor mixing alone cannot produce a tiny [photino](COMPOSITE-PHOTINO.md) vertex. Further fermion mixing or a gauge interaction outside the supersymmetric sector changes the problem.
 
 <!-- page -->
 
 # 11 · Why adding more weak copies does not help
 
-Write $A=\sum (g_j a/M_j)^2$, $\beta=1-[k/(M_0^2-k)]^2$. For the pion, Cauchy gives $L_\pi^2\le1+r^2A$. For the kaon, $L_K$ is the projection of the unnormalized zero mode on the normalized light scalar. By the least-squares characterization, the lost squared length is at most the squared difference of the two unnormalized vectors,
-$$
- 1+A-L_K^2\le\sum_j |b_j-\alpha_j|^2\le(1-\beta)A .
-$$
-Since $2R L_\pi=(1+r)L_K$,
-$$
- A\ge\frac{(1+r)^2-4R^2}{4R^2r^2-\beta(1+r)^2}.
-$$
-The denominator is positive here. Differentiation gives at most one interior maximum on $r\ge r_*$. Use the smaller of the values at $r_*$ and infinity. Now
-$$
- \sqrt{\sum g_j^2}\ge\frac{M_0(1+r_*)}{R F_\pi}\sqrt{A(1+\beta A)}.
-$$
-
-| $M_0$ in GeV | Lower bound on $\sqrt{\sum g_j^2}$ | $4\sum g_j^2/(16\pi^2)$ at least |
-|---:|---:|---:|
-| 0.8 | 7.40 | 1.38 |
-| 1.0 | 10.47 | 2.77 |
-| 1.2 | 12.98 | 4.27 |
-| 1.5 | 16.46 | 6.86 |
-
-Each original meson component occurs in four cubic cofactor monomials per copy. The last column is their positive contribution to the usual one-loop chiral anomalous dimension in canonical coordinates, using [Martin, §6.5](https://arxiv.org/abs/hep-ph/9709356). It signals loss of perturbative control. Other interactions may affect the anomalous dimension.
-
-The bound applies if these tree overlaps explain the **whole** observed deficit. A continuum, chiral loops, vector states, a mass term for the additional scalars or a different tensor can share the deficit. The bound motivates obtaining the spectral weight directly.
+If tree overlaps with heavier cofactor nonets at $M_j\ge M_0$ explain the whole deficit on the $r\ge1$ branch, the measured overlap $f$ forces $r\ge r_*=(1+\sqrt{1-f^2})/(1-\sqrt{1-f^2})=1.67417$ and lower bounds on $\sqrt{\sum_j g_j^2}$ of 7.40, 10.47, 12.98, 16.46 for $M_0=0.8$, 1.0, 1.2, 1.5 GeV, with one-loop factor $4\sum g_j^2/(16\pi^2)\ge1.38$ to 6.86. A continuum, chiral loops, vector states, a mass term for the additional scalars or a different tensor can share the deficit.
 
 <!-- page -->
 

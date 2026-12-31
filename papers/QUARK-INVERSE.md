@@ -398,7 +398,7 @@ $$
  \left[\frac{h+l}{u+h}+\frac{(u-l)(h-u)}{(a-1)u(u+h)}\right]
  \ \ge\ \frac{(1-U)(h+l)}{(1-l)(U+h)} .
 $$
-Thus the squared sine of the tilt from the middle axis, $w_1+w_3$, must exceed at least this last lower bound. At the central quark inputs $a_*=281$ gives $U<0.00009916/q$ and $u>0.01168$. Throughout the stated input box $a_*=367$ gives $U<0.00013001/q$, $u>0.00682$. This inequality keeps $q$ symbolic until the comparison. These directions are in the arithmetic eigenbasis. The components recovered in the numerical rank-one quark search are in the up-seed eigenbasis and do not give $w_i$ without an additional alignment hypothesis.
+Thus the squared sine of the tilt from the middle axis, $w_1+w_3$, must exceed at least this last lower bound. At the central quark inputs $a_*=281$ gives $U<0.00009916/q$ and $u>0.01168$. Throughout the stated input box $a_*=367$ gives $U<0.00013001/q$, $u>0.00682$. This inequality keeps $q$ symbolic until the comparison. These directions are in the arithmetic eigenbasis. The components printed by [`scripts/quark_phase.cpp`](../scripts/quark_phase.cpp) in the numerical rank-one quark search are in the up-seed eigenbasis and do not give $w_i$ without an additional alignment hypothesis.
 
 ## A first numerical solution for a single real down pair
 
@@ -502,32 +502,7 @@ The angles are in radians. A dash means the central electron and tau require a n
 
 ### Local response and orientation
 
-For each of the twelve marginal errors separately, displace the associated input by plus and minus $10^{-4}$ of its quoted standard deviation and continue the root on the same sign branch. Sum the absolute centered derivatives in units of one marginal standard deviation. These are local first-order sensitivities to a rectangular input perturbation. They are neither an enclosure of finite nonlinear changes nor an inferred confidence level. The threshold margin is $a-a_*$. Branch 15 is especially sensitive to crossing the endpoint threshold. A sign change under a finite variation must be handled by recomputing the existence test. The singular axes and degeneracies have not been continued across the whole error box.
-
-Use $w_i=v_i^2$ in the up seed frame. The final three columns give the respective sensitivities of the margin, middle Yukawa and heavy strength.
-
-| ID | $w_1$ | $w_2$ | $w_3$ | $\det J$ | Margin | $S_a$ | $S_y$ | $S_H$ |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 | 0.7559078 | 0.1632748 | 0.0808175 | 3.0642e+01 | 119.5960 | 18.9253 | 0.0000957208 | 0.003290 |
-| 2 | 0.8849033 | 0.0636534 | 0.0514433 | 8.7308e+01 | 6.5731 | 6.0737 | 0.0000571258 | 0.009591 |
-| 3 | 0.6223151 | 0.1820493 | 0.1956356 | -3.7559e+00 | 11.0421 | 4.8010 | 0.0000431487 | 0.025211 |
-| 4 | 0.7625096 | 0.2200934 | 0.0173971 | 6.6584e+01 | 39.3628 | 10.7687 | 0.0000773133 | 0.004219 |
-| 5 | 0.1889199 | 0.7160531 | 0.0950271 | -5.1769e+00 | 61.4805 | 6.3061 | 0.0000403831 | 0.004827 |
-| 6 | 0.0248387 | 0.7142871 | 0.2608742 | 6.2632e+01 | 82.5276 | 7.5210 | 0.0000438629 | 0.003202 |
-| 7 | 0.0710822 | 0.0280035 | 0.9009143 | -2.5453e+02 | 93.0091 | 4.8580 | 0.0000275836 | 0.003477 |
-| 8 | 0.0297541 | 0.4242116 | 0.5460344 | -1.7868e+01 | 96.1008 | 4.9793 | 0.0000279527 | 0.006532 |
-| 9 | 0.1137498 | 0.7660136 | 0.1202366 | 8.5953e+01 | -12.0182 | 3.3814 | — | 0.018463 |
-| 10 | 0.1078545 | 0.7927825 | 0.0993630 | -2.6883e+02 | -15.4058 | 2.4246 | — | 0.015406 |
-| 11 | 0.6252708 | 0.3611878 | 0.0135413 | 8.2502e+01 | 49.5846 | 10.1499 | 0.0000686503 | 0.003941 |
-| 12 | 0.1666581 | 0.7936271 | 0.0397149 | -2.4883e+01 | 68.7553 | 5.2476 | 0.0000326406 | 0.005089 |
-| 13 | 0.0415839 | 0.6637780 | 0.2946381 | 2.9616e+01 | 97.4648 | 4.3340 | 0.0000243467 | 0.004123 |
-| 14 | 0.6411043 | 0.2483675 | 0.1105282 | 9.3444e+00 | 142.4183 | 12.6701 | 0.0000604431 | 0.008313 |
-| 15 | 0.8982049 | 0.0540027 | 0.0477923 | 1.5612e+02 | 1.0208 | 4.8238 | 0.0000483960 | 0.010615 |
-| 16 | 0.5427838 | 0.1889938 | 0.2682223 | -9.8122e+00 | 7.7983 | 3.8275 | 0.0000355713 | 0.022455 |
-| 17 | 0.1355015 | 0.7279701 | 0.1365285 | 3.0220e+01 | -8.5773 | 3.9700 | — | 0.021624 |
-| 18 | 0.0999663 | 0.8151221 | 0.0849116 | -1.8735e+02 | -17.4681 | 1.9888 | — | 0.015499 |
-| 19 | 0.0548151 | 0.3544933 | 0.5906916 | -1.2056e+01 | 80.7991 | 8.2887 | 0.0000485814 | 0.010436 |
-| 20 | 0.0572228 | 0.0213237 | 0.9214535 | -2.8545e+02 | 92.5182 | 7.0688 | 0.0000397728 | 0.003640 |
+Local first-order sensitivities to the twelve marginal errors, with $w_i=v_i^2$ in the up seed frame and $\det J$ for each root, are printed by `scripts/quark_phase.cpp`. The summed sensitivity $S_y$ of the middle Yukawa stays below $9.6\times10^{-5}$ on all sixteen branches that admit the two lepton endpoints. Branch 15 has threshold margin $a-a_*=1.02$ with margin sensitivity $S_a=4.8$, so it can cross the endpoint threshold inside the input box. These sensitivities give no finite-error enclosure.
 
 ## Comparison after fixing the equations
 

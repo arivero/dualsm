@@ -6,7 +6,7 @@ A complex kinetic term can carry a physical quark phase while leaving the holomo
 
 Under equal direction cosines and universal lepton doublet normalization, the same construction bounds the middle Yukawa from above by the ordinary positive Koide value. The inequality is strict for a nonzero boost. Once the quark and quintic measurements fix the common boost, the electron and tau fix the unordered lepton root shape uniquely whenever the branch exists. This uses additional observables. There are three distinct levels of quark constraint.
 
-1. With real diagonal seeds a single complex orthogonal transformation generates a nonzero weak CP invariant on an open set. An equal-component orientation fixed by two family tensors fails the third-family mixing benchmark under the stated lepton assumptions. We give an all-orders bound rather than extrapolating a small kinetic correction.
+1. With real diagonal seeds a single complex orthogonal transformation generates a nonzero weak CP invariant on an open set. An equal-component orientation fixed by two family tensors fails the third-family mixing benchmark under the stated lepton assumptions. We record an all-orders bound.
 2. With the same frame and a real diagonal down seed, one complex mixing row obeys a phase test around a triangle. When its three off-diagonal entries are nonzero and the test passes, the heavy mass ratio is fixed by the reconstructed matrix.
 3. With an arbitrary real down seed, a single complex mixing row suffices to realize any positive down Gram matrix. We compute the least heavy mass ratio. The added freedom can fit the quarks, so the physical restriction concerns the heavy sector.
 
@@ -148,56 +148,7 @@ with equality only at zero boost. The sign follows by factoring the same quadrat
 
 ## A uniform hierarchy bound on the equal-component branch
 
-Take $\hat n_i^2=1/3$ in the common eigenbasis of the positive $B$ and real diagonal quark seeds. Signs and permutations of the quark seeds are free. Put $E=e^{2|t|}$ and $a=(1+E+E^{-1})/3$. Every row and column of $g$ has squared norm $a$. The vectors $v_i=g e_i$ have pairwise squared normalized overlap $1-1/a$. Indeed the corresponding principal two-minor of $g^2$ is the complementary diagonal of $g^{-2}$, equal to $a$. Thus projecting any $v_j$ with $j\ne i$ orthogonally to $v_i$ leaves norm one.
-
-Use only the [archived central benchmark](https://github.com/arivero/chatpublic/blob/0cf5c09398c62e070fedd96f1d4ad98464de3a1b/discussions/2026-12-24-hexagon-survey/2026-12-26/32/six-masses/muon.tex#L95-L117) at $2\times10^{16}$ GeV with a 3 TeV threshold and $\tan\beta=30$. The comparison assumes the printed rounding and no further matching shifts.
-
-**The electron and tau bound the boost.** Take universal doublet normalization. For $Y_e\propto g^T B^2$ and $b_-\le b_0\le b_+$ the norms of the largest column of $Y_e$ and the largest row of its inverse give
-$$
- \frac{y_e}{y_\tau}\le\frac1a\left(\frac{b_-}{b_+}\right)^2
- \le\frac1a\left(\frac{2-\sqrt2}{2+2\sqrt2}\right)^2 .
-$$
-The normalized roots $z=b/\operatorname{tr}B$ sum to one and have sum of squares $2/3$. At fixed largest root $m\ge 2/3$, the sum of squares is at most $m^2+(1-m)^2$, so $m\ge(1+1/\sqrt3)/2$. The smaller root $[1-m-\sqrt{1/3+2m-3m^2}]/2$ increases to its maximum where the two smaller roots coincide, $m=(1+\sqrt2)/3$. The ratio of this root to $m$ also increases, by differentiating the displayed expression. With $y_e/y_\tau=2.1128/7889$ the result gives $a<55$, $E<165$.
-
-**Top direction.** Order the up seeds by absolute magnitude $|u_1|\le |u_2|\le |u_3|$ and put
-$$
- x=y_c/y_t<0.00277,\quad y=y_u/y_c<0.002,\quad
- F=y_t/|u_3|,\quad G=|u_1|/y_u,\quad R=F/G .
-$$
-Since $g^Tug$ is similar to $u$, $F,G\ge1$. The determinant gives
-$$
- p=|u_2/u_3|=x RF,\qquad r=|u_1/u_2|=yG/R,\qquad q=pr=xy FG .
-$$
-For any real diagonal $U$ one has
-$$
- \|g^T U g\|_F^2=a^2\sum_i U_i^2-(a^2-1)\sum_{i<j} U_i U_j .
-$$
-Indeed $\mathrm{Re}[(g^2)_{ij}^2]=(1-a^2)/2$ for all $i\ne j$ by the explicit boost. The maximum over $|U_i|\le1$ occurs at a cube vertex by convexity and is at most $4a^2$. Apply this to both the up matrix and its inverse. Thus $F,G\le2a<110$ and
-$$
- \frac{F^2}{a^2}\le 1+p+p^2+2q+q^2,\qquad
- \frac{G^2}{a^2}\ge \frac{1-r-q}{1.00001}.
-$$
-For the second inequality the positive remainder $r^2+q^2-rq$ was dropped and the squared Frobenius norm of the inverse was divided by the squared largest singular value, giving $1+y^2+x^2y^2<1.00001$.
-
-These inequalities give $R<1.3$ without solving for any seeds. If $R\ge1.5$, use $p<0.305R$, $r<0.22/R^2$, $q<0.068/R$ to get
-$$
- (R^2-0.22-0.068R)/1.00001 < 1+0.305R+(0.305 R)^2+2(0.068/1.5)+(0.068/1.5)^2.
-$$
-This fails already at $1.5$ and the difference increases. Now if $1\le R<1.5$, the upper bound on $F^2/a^2$ gives $G\le F<74$ using $p<0.458$, $q<0.068$. Repeat the displayed comparison for $R\ge1.3$ with $0.305,0.22,0.068,1.5$ replaced by $0.205,0.148,0.031,1.3$ respectively. It fails again. Therefore $R+yG<1.448$ for $R\ge1$ and $<1.22$ otherwise.
-
-Let $\delta(v,w)$ denote the sine of the angle between complex lines, the operator norm of the difference of their unit projectors. For the physical top direction $t_L$, project $Y_u^\dagger$ orthogonally to $v_3$. The third summand drops out and the two others have norms $\sqrt a |u_j|$. Thus
-$$
- \delta(t_L,v_3)\le \sqrt a (|u_1|+|u_2|)/y_t=\sqrt a\,x(R+yG).
-$$
-
-**Bottom direction.** Reorder the down seeds independently and write $v_b^0$ for the column belonging to their largest magnitude $d_3$. Since $Y_d^\dagger Y_d=\sum d_i^2 v_i v_i^\dagger$,
-$$
- \delta(b_L,v_b^0)\le \sqrt a(d_1^2+d_2^2)/y_b^2,\qquad
- y_b^2\le a(d_3^2+d_2^2+d_1^2),\qquad y_s^2 y_b^2\ge a d_2^2 d_3^2 .
-$$
-The last inequality uses the squared exterior norm of the two largest seed rows. Hence $d_2^2\le3 y_s^2$ and $d_2^2/d_3^2\le9a(y_s/y_b)^2$. Substitute this once more to obtain $d_2^2\le[1+18a(y_s/y_b)^2] y_s^2$. The smallest singular value inequality gives $d_1^2\le E y_d^2$.
-
-With $y_s/y_b=103/6000$ and $y_d/y_b=5.2/6000$, the sum of the two angular errors is below $0.034$. The distance $\delta(t_L,b_L)=\sqrt{1-|V_{tb}|^2}$ is therefore either below $0.034$ or above $1/\sqrt{55}-0.034>0.100$, depending on whether the largest seed labels agree. The reference angles $0.03823,0.00337$ give $0.03837$ between the intervals. This excludes the specified tree texture at these central inputs, for every boost and every allowed root angle. A nonuniversal lepton doublet metric, an independent quark tensor, threshold shifts or changing the orientation can invalidate the comparison.
+With $\hat n_i^2=1/3$, $E=e^{2|t|}$, $a=(1+E+E^{-1})/3$ and universal doublet normalization, $y_e/y_\tau\le a^{-1}[(2-\sqrt2)/(2+2\sqrt2)]^2$, so the central benchmark $y_e/y_\tau=2.1128/7889$ forces $a<55$, $E<165$. For real diagonal quark seeds $\sqrt{1-|V_{tb}|^2}$ then lies below $0.034$ or above $0.100$ for every boost and root angle, against the reference $0.03837$. This excludes the tree texture at these central inputs. A nonuniversal lepton doublet metric, an independent quark tensor, threshold shifts or another orientation can invalidate the comparison.
 
 ## A real down correction and its discriminating test
 
