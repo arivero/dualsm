@@ -64,7 +64,13 @@ The five masses depend on $\bar m,|f|,R$. Elimination of these gives the two rel
 
 For $f=0$ the octet scalar has $2\bar m^2$, as in the $SU(2)$ formula (2.40) of the reference. Its text prints a factor $\frac12$ for $SU(N)$, where we find $2$.
 
-**General form.** The two baryon rows of the table hold for every light multiplet without a supersymmetric mass, with a number $R$ of its own, at a stationary point of $k$ in any theory whose soft terms enter through one superfield $S$. Each Goldstone boson has $R=1$. A multiplet whose conjugate representation is absent from the light spectrum has $R=0$. A [note on protected odd states](https://github.com/arivero/chatpublic/blob/main/discussions/2026-10-11-quark-antiquark-open-string/blackboard/029_protected_odd_state.md) contains the proof. The octet therefore calibrates $f$ and $\bar m$ without any information on $k$.
+**General form.** The two baryon rows of the table hold for every light multiplet without a supersymmetric mass, with a number $R$ of its own, at a stationary point of $k$ in any theory whose soft terms enter through one superfield $S$. Each Goldstone boson has $R=1$. A multiplet whose conjugate representation is absent from the light spectrum has $R=0$. The octet therefore calibrates $f$ and $\bar m$ without any information on $k$.
+
+*Proof.* Let $k$ be invariant under the flavour group, with positive metric, and stationary at the vacuum, and let $X^i$ be the holomorphic vector field of a symmetry, $k_iX^i+k_{\bar\imath}\bar X^{\bar\imath}=0$. Its derivative at the stationary point is $k_{ij}X^i+k_{j\bar\imath}\bar X^{\bar\imath}=0$. The antilinear map $v^i\mapsto k^{i\bar\jmath}\thinspace\overline{k_{jl}v^l}$ therefore sends $X$ to $-X$ and $iX$ to $iX$, so every Goldstone boson has $R=1$. If the conjugate representation of the unbroken group is absent from the light spectrum, the invariant tensor $k_{ij}$ vanishes on that multiplet and $R=0$. For one canonically normalized multiplet write $k=|\phi|^2+\frac12R(\phi^2+\bar\phi^2)$ and take $f$ real. Elimination of $F=-f(\phi+R\bar\phi)$ gives
+$$
+ V=(\bar m^2+f^2R^2)|\phi|^2+\tfrac12R(\bar m^2+f^2)(\phi^2+\bar\phi^2),
+$$
+which gives the two scalar masses upon separating real and imaginary parts. The spinor term in (3) gives $m_{\psi B}=|f|R$, completing the two baryon rows of the table. $\square$ First written in [note 029 of chatpublic](https://github.com/arivero/chatpublic/blob/main/discussions/2026-10-11-quark-antiquark-open-string/blackboard/029_protected_odd_state.md), section 2.
 
 ## 4. Consequences
 
