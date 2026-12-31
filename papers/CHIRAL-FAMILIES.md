@@ -1,5 +1,7 @@
 # Three chiral families from a bound on the visible gauge coupling
 
+**1 January 2027.** [The general quintic argument](QUINTIC-FLAVOUR.md) shows that the family-plane zero below follows from the holomorphic SU(5) tensor for commuting fields. Confinement selects the coefficients.
+
 **Conditional construction for [DualSM #26](https://github.com/arivero/dualsm/issues/26), 26 December 2026** · [PDF](CHIRAL-FAMILIES.pdf)
 
 [Exact checks](../scripts/chiral_families.py) run with `python3 scripts/chiral_families.py` from the repository root.

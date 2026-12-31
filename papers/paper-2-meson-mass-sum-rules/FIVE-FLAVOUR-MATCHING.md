@@ -1,5 +1,7 @@
 # Can five-flavour colour duality fix the electromagnetic lepton mass scale?
 
+**1 January 2027.** [Correction and extension of the charged-meson test](https://github.com/arivero/dualsm/issues/41). The full chiral trace doubles the one-loop coefficient in the December version. Two finite-splitting mass tests below also apply to functions of several traces.
+
 The target is $R_\ell=[(m_e+m_\mu+m_\tau)/6]/[\alpha(0)\sqrt{M_Z^2-M_W^2}]=0.9980(3)$. Use the PDG 2026 line-shape inputs recorded for this comparison, $M_W=80.3625(77)$ and $M_Z=91.1879(20)$ GeV, with $\alpha(0)^{-1}=137.035999$. The denominator is $314.4729$ MeV. The lepton pole masses $(0.51099895,105.6583755,1776.93)$ MeV give $313.8499$ MeV in the numerator, hence $R_\ell=0.998019$. Using $(m_p+m_n)/6=312.9729$ MeV gives $0.995230$. [Archived pdgLive inputs](https://github.com/arivero/pdghist/blob/60b4139972ee5a854d97f5cf2db997f2834a72ca/data/2026/electroweak.yaml#L36-L49) · [Lepton inputs](../../scripts/verify_koide_vev.py) · [Thomson coupling](https://physics.nist.gov/cgi-bin/cuu/Value?alphinv)
 
 With independent weak-mass errors the fractional uncertainty is $\sqrt{(M_W\delta M_W)^2+(M_Z\delta M_Z)^2}/(M_Z^2-M_W^2)=0.000347$. Including the $0.09$ MeV tau uncertainty in quadrature gives $R_\ell=0.99802(35)$. Raising $M_W$ by $9$ MeV at fixed $M_Z$ raises $R_\ell$ by about $0.00039$. Comparing the model with this number requires charged-lepton pole masses, two weak poles in the same convention, and the Thomson charge. An independent gauge coupling survives even at fixed strong-sector inputs. [Issue 1](https://github.com/arivero/dualsm/issues/1) · [Electroweak and hadronic definitions](https://explaining-alphaology.al-rivero.chatgpt.site/)
@@ -96,9 +98,9 @@ With the full $S_5$ at the symmetric point, write $P,Q,O$ for the second derivat
 $$
  \kappa_{ij}=\frac{x_if'(x_i)-x_jf'(x_j)}{x_i-x_j},\qquad x_i=h_i^2 .
 $$
-For $f=2\sqrt x$ this is the classical meson metric $1/(h_i+h_j)$, a pair-local example with $C=-1/4$; it belongs to classical meson moduli and is a check of the formula. In canonical normalization write $W_{\rm mag}=y\,Mq\tilde q$ with $N_m=N_f-N_c=2$ magnetic colours, so the magnetic quark mass matrix is $yM\otimes1_{N_m}$. Adding the one-loop chiral correction $K^{(1)}=-(1/32\pi^2)\operatorname{tr}\mathcal M^\dagger\mathcal M\log(\mathcal M^\dagger\mathcal M/\Lambda^2)$ of Grisaru, Roček and von Unge to the canonical $\operatorname{tr}M^\dagger M$ gives $f=x-\epsilon\,x\log x$ up to a linear term, with $\epsilon=N_my^2/32\pi^2$. The canonical term alone gives a flavour-blind metric and $C=0$. The correction is pair-local, and with $g''' =-1/x^2$ for $g=x\log x$ one finds $\partial_{w_a}\partial_{w_j}\kappa=2\epsilon/3$ at the symmetric point, so
+For $f=2\sqrt x$ this is the classical meson metric $1/(h_i+h_j)$, a pair-local example with $C=-1/4$; it belongs to classical meson moduli and is a check of the formula. In canonical coordinates take $W_{\rm mag}=y\,q^T M\tilde q$ with $N_m=2$. In [Grisaru, Roček and von Unge, (3.5) and (4.13)](https://arxiv.org/pdf/hep-th/9605149#page=5) the trace in $K^{(1)}=-(32\pi^2)^{-1}\operatorname{tr}[\mathcal M^\dagger\mathcal M\log(\mathcal M^\dagger\mathcal M/(e\Lambda^2))]$ covers all chiral fields. At zero quark background the quark Hessian for each colour is $y\left(\begin{smallmatrix}0&M\\M^T&0\end{smallmatrix}\right)$. Each singular value occurs twice. Up to linear terms $f=x-\epsilon x\log(x/x_0)$ with $\epsilon=N_m|y|^2/(16\pi^2)$. The mixed derivative of the metric in the two log masses is $2\epsilon/3$ at symmetry. For real $y$,
 $$
- C=-2\epsilon/3+O(\epsilon^2)=-N_my^2/(48\pi^2)=-y^2/(24\pi^2).
+ C=-2\epsilon/3+O(\epsilon^2)=-N_my^2/(24\pi^2)+O(y^4)=-y^2/(12\pi^2)+O(y^4).
 $$
 This is conditional on a perturbative magnetic Yukawa at the magnetic quark masses, on the sign convention of $K^{(1)}$ above, and on negligible nonperturbative Kähler terms from the confining $SU(2)_m$ and higher loops. At $(N_c,N_f)=(3,5)$ the magnetic theory has one-loop coefficient $2N_f-3N_c=1$, close to the lower edge of the conformal window, so a weak magnetic coupling is plausible; its value at the matching scale is an input here. [Effective Kähler potentials, Grisaru, Roček and von Unge](https://arxiv.org/abs/hep-th/9605149)
 
@@ -110,7 +112,7 @@ Since $F_{jk}$ is odd in $x$ and in $y$, $\widehat C_{jk}=H_{jk}$ restricted to 
 
 **Pole masses.** With diagonal quark masses the Cartan flavour charges $e_i$ are exact, and each charged pair $(a,j)$ has its own charge $e_a-e_j$. Different pairs therefore do not mix, and within a pair the two-point matrix of the flavour-labelled operators $M_{aj}$, $M_{ja}^\dagger$ has a pole whose residue identifies the state. Near the symmetric point, with a gapped spectrum, that pole lies below every multiparticle threshold of its charge sector, which starts at least one neutral mass higher, so it is isolated; assume it simple. By the implicit function theorem it is real analytic in $\delta$, and relabelling covariance holds for pole masses as well. The proposition then applies to the six pole masses with its own coefficient $C_{\rm pole}$, which adds momentum-dependent self-energy and, for dynamical $Y$, electromagnetic contributions to the Kähler $C$. Off-diagonal mass terms break the Cartan charges; the poles must then be located in the full two-point matrix and followed by their residues against $M_{aj}$ as the masses split. In both cases the comparison is independent of the absolute scale of issue 1.
 
-**What stays open.** The order of departure is settled in this scope: quadratic, with one coefficient common to both ratios. Its value is a Kähler datum. The effective term gives $C=-\lambda$ with $\lambda$ free, and the one-loop magnetic estimate gives $C=-y^2/(24\pi^2)$ in terms of the magnetic Yukawa at the matching scale. Holomorphy and the duality determine neither number. If $C=0$, a higher-order departure and exact factorization both remain possible. The positive target is a calculation of the meson Kähler metric on the full-rank branch at $(3,5)$, for instance at the magnetic fixed point, that fixes $y$ or the full $C$, or a lattice determination of the four-corner estimator. [Check script (Python 3, standard library)](../../scripts/verify_charged_meson_cross_ratios.py) · [Issue 5](https://github.com/arivero/dualsm/issues/5)
+**What stays open.** The order of departure is settled in this scope: quadratic, with one coefficient common to both ratios. Its value is a Kähler datum. The effective term gives $C=-\lambda$ with $\lambda$ free, and the one-loop magnetic estimate gives $C=-y^2/(12\pi^2)+O(y^4)$ in terms of the magnetic Yukawa at the matching scale. Holomorphy and the duality determine neither number. If $C=0$, a higher-order departure and exact factorization both remain possible. The positive target is a calculation of the meson Kähler metric on the full-rank branch at $(3,5)$, for instance at the magnetic fixed point, that fixes $y$ or the full $C$, or a lattice determination of the four-corner estimator. [Check script (Python 3, standard library)](../../scripts/verify_charged_meson_cross_ratios.py) · [Issue 5](https://github.com/arivero/dualsm/issues/5)
 
 ### The two logarithms at the measured masses
 
@@ -133,6 +135,28 @@ Under a uniform distribution on $[0.3,0.7]$, the chance of falling within $0.000
 At leading order $\Delta_{ds}/\Delta_{db}$ gives 0.44 with the tabulated quark masses and about 0.43 after running the heavy masses to 2 GeV. The two logarithms separately imply $C=-0.064,-0.056$ if extrapolated that far from symmetry. The classical metric $1/(h_i+h_j)$ gives $R_{jk}=(m_u+m_j)(m_c+m_k)/[(m_u+m_k)(m_c+m_j)]$ and a ratio of 0.52, with logarithms $-2.56,-4.96$. Neither calculation explains the observation.
 
 A structure shared with the vector multiplet would have a second consequence. Varying $M_{B_c^*}$ from $M_{B_c}$ to 300 MeV above it gives a vector ratio of 0.10 to 0.14. Reaching $1/2$ would require 11.5 GeV. A pseudoscalar explanation still needs a metric at physical mass ratios that fixes $C$, and matching to the measured poles. Varying the strange or charm mass on the lattice would test whether the ratio stays near $1/2$ or drifts with chiral and heavy-quark scaling. [Issue 46](https://github.com/arivero/dualsm/issues/46)
+
+### Two masses from four at finite splitting
+
+Keep the full-rank Hessian and a two-derivative potential $K=\Phi(x_1,\ldots,x_5)/|\mu|^2$ symmetric in the eigenvalues of $M^\dagger M$, with no explicit flavour-breaking insertions in $K$. This permits products of traces. Write $U_i=x_i\partial_i\Phi$. Perturbing $M_{ij}$ by $z$ moves $x_i,x_j$ by $|z|^2(x_i,-x_j)/(x_i-x_j)$ to quadratic order. Thus $\kappa_{ij}=\kappa_{ji}=(U_i-U_j)/(x_i-x_j)$, also by continuity at coincident eigenvalues. Since $h_i=S/m_i$ on the positive branch, the observable
+$$
+ L_{ij}=\frac{\sinh\log(m_i/m_j)}{m_{ij}^{\rm can}}
+       =\frac{U_j-U_i}{2|\mu|^2 S}
+$$
+is a difference of endpoint values even when each $U_i$ depends on all five masses. In the six charged channels this leaves four independent differences. A spanning tree $ud,us,ub,cd$ fixes the two remaining entries without a Kähler coefficient,
+$$
+ m^{\rm pred}_{cj}=\frac{\sinh\log(m_c/m_j)}{L_{cd}+L_{uj}-L_{ud}},
+ \qquad j=s,b .
+$$
+
+**Two retrospective tests.** Try the additional identification with the six charged pseudoscalars, holding out $D_s$ and $B_c$ from this reconstruction. Use [light masses at 2 GeV](https://pdg.lbl.gov/2026/tables/rpp2026-sum-quarks.pdf) $(2.16,4.70,92.9)$ MeV and the common-scale ratios [charm to strange](https://pdg.lbl.gov/2026/listings/rpp2026-list-c-quark.pdf#page=5) $11.761$ and [bottom to strange](https://pdg.lbl.gov/2026/listings/rpp2026-list-b-quark.pdf#page=5) $53.88$. Applying interval arithmetic to each quoted input range gives conservative envelopes, without a joint confidence interpretation.
+
+| Channel | Predicted MeV | Input envelope in MeV | Measured MeV |
+|---|---:|---:|---:|
+| $D_s^+$ | 235.60 | 202.28 to 282.00 | $1968.351\pm0.069$ |
+| $B_c^+$ | 14.43 | 13.29 to 15.70 | $6274.47\pm0.32$ |
+
+These masses fail the canonical identification. The relation tests the kinetic hypothesis much more directly than the ratio of logarithms. A separate mass spurion in the metric, a modified holomorphic Hessian or momentum-dependent pole matching can change it. For example, at a fixed background a diagonal metric increment $\Delta\kappa_{ij}=\lambda(m_i^2+m_j^2)/m_0^2$ from left and right mass insertions changes $L_{ij}$ by a term proportional to $(x_i-x_j)(m_i^2+m_j^2)$, whose rectangle need not vanish. Varying the two rectangles separately tests this escape. [Numerical inputs and bounds](../../scripts/verify_cross_ratio_observation.py)
 
 ## A common low-energy counterexample
 

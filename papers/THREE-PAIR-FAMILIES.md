@@ -106,8 +106,10 @@ It is positive for moderate couplings.
 
 | Couplings | Diquarks | Mesons | $\delta$ |
 |:--|:--|:--|--:|
-| $y_d=1,\ y_u=0$ | $QD_A$ 0.0089, $QD'$ 0.0155, $QU$ 0.0189, $QQ$ 0.0308 | $Q\bar D'$ 0.0111, $Q\bar U$ 0.0136, $Q\bar Q$ 0.0261, $Q\bar D_1$ 0.0286 | 0.0096 |
-| $y_d=y_u=1$ | $QU_S$ 0.0034, $QD_A$ 0.0089, $QU_A$ 0.0123, $QD'$ 0.0155, $QQ$ 0.0253 | $Q\bar U$ 0.0025, $Q\bar D'$ 0.0111, $Q\bar Q$ 0.0206, $Q\bar D_1$ 0.0286 | 0.0106 |
+| $y_d=1,\ y_u=0$ | $QD_A$ 0.0089, $QD'$ 0.0155, $QU$ 0.0189, $QQ$ 0.0308 | $Q\bar D'$ 0.0111, $Q\bar U$ 0.0136, $Q\bar Q$ 0.0261, $Q\bar D_1$ 0.0286 (first order) | 0.0096 |
+| $y_d=y_u=1$ | $QU_S$ 0.0034, $QD_A$ 0.0089, $QU_A$ 0.0123, $QD'$ 0.0155, $QQ$ 0.0253 | $Q\bar U$ 0.0025, $Q\bar D'$ 0.0111, $Q\bar Q$ 0.0206, $Q\bar D_1$ 0.0286 (first order) | 0.0106 |
+
+The 24 December correction below gives $0.007$ to $0.011$ for the singlet at $y=1$ after solving the two-body problem.
 
 The binding energy is $0.05$ to $0.06$. Pairs of spin one start $0.013$ above their spin-zero partners, colour sextets near $0.014$. They lie inside the table and do not affect the strengths at zero momentum.
 

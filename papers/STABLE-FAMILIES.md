@@ -116,6 +116,8 @@ $$
 $$
 Indeed the preons give sixteen visible fives up to conjugation, and the two spectators supply one fifteen and one ten. A five contributes zero to the last combination, a fifteen contributes 13 and a ten contributes $-1$. The original single-sector model gave 13. Only an extra vectorlike five pair can still fit the strict charged budget, so this discriminator survives that uncertainty, although $C_2,C_4$ separately change. Known gauge or Higgs contributions must be accounted for. A full elementary adjoint Higgs for unified breaking does not fit this budget.
 
+**Resolve the family count below confinement.** The ultraviolet measurement alone cannot distinguish the two-confiner example from [one confiner plus an elementary family](CHIRAL-FAMILIES.md). Both have sixteen fives up to conjugation, one fifteen and one ten, so every leading even visible trace agrees. In a weak window below all pair thresholds and above the family masses, assume only ordinary chiral families remain after known Higgs and gauge subtractions. A five contributes $4/3$ to $C_2$, a ten contributes $4$ by summing $Q_i+Q_j$ squared over $i<j$. Thus the infrared coefficient gives $n_g=3C_2^{\rm light}/16$. The three-family prediction is 16 against $64/3$ for four. Extra light vectorlike matter would contaminate this count. [Issue 31](https://github.com/arivero/dualsm/issues/31)
+
 A second test uses the soft trajectory itself. Allow independent visible and sterile shifts $u,w$ in the permitted range. Then the minimal unmixed branch gives
 $$
  m_T^2=4u/7,\qquad m_F^2=2w/5,\qquad m_N^2=(7w-5u)/5,\qquad

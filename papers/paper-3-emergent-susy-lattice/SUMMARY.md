@@ -1,5 +1,7 @@
 # Mass Exponents and Supercurrent Tests at the Conformal Window
 
+**Bibliographic note, 1 January 2027.** The original paper lists Cohen and Georgi, *Walking beyond the rainbow* (1989), as background on slow running. It contributes no input to the superconformal exponent below. The lattice comparison requires distinguishing a finite walking interval from an infrared fixed point. [Errata](https://github.com/arivero/dualsm/issues/45)
+
 ## What gives $1/8$
 
 In massless $\mathcal N=1$ electric SQCD at the origin of moduli space, the chiral meson is $M^i{}_j=Q^i\widetilde Q_j$. Its lowest component is a squark bilinear. A constant superpotential mass couples through $\int d^2\theta\,m^j{}_i M^i{}_j+\mathrm{h.c.}$, so the local operator sourced by the mass is the top component $F_M$. At zero mass the electric auxiliary fields vanish on shell and $F_M=-\psi_Q\psi_{\widetilde Q}$ up to conventions. A real common mass selects its scalar trace plus its conjugate. [Seiberg, §§2 and 4](https://arxiv.org/pdf/hep-th/9411149)

@@ -152,6 +152,44 @@ print(f"  M(B_c*) needed for the ratio 1/2: {need / 1000:.1f} GeV")
 check("vector ratio stays below 0.2", hi < 0.2, f"{lo:.3f}..{hi:.3f}")
 check("the ratio 1/2 would need a B_c* above 10 GeV", need > 10000)
 
+# Hold out cs and cb from the construction, keeping the ud, us, ub, cd tree.
+# The same-scale light masses and ratios use PDG 2026 central values.
+def interval(x, dx=0):
+    return x - dx, x + dx
+
+
+def divide(x, y):
+    assert y[0]*y[1] > 0
+    values = [a/b for a in x for b in y]
+    return min(values), max(values)
+
+
+def sh(x, y):
+    return tuple((r-1/r)/2 for r in divide(x, y))
+
+
+def predict(q, spread):
+    def inp(m, dm):
+        return interval(m, spread*dm)
+    strange = inp(92.9, .7)
+    r = dict(u=divide(inp(2.16, .07), strange), d=divide(inp(4.70, .07), strange),
+             s=interval(1), c=inp(11.761, .047), b=inp(53.88, .12))
+
+    def weight(i, j):
+        return divide(sh(r[i], r[j]), inp(*PS[i+j]))
+
+    x, y, z = weight("c", "d"), weight("u", q), weight("u", "d")
+    return divide(sh(r["c"], r[q]), (x[0]+y[0]-z[1], x[1]+y[1]-z[0]))
+
+
+print("=== Two finite-splitting predictions for a spectral Kahler potential ===")
+for q in ("s", "b"):
+    nominal = predict(q, 0)[0]
+    low, high = predict(q, 1)
+    print(f"  c{q}: {nominal:.3f} MeV, conservative input envelope {low:.3f} to {high:.3f}")
+    check("central value enclosed", low <= nominal <= high)
+    check(f"c{q} comparison misses", high < PS["c"+q][0] - PS["c"+q][1])
+
 print("=== 7. Quoted values present in the note ===")
 try:
     import pathlib

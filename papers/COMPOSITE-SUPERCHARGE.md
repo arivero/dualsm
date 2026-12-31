@@ -4,6 +4,8 @@ subtitle: Five visible flavour charges in a confining supersymmetric gauge theor
 date: 3 December 2026, revised 9 December 2026
 ---
 
+**1 January 2027.** The [Higgs calculation](../scripts/charge_four_thirds_higgs.py) gives $\kappa_g=4.8742$ and $\kappa_\gamma=-3.3785$ for the aligned 125 GeV Higgs and the chiral triplets in §5. This fails the [ATLAS effective-coupling fit](https://pdg.lbl.gov/2025/reviews/rpp2025-rev-higgs-boson.pdf#page=33) under its no-new-decays assumption. A vectorlike mass changes the Higgs derivative. The composite operator construction does not rely on that chiral assignment.
+
 This construction uses a supersymmetric parent chosen to realize the five-flavour scalar classification. It supplies a conserved four-dimensional supercharge, a composite scalar on which it acts, and a composite spinor of the same colour and charge. The spinor consists of one scalar constituent and one fermionic constituent. In the same theory, a neutral scalar density has the proposed neutral spinor as its supersymmetry variation. Both relations follow from a single local current. Identifying either spinor with a particle in Nature requires further dynamics.
 
 ## 1. Which two-body wavefunction has the required flavour symmetry?

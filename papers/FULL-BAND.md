@@ -124,7 +124,7 @@ So there are two halves of an answer. The five labels give the band and the numb
 | Goldstone bosons of $SU(2n)/Sp(2n)$ with the charges of a unified theory or of three families | **Known.** [Arkani-Hamed et al.](https://arxiv.org/abs/1608.01675) have $SU(10)/Sp(10)$ with $24+10+\overline{10}$ of $SU(5)$. [Berger, Long and Turner](https://arxiv.org/abs/1906.05157) have $SU(12)/Sp(12)$ from three families of $Q$ and $L$ under a confining weak force. |
 | Coloured pairs among them | **Known** for one quark doublet ([Holdom 2011](https://arxiv.org/abs/1107.3167)). For a unitary group with other constituents [Kilic, Okui and Sundrum](https://arxiv.org/abs/0906.0577) remark on a spectrum like that of scalar partners. |
 | The count that selects two and three | **Known**, [Rivero 2024](https://arxiv.org/abs/2407.05397). |
-| The $15+\overline{15}+24$ as the light Goldstone bosons, the place of the six and the relations (2) | **New here to our knowledge.** An application of known theorems. A search on INSPIRE and arXiv found no paper that reads such bosons as three families. |
+| The $15+\overline{15}+24$ as the light Goldstone bosons, the place of the six and the relations (2) | [PhysRes2, 12 December](https://github.com/arivero/physres2/blob/48b66af7476a767111dc94cddc6423a1d4a95d18/results/porter-colour/README.md?plain=1#L35-L61) already counts 434 modes and gives the slopes $4:10:9$. The interpretation in terms of three families is the additional proposal here. Priority beyond the project remains open. |
 | The weak triplet as an obstacle | Elementary. **No search.** |
 | The rule with one common partner | **Known group theory** of $E_6$. The reading for the 48 is new here to our knowledge. |
 

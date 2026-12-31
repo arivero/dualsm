@@ -135,6 +135,13 @@ $$
 $$
 In particular **$C=A^2$ is necessary**. It is not sufficient. Measuring the pole slope $A$ now gives a number to compare with the cross-ratio coefficient.
 
+**Canonical test, 1 January 2027.** For the [single-trace metric](paper-2-meson-mass-sum-rules/FIVE-FLAVOUR-MATCHING.md#the-first-departure-from-factorization), put $k=(xf')'>0$ and $q=d\log k/d\log x$. The metric is the mean of $k$ on the interval between $x_i$ and $x_j$. Its first and mixed endpoint derivatives at equality are $k'/2$ and $k''/6$. With $x_i=x e^{-2\delta_i}$ this gives
+$$
+ A=1+q,\qquad C=q^2-\frac{2x^2 k''}{3k},\qquad
+ C-A^2=-\frac{1+2A^2+2\,dA/d\log x}{3}.
+$$
+Hence a power law $f\propto x^\nu$ gives $A=\nu$, $C=(\nu^2-1)/3$. For example, $f=2\sqrt{x}$ gives $A=1/2$, $C=-1/4$. The corrected quark loop gives $C-A^2=-1+4\epsilon/3+O(\epsilon^2)$. Applying the real-source criterion requires the homogeneity of §4 and $A\ne0$. At an isolated scale the metric can be tuned. Equality throughout an interval would require $A'=-A^2-1/2$ in log scale, hence $k\propto x^{-1}\cos[\log(x/x_0)/\sqrt2]$ on a positive patch. The complex source of §6 instead requires $|\operatorname{Im}\beta|/p=\sqrt{1-C/A^2}$, or $\sqrt2$ for the square-root potential. These are local canonical tests. Neither a multiple-trace Kähler potential nor a physical pole has to obey the single-trace derivative formula. The [finite-splitting test](paper-2-meson-mass-sum-rules/FIVE-FLAVOUR-MATCHING.md#two-masses-from-four-at-finite-splitting) covers a larger class of metrics.
+
 <!-- page -->
 
 # 5 · Which spectra can pass?

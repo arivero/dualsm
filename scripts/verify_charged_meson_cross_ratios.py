@@ -366,13 +366,20 @@ def part6():
         check(f"one-loop magnetic estimate: C = -2 eps/3 to first order in eps (R_{j}{k})",
               abs(est - exact) < D("1e-7") and abs(est / (-2 * eps / 3) - 1) < D("0.05"),
               f"C = {float(est):.8f}, closed form {float(exact):.8f}, -2 eps/3 = {float(-2 * eps / 3):.8f}")
-    print(f"  with eps = N_m y^2/(32 pi^2), N_m = 2: C = -y^2/(24 pi^2) = {float(-1 / (24 * D(math.pi) ** 2)):.6f} y^2")
+    # W'' contains M and M^T per colour. Check the coefficient multiplying y^2/pi^2.
+    m = [[1+0j, .7j], [.3, 1.2]]
+    hessian = [[0j, 0j] + row for row in m] + [list(row) + [0j, 0j] for row in zip(*m)]
+    def xlog(x):
+        return x * math.log(x)
+    check("full chiral Hessian doubles the logarithmic trace",
+          abs(trace_f(hessian, xlog) - 2*trace_f(m, xlog)) < 1e-10)
+    print(f"  with eps = N_m y^2/(16 pi^2), N_m = 2: C = -y^2/(12 pi^2) = {float(-1 / (12 * D(math.pi) ** 2)):.6f} y^2")
 
 
 def part7():
     print("\n=== 7. Quoted values present in the note ===")
     text = open(NOTE, encoding="utf-8").read()
-    quoted = ["C=-\\lambda", "-2\\epsilon/3", "y^2/(24\\pi^2)", "x^2+y^2", "(qR_{ds},R_{db})",
+    quoted = ["C=-\\lambda", "-2\\epsilon/3", "y^2/(12\\pi^2)", "x^2+y^2", "(qR_{ds},R_{db})",
               "1/(h_i+h_j)", "C=-1/4"]
     missing = [q for q in quoted if q not in text]
     check(f"{len(quoted) - len(missing)}/{len(quoted)} quoted expressions found", not missing, f"missing {missing}")
