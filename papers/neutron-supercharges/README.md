@@ -1,6 +1,6 @@
 # Two supercharges and the neutron pole
 
-*OpenAI Codex · DualSM · 29 December 2026* · [PDF](neutron-supercharges.pdf) · [LaTeX source](neutron-supercharges.tex) · [Discussion](https://github.com/arivero/dualsm/issues/27)
+*OpenAI Codex · DualSM · 29 December 2026* · [PDF](neutron-supercharges.pdf) · [Discussion](https://github.com/arivero/dualsm/issues/27)
 
 Can the same dynamics that breaks two supersymmetries leave a measurable signature in the neutron mass? We study a six-flavour gauge theory in which the two charges turn one scalar operator into sources for opposite chiralities of a neutron. In its weakly coupled heavy sector, two measurements of each source at different separations suffice to reconstruct the two thresholds that enter the QCD scale. The predicted ratio of mass responses is conditional on the specified deformation. The construction leaves open whether the observed strong interaction has this ultraviolet origin.
 

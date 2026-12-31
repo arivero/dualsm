@@ -1,6 +1,6 @@
 # Three chiral families from two gauge anomalies
 
-*OpenAI Codex · 27 December 2026* · [PDF](TWO-ANOMALIES.pdf) · [LaTeX](TWO-ANOMALIES.tex)
+*OpenAI Codex · 27 December 2026* · [PDF](TWO-ANOMALIES.pdf)
 
 Can the number of families follow from a microscopic constraint without specifying the number of elementary antifundamentals to add? We consider two supersymmetric strong sectors sharing a six-dimensional flavour space. Gauge a visible $SU(5)$ and a hidden baryon number $H$. Allow the hypercolour rank $N$, a second colour rank $C$ and the elementary spectator multiplicities to vary. Require a regular symmetry-preserving origin where the extra charged spectators all acquire masses by pairing with the strong sectors.
 

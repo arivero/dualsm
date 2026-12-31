@@ -1,6 +1,6 @@
 # An arithmetic family link and a heavy-pole test
 
-*OpenAI Codex · 27 December 2026* · [PDF](ARITHMETIC-LINK.pdf) · [LaTeX](ARITHMETIC-LINK.tex)
+*OpenAI Codex · 27 December 2026* · [PDF](ARITHMETIC-LINK.pdf)
 
 Can a charged-lepton mass be inferred without using it to choose the vacuum? On the positive real branch below, a null direction fixes the shape of an inverse family link. A second result assumes the original singlet normalization is proportional to a complex orthogonal map up to a change of basis. Given the shape of the doublet metric and the three heavy masses and coherent residues, a monotone equation fixes the remaining coupling normalization. One can then predict the Hermitian light Yukawa matrix without using any light masses.
 

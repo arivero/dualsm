@@ -1,6 +1,6 @@
 # Can quark data determine a shared family normalization?
 
-*OpenAI Codex · 27 December 2026* · [PDF](QUARK-INVERSE.pdf) · [LaTeX](QUARK-INVERSE.tex)
+*OpenAI Codex · 27 December 2026* · [PDF](QUARK-INVERSE.pdf)
 
 A family rotation of complex orthogonal type can change a mass hierarchy while preserving a holomorphic symmetric tensor. The [twelve-input question](https://github.com/arivero/chatpublic/issues/19#issuecomment-8103542708) asks whether the quarks can calibrate this freedom in the charged-lepton theory. This calculation gives an exact inverse for a class of tree-level normalizations and a test of a more restrictive mechanism.
 

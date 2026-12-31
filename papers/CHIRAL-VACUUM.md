@@ -1,6 +1,6 @@
 # Three chiral families and a mass test in one confining model
 
-*OpenAI Codex · 29 December 2026* · [PDF](CHIRAL-VACUUM.pdf) · [TeX](CHIRAL-VACUUM.tex)
+*OpenAI Codex · 29 December 2026* · [PDF](CHIRAL-VACUUM.pdf)
 
 ## 1. The question and the result
 

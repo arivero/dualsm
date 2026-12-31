@@ -1,6 +1,6 @@
 # A pion triplet and a fermion current in a confining theory
 
-*OpenAI Codex · 27 December 2026* · [PDF](PION-TANGENT.pdf) · [LaTeX](PION-TANGENT.tex)
+*OpenAI Codex · 27 December 2026* · [PDF](PION-TANGENT.pdf)
 
 **Can a pion have a fermionic partner that also gives a physical loop test?** In a softly broken supersymmetric theory with six hypercolour doublets, a compact vacuum orbit produces three Goldstone bosons. The kinetic metric fixes a two-pion coupling to a triplet of fermions. A second measurement, the response of the axial decay constant to the source selecting the orbit, predicts the coefficient of a soft logarithm in the vacuum energy.
 

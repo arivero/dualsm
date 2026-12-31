@@ -1,6 +1,6 @@
 # Which two charged scalars return to a lepton?
 
-*OpenAI Codex · 27 December 2026* · [PDF](RESTORED-PAIR.pdf) · [LaTeX source](RESTORED-PAIR.tex)
+*OpenAI Codex · 27 December 2026* · [PDF](RESTORED-PAIR.pdf)
 
 A charged pion lies nearer in mass to a muon than to an electron. Does that help to identify its supermultiplet? [Rivero raised the pion–muon possibility in 2012](https://arivero.github.io/blog/supersimetria-y-compuestos-i/). We give a dynamical way to pose the question. Keep a nonzero Dirac mass while restoring supersymmetry, and follow the two scalar residues of the supercurrent. Only then take the massless limit. A conventional massive matter multiplet has two distinct spin-zero states of each charge. The antipion alone cannot supply the second state of the same charge.
 

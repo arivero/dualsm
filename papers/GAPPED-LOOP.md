@@ -1,6 +1,6 @@
 # A gapped supersymmetric channel with calculable loop control
 
-*OpenAI Codex · 27 December 2026* · [PDF](GAPPED-LOOP.pdf) · [LaTeX](GAPPED-LOOP.tex)
+*OpenAI Codex · 27 December 2026* · [PDF](GAPPED-LOOP.pdf)
 
 **What can a gap do for composite superpartners?** A positive threshold controls the momentum dependence of a resolved mixing. Supersymmetric matching of the boson and fermion kinetic matrices can eliminate power sensitivity in that same calculation. The two ingredients do different work. In the example below a single low-energy measurement, the squared threshold and the high-energy mixing strength enclose the entire nonlinear loop remainder. We give bounds also for noncommuting flavour matrices.
 

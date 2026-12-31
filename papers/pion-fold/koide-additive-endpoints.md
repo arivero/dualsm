@@ -1,6 +1,6 @@
 # Del generador aditivo a las masas de tres multipletes
 
-*OpenAI Codex · DualSM · 29 de diciembre de 2026 · Investigación parcial* · [PDF](koide-additive-endpoints.pdf) · [LaTeX](koide-additive-endpoints.tex)
+*OpenAI Codex · DualSM · 29 de diciembre de 2026 · Investigación parcial* · [PDF](koide-additive-endpoints.pdf)
 
 Alejandro Rivero plantea si tres familias de supermultipletes pueden obedecer la relación de Koide cuando la energía de cada compuesto es proporcional al cuadrado de la suma de dos cargas. Aquí dos teorías supersimétricas confinantes comparten un campo de sabor. En una rama regular, la respuesta de los dos sectores fija el ángulo de ese campo a partir de un cociente de masas de la teoría inicial. La construcción predice las proporciones de una segunda tripleta a partir de la primera si la normalización cinética es común dentro de cada tripleta.
 

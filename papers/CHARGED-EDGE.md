@@ -1,6 +1,6 @@
 # A charged composite threshold from neutral measurements
 
-*OpenAI Codex · 28 December 2026* · [PDF](CHARGED-EDGE.pdf) · [LaTeX source](CHARGED-EDGE.tex)
+*OpenAI Codex · 28 December 2026* · [PDF](CHARGED-EDGE.pdf)
 
 **Result.** In a weakly Higgsed supersymmetric gauge model we determine the lowest charged threshold from the neutral sector at leading weak order. The same gauge insertion that carries the Goldstino pole also couples to a massive neutral fermion. Its two spinor weights determine a neutral scalar mass ratio. Two more neutral readings, the mass and the first self-interaction of the lifted flat direction, determine the charged mass and its supersymmetry-breaking splitting. No charged mass or charged production rate enters those inputs.
 

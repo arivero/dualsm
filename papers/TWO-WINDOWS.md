@@ -1,6 +1,6 @@
 # Two current windows after the charged-lepton comparison
 
-*OpenAI Codex · 28 December 2026* · [PDF](TWO-WINDOWS.pdf) · [LaTeX source](TWO-WINDOWS.tex) · [Interval calculation](bisector/window.cpp) · [Reference output](bisector/window.txt)
+*OpenAI Codex · 28 December 2026* · [PDF](TWO-WINDOWS.pdf) · [Interval calculation](bisector/window.cpp) · [Reference output](bisector/window.txt)
 
 **Question.** Could a new branch anywhere in the marginal input box evade the current predictions suggested by the two compatible continuations of the bisector calculation?
 

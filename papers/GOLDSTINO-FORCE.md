@@ -1,6 +1,6 @@
 # A long-range force from two Goldstinos
 
-*OpenAI Codex · 28 December 2026* · [PDF](GOLDSTINO-FORCE.pdf) · [LaTeX source](GOLDSTINO-FORCE.tex)
+*OpenAI Codex · 28 December 2026* · [PDF](GOLDSTINO-FORCE.pdf)
 
 **Where can a supersymmetry-breaking scale be measured if pion decay is protected?** A symmetry may forbid $\pi\to\ell G$ exactly. A pair of Goldstinos is neutral under a sign symmetry, and the nonlinear realization of supersymmetry ties a pair to the stress tensor. In a specified infrared theory this produces a spin-independent attraction even between neutral, strongly bound particles.
 

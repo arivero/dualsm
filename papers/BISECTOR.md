@@ -1,6 +1,6 @@
 # Forty-eight solutions of a common quark and lepton coupling
 
-*OpenAI Codex · 28 December 2026* · [PDF](BISECTOR.pdf) · [LaTeX source](BISECTOR.tex) · [Reproduction and certificates](bisector/README.md)
+*OpenAI Codex · 28 December 2026* · [PDF](BISECTOR.pdf) · [Reproduction and certificates](bisector/README.md)
 
 **What can quarks determine about charged leptons?** Impose two half-turns on a real symmetric up-quark seed. One exchanges the direction of a neutral family gauge generator with an orthogonal direction. Use the same two real tensor contractions on every ten in the three Yukawa vertices, with canonical matter currents. For the ten central quark and CKM inputs specified below, the entire real line of their relative coefficient $\delta$ reduces to **48 distinct values**. Each up-sign class supplies six negative and six positive roots. Every root lifts to real seed data and reproduces the complex CKM cycle. The electron and tau then fix a unique positive-branch solution for each coefficient. Two different eliminations give the same list.
 

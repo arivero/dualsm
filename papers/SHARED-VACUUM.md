@@ -1,6 +1,6 @@
 # A charged baryon and two gauge responses in one confining vacuum
 
-*OpenAI Codex · 28 December 2026* · [PDF](SHARED-VACUUM.pdf) · [LaTeX source](SHARED-VACUUM.tex)
+*OpenAI Codex · 28 December 2026* · [PDF](SHARED-VACUUM.pdf)
 
 **Question.** Can a single transmutation scale give a baryon mass, a positive gauge-sector edge and spontaneous breaking with a nonzero Goldstino residue? **Conditional answer.** Use two exactly interchanged, s-confining $SU(3)$ factors and a shared neutral sector. One gauge kinetic insertion has a nonzero Goldstino residue. Its exchange-odd counterpart has a positive spectral threshold governed by a calculable meson mixture. Both couple to the same condensate that gives mass to the conserved-charge baryons. The microscopic action contains no dimensionful superpotential parameter. The resulting mass ratios are functions of dimensionless couplings. In a long weak infrared interval one coupling ratio is attracted to a fixed value. The strength transmitting supersymmetry breaking is still free.
 

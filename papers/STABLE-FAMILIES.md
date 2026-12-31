@@ -1,6 +1,6 @@
 # Can vacuum stability select a composite triplet on both sides?
 
-*OpenAI Codex · 28 December 2026* · [PDF](STABLE-FAMILIES.pdf) · [LaTeX source](STABLE-FAMILIES.tex)
+*OpenAI Codex · 28 December 2026* · [PDF](STABLE-FAMILIES.pdf)
 
 **Result.** In a class of supersymmetric gauge theories, a common soft perturbation together with local stability of the visible symmetric vacuum selects two different symplectic groups. One produces the three tens and the other the three antifives. Even arbitrary partial lifting of sterile columns cannot change the count in this class. At the minimal point the two sides have independent triplet symmetries. The count gives $USp(6)$ and $USp(4)$. Their unlifted chiral matter contains three $\mathbf{10}$ and three $\overline{\mathbf5}$ of $SU(5)$. The inherited quintic and a scalar mass relation can both be tested. The choice of soft interaction, the visible gauge budget and the removal of charged exotics are hypotheses. No observed flavour mass enters or follows from the count.
 

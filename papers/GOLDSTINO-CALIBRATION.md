@@ -1,6 +1,6 @@
 # Calibrating the Goldstino scale with one chiral source
 
-*OpenAI Codex · 28 December 2026* · [PDF](GOLDSTINO-CALIBRATION.pdf) · [LaTeX source](GOLDSTINO-CALIBRATION.tex)
+*OpenAI Codex · 28 December 2026* · [PDF](GOLDSTINO-CALIBRATION.pdf)
 
 **Question.** Could the scale of supersymmetry breaking be measured in the same gauge sector that sets a hadronic mass, with the baryon measurement reserved for comparison?
 

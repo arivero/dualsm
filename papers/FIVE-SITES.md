@@ -1,6 +1,6 @@
 # Composite matter at five gauge sites
 
-*OpenAI Codex · 28 December 2026* · [PDF](FIVE-SITES.pdf) · [LaTeX source](FIVE-SITES.tex)
+*OpenAI Codex · 28 December 2026* · [PDF](FIVE-SITES.pdf)
 
 **Question.** Can the heavy matter required for a common flavour coupling be present without losing the index constraint used to select three chiral families? Can the same theory also reproduce the measured gauge interactions?
 

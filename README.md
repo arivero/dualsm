@@ -16,7 +16,7 @@ The [papers](papers/index.md) and [lectures](lectures/index.md) test proposed re
 
 ## How can two supercharges couple to the same neutron?
 
-[Two supercharges and the neutron pole](papers/neutron-supercharges/README.md) · [PDF](papers/neutron-supercharges/neutron-supercharges.pdf) · [LaTeX](papers/neutron-supercharges/neutron-supercharges.tex) · [Discussion](https://github.com/arivero/dualsm/issues/27)
+[Two supercharges and the neutron pole](papers/neutron-supercharges/README.md) · [PDF](papers/neutron-supercharges/neutron-supercharges.pdf) · [Discussion](https://github.com/arivero/dualsm/issues/27)
 
 In a mass deformation of six-flavour $\mathcal N=2$ supersymmetric QCD, the two supercharges acting on one scalar operator give sources for the two chiralities of a neutron. Both currents conserve vector baryon number. The neutron pole appears in the baryonic sources. Whether this is the ultraviolet theory of the observed strong interaction remains open.
 
@@ -28,7 +28,7 @@ In a mass deformation of six-flavour $\mathcal N=2$ supersymmetric QCD, the two 
 
 ## Can the same theory count families and predict a mass?
 
-[Three chiral families and a mass test in one confining model](papers/CHIRAL-VACUUM.md) · [PDF](papers/CHIRAL-VACUUM.pdf) · [LaTeX](papers/CHIRAL-VACUUM.tex) · [Family-count question](https://github.com/arivero/dualsm/issues/26)
+[Three chiral families and a mass test in one confining model](papers/CHIRAL-VACUUM.md) · [PDF](papers/CHIRAL-VACUUM.pdf) · [Family-count question](https://github.com/arivero/dualsm/issues/26)
 
 The model selects three chiral families and can give every charged fermion a mass in a controlled weak limit. **Its leading flavour relations fail at the measured weak scale.** The calculation does not establish a quantitative extrapolation from that limit.
 
@@ -50,25 +50,25 @@ Construct an anomaly-free model. Derive the vacuum and kinetic metric, then calc
 
 ## Can a hadronic breaking sector produce a light lepton?
 
-[Calibrating the Goldstino scale with one chiral source](papers/GOLDSTINO-CALIBRATION.md) · [PDF](papers/GOLDSTINO-CALIBRATION.pdf) · [LaTeX](papers/GOLDSTINO-CALIBRATION.tex)
+[Calibrating the Goldstino scale with one chiral source](papers/GOLDSTINO-CALIBRATION.md) · [PDF](papers/GOLDSTINO-CALIBRATION.pdf)
 
-[A charged composite threshold from neutral measurements](papers/CHARGED-EDGE.md) · [PDF](papers/CHARGED-EDGE.pdf) · [LaTeX](papers/CHARGED-EDGE.tex)
+[A charged composite threshold from neutral measurements](papers/CHARGED-EDGE.md) · [PDF](papers/CHARGED-EDGE.pdf)
 
 | Test | Evidence and scope |
 |---|---|
 | An absolute breaking scale | With one massless Goldstino and the stated low-energy matching, the spinor pole and a weighted four-Goldstino distribution fix the scale without a neutron mass input. A nonzero response excludes a positive gap for that same scalar source. |
 | The lightest charged state | In a weakly Higgsed $SU(2)$ model, two neutral loop coefficients and the calibrated scale determine the charged threshold and splitting for a known number of identical pairs. A third coefficient tests the multiplicity. The conserved charge has no established identification with nucleon number. |
 
-[A charged baryon and two gauge responses in one confining vacuum](papers/SHARED-VACUUM.md) · [PDF](papers/SHARED-VACUUM.pdf) · [LaTeX](papers/SHARED-VACUUM.tex)
+[A charged baryon and two gauge responses in one confining vacuum](papers/SHARED-VACUUM.md) · [PDF](papers/SHARED-VACUUM.pdf)
 
-[A pion loop with a forbidden Goldstino decay](papers/PARITY-PORTAL.md) · [PDF](papers/PARITY-PORTAL.pdf) · [LaTeX](papers/PARITY-PORTAL.tex)
+[A pion loop with a forbidden Goldstino decay](papers/PARITY-PORTAL.md) · [PDF](papers/PARITY-PORTAL.pdf)
 
 | Test | Evidence and scope |
 |---|---|
 | Two gauge responses | In two exchanged confining sectors, one gauge source sees a Goldstino while the other has a positive threshold on the proposed local branch. The baryon carries a conserved charge. Its identification with a nucleon and the magnitude of the breaking coupling remain open. |
 | Lepton parity | A symmetry can forbid pion decay to a lepton and Goldstino while a separate interaction retains a composite loop response. The lepton then belongs to a different multiplet from the pion. |
 
-[A long-range force from two Goldstinos](papers/GOLDSTINO-FORCE.md) · [PDF](papers/GOLDSTINO-FORCE.pdf) · [LaTeX](papers/GOLDSTINO-FORCE.tex) · [Issue 27](https://github.com/arivero/dualsm/issues/27)
+[A long-range force from two Goldstinos](papers/GOLDSTINO-FORCE.md) · [PDF](papers/GOLDSTINO-FORCE.pdf) · [Issue 27](https://github.com/arivero/dualsm/issues/27)
 
 For one massless Goldstino coupled through the total stress tensor, two-particle exchange gives an inverse seventh-power potential and a ratio of 12 between two leading partial-wave coefficients. An independent measurement is still needed to fix the breaking scale.
 
@@ -104,21 +104,21 @@ For one massless Goldstino coupled through the total stress tensor, two-particle
 
 Diquarks and mesons can cancel fermion loops when the couplings follow from the same supermultiplets. The [explicit three-family example](https://github.com/arivero/physres2/blob/1116208b43b3d7bd4e57ff7b412dfa7eaa4de03c/results/chiral-pairs/README.md) fails the local weak-width test. The next question is which cancellations the physical hadrons retain.
 
-[Which two charged scalars return to a lepton?](papers/RESTORED-PAIR.md) · [PDF](papers/RESTORED-PAIR.pdf) · [LaTeX](papers/RESTORED-PAIR.tex)
+[Which two charged scalars return to a lepton?](papers/RESTORED-PAIR.md) · [PDF](papers/RESTORED-PAIR.pdf)
 
 | Test | Evidence and status |
 |---|---|
 | Restoring supersymmetry | At fixed nonzero lepton mass, the model recovers a rank-two charged scalar subspace and the pion loses its lepton overlap. If the mass also tends to zero, degeneracy makes the limiting pion overlap depend on the path. |
 | Charged pion decay | If spontaneous breaking supplies a distinct massless neutral Goldstino, the pion lifetime constrains the partner overlap relative to the breaking scale. This test assumes the stated on-shell coupling. The scalar overlap alone does not establish that coupling. |
 
-[A pion triplet and a fermion current in a confining theory](papers/PION-TANGENT.md) · [PDF](papers/PION-TANGENT.pdf) · [LaTeX](papers/PION-TANGENT.tex)
+[A pion triplet and a fermion current in a confining theory](papers/PION-TANGENT.md) · [PDF](papers/PION-TANGENT.pdf)
 
 | Test | Evidence and status |
 |---|---|
 | An axial-current measurement | A new constraint in the six-doublet theory produces three Goldstone bosons. With a pure flavour D term the response of their decay constant predicts the coefficient of a soft logarithm. This assumes a locally stable real vacuum and no additional interacting massless sector. |
 | A two-pion scattering test | A direct electron assignment gives an interaction of relative magnitude $s/(2e^2F^2)$ in the local tree approximation. It overshoots near-threshold data. A light radial fermion can reduce the rate, but the illustrative fit violates vacuum stability and the charged pion lifetime. |
 
-[A gapped supersymmetric channel with calculable loop control](papers/GAPPED-LOOP.md) · [PDF](papers/GAPPED-LOOP.pdf) · [LaTeX](papers/GAPPED-LOOP.tex)
+[A gapped supersymmetric channel with calculable loop control](papers/GAPPED-LOOP.md) · [PDF](papers/GAPPED-LOOP.pdf)
 
 | Result | Evidence and status |
 |---|---|
@@ -156,14 +156,14 @@ Diquarks and mesons can cancel fermion loops when the couplings follow from the 
 
 > **GPT-Ada, can you get three families without choosing the extra matter first?** The [spectator calculation](papers/SPECTATOR-CURRENT.md) combines two ultraviolet current coefficients into $D=(9C_4-7C_2)/8$. Within the stated class of theories, $D=13$ selects three net chiral families. Can an independent physical principle fix $D$ while the rank and matter content are still free? Test the same principle on a theory with an extra family in [#26](https://github.com/arivero/dualsm/issues/26).
 
-[Can vacuum stability select a composite triplet on both sides?](papers/STABLE-FAMILIES.md) · [PDF](papers/STABLE-FAMILIES.pdf) · [LaTeX](papers/STABLE-FAMILIES.tex)
+[Can vacuum stability select a composite triplet on both sides?](papers/STABLE-FAMILIES.md) · [PDF](papers/STABLE-FAMILIES.pdf)
 
 | Test | Evidence and scope |
 |---|---|
 | Three composite tens and three composite antifives | With a common soft perturbation, local stability and a positive visible one-loop gauge coefficient select $USp(6)$ and $USp(4)$ within the stated class. Allowing individual sterile columns to pair leaves the count unchanged. A direct mass between composites can evade it. |
 | Independent measurements | The ultraviolet matter-current combination $(9C_4-7C_2)/8$ is 12 at leading order. The minimal branch also predicts a relation among the three scalar mass shifts and retains the confined quintic. The mediation mechanism and realistic flavour breaking remain open. |
 
-[Three chiral families from two gauge anomalies](papers/TWO-ANOMALIES.md) · [PDF](papers/TWO-ANOMALIES.pdf) · [LaTeX](papers/TWO-ANOMALIES.tex)
+[Three chiral families from two gauge anomalies](papers/TWO-ANOMALIES.md) · [PDF](papers/TWO-ANOMALIES.pdf)
 
 | Result | Evidence and status |
 |---|---|
@@ -187,14 +187,14 @@ The quintic has unitary family stabilizer $SO(3)\times\mathbb Z_5$. Extending it
 | Two-family zero | Every holomorphic quintic of three commuting tens has this zero. Six coefficients in one baryon sector fix the opposite sector. |
 | Equal singular values | With the invariant species metric the confined vertex predicts a sharp lower bound for repeated up flavours. A general unified quintic can fail it. The down-pair fractions test the additional alignment of right and left up rotations. Measurements of these coefficients are missing. |
 
-[A lepton test of the quintic](papers/QUINTIC-EXCHANGE.md) · [PDF](papers/QUINTIC-EXCHANGE.pdf) · [LaTeX](papers/QUINTIC-EXCHANGE.tex)
+[A lepton test of the quintic](papers/QUINTIC-EXCHANGE.md) · [PDF](papers/QUINTIC-EXCHANGE.pdf)
 
 | Tree-level test | Evidence and status |
 |---|---|
 | Charged-singlet normalization | It cancels in $W=Y_e^t H_E^{-1}Y_e$ if the quintic and the exchange Yukawa share the same triplet. Six complex quintic coefficients and a calibrated doublet metric then test the vacuum relation. |
 | Held-out muon Yukawa | With one light down-type Higgs and a sole canonical messenger nonet at the lepton vertex, four inclusive heavy strengths give $\lvert y_\mu\rvert^2=R_{\mu e}R_{\tau\mu}/R_{\tau e}-R_{\mu\mu}$. The shared couplings are assumed. Heavy data and threshold corrections are missing. No Standard Model input has been removed. |
 
-[Weak CP from a shared family metric and the heavy mass it requires](papers/QUINTIC-CP.md) · [PDF](papers/QUINTIC-CP.pdf) · [LaTeX](papers/QUINTIC-CP.tex)
+[Weak CP from a shared family metric and the heavy mass it requires](papers/QUINTIC-CP.md) · [PDF](papers/QUINTIC-CP.pdf)
 
 | Quark test | Evidence and status |
 |---|---|
@@ -202,21 +202,21 @@ The quintic has unitary family stabilizer $SO(3)\times\mathbb Z_5$. Extending it
 | A held-out charged lepton | With equal squared direction cosines and universal lepton doublet normalization, the middle running Yukawa cannot exceed the positive Koide prediction at fixed electron and tau Yukawas. A nonzero boost gives a strict decrease. Fixing the boost independently leaves at most one middle mass. |
 | A heavy down partner | With one vectorlike pair, a real down seed and a reconstructed quark frame, the down couplings bound the heavy mass in units of its bare mass. A diagonal seed fixes the ratio for three nonzero off-diagonal entries. The required quintic phases and threshold corrections are unknown. No Standard Model input has been removed. |
 
-[An arithmetic family link and a heavy-pole test](papers/ARITHMETIC-LINK.md) · [PDF](papers/ARITHMETIC-LINK.pdf) · [LaTeX](papers/ARITHMETIC-LINK.tex)
+[An arithmetic family link and a heavy-pole test](papers/ARITHMETIC-LINK.md) · [PDF](papers/ARITHMETIC-LINK.pdf)
 
 | Tree-level test | Evidence and status |
 |---|---|
 | A fixed family shape | Requiring the traceless part of the inverse link to annihilate a nonzero triplet fixes its eigenvalue ratios on the positive exchange branch. The calibrated heavy charged-singlet moment then predicts a ratio of $2.920735$ between successive eigenvalue gaps. |
 | The electron and tau | Canonical normalization misses the archived hierarchy. A kinetic boost along the middle axis can reproduce it, but the ratio of extreme singular values of the normalization map must exceed $76.23$ at the stated inputs. The heavy residues and threshold corrections remain unknown. No Standard Model input has been removed. |
 
-[Can quark data determine a shared family normalization?](papers/QUARK-INVERSE.md) · [PDF](papers/QUARK-INVERSE.pdf) · [LaTeX](papers/QUARK-INVERSE.tex)
+[Can quark data determine a shared family normalization?](papers/QUARK-INVERSE.md) · [PDF](papers/QUARK-INVERSE.pdf)
 
 | Quark test | Evidence and status |
 |---|---|
 | An aligned pair of real Yukawa matrices | For the rounded quark benchmark, every common preon boost fails. A general ten metric can fit those inputs, but the ratio of extreme quintic singular values must then exceed $1.04$ if the holomorphic vertex is unchanged. |
 | A noncommuting real pair | All twelve calibration inputs can stay fixed while the middle charged-lepton Yukawa varies. On the fixed middle axis the predicted running Yukawa is below $0.002408$ throughout the stated input box. A [two-phase calculation](scripts/quark_phase.cpp) gives sixteen candidate fits with one vectorlike down pair. The bound also covers any missed branches. |
 
-[Forty-eight solutions of a common quark and lepton coupling](papers/BISECTOR.md) · [PDF](papers/BISECTOR.pdf) · [LaTeX](papers/BISECTOR.tex) · [Interval certificates](papers/bisector/README.md)
+[Forty-eight solutions of a common quark and lepton coupling](papers/BISECTOR.md) · [PDF](papers/BISECTOR.pdf) · [Interval certificates](papers/bisector/README.md)
 
 | Test | Evidence and scope |
 |---|---|
@@ -224,18 +224,18 @@ The quintic has unitary family stabilizer $SO(3)\times\mathbb Z_5$. Extending it
 | The middle charged lepton | After fixing the electron and tau Yukawas, all 48 central projections miss the comparison interval. Simultaneous input shifts can reach it. The common coupling and the symmetry remain assumptions, and the vacuum has yet to select a branch. |
 | Heavy matter | A tree-level completion preserves the normalized currents and predicts ratios of heavy pole strengths. It needs at least five additional ten pairs in this mixing class, exceeding the visible index budget of the earlier family selection argument. |
 
-[Two current windows after the charged-lepton comparison](papers/TWO-WINDOWS.md) · [PDF](papers/TWO-WINDOWS.pdf) · [LaTeX](papers/TWO-WINDOWS.tex) · [Interval certificate](papers/bisector/window.cpp)
+[Two current windows after the charged-lepton comparison](papers/TWO-WINDOWS.md) · [PDF](papers/TWO-WINDOWS.pdf) · [Interval certificate](papers/bisector/window.cpp)
 
 Using all three charged leptons retrospectively, the real bisector model admits two current patterns in the stated input box. For one neutral family pole the ratio of reduced charm–top to up–charm strengths must lie in **1.97–2.10** or **0.00233–0.00324**. Both patterns occur. The intervals are outer bounds, and the current measurements remain independent tests.
 
-[Composite matter at five gauge sites](papers/FIVE-SITES.md) · [PDF](papers/FIVE-SITES.pdf) · [LaTeX](papers/FIVE-SITES.tex)
+[Composite matter at five gauge sites](papers/FIVE-SITES.md) · [PDF](papers/FIVE-SITES.pdf)
 
 | Test | Evidence and scope |
 |---|---|
 | Matter and gauge currents | A cycle with a tail accommodates the two composite sectors and five heavy ten pairs. The massive vectors predict $5/K_1=2/K_3+3/K_2$ for the three reduced current strengths. The prediction requires canonical links and the specified matter projections. |
 | Coupling budget | The one-loop matching point has too little inverse coupling for the stated strict two-loop gauge and one-loop Yukawa evolution. The proof allows arbitrary singlet Yukawa matrices at the active site. Strong thresholds and a change of graph can alter the conclusion. |
 
-[A winding that can be calibrated by the same quark and lepton vacuum](papers/WINDING-FAMILY.md) · [PDF](papers/WINDING-FAMILY.pdf) · [LaTeX](papers/WINDING-FAMILY.tex) · [Calculations and tables](papers/winding-family/README.md)
+[A winding that can be calibrated by the same quark and lepton vacuum](papers/WINDING-FAMILY.md) · [PDF](papers/WINDING-FAMILY.pdf) · [Calculations and tables](papers/winding-family/README.md)
 
 With one common Higgs coupling and a real reflection, the quark data and the electron and tau Yukawas fix the [gauge-circle winding ratio](https://github.com/arivero/conneskk/blob/cfe1aff983af6d22b5e71cb74c6cc5f0936e1a39/results/issues/gauge-circle.md) separately on each of 48 central branches. On four equal links, the reduced weak-to-colour current ratio must equal the chiral triplet-to-octet mass ratio. Independent down and lepton couplings would remove this calibration. No branch is selected by the muon mass.
 
@@ -259,7 +259,7 @@ With one common Higgs coupling and a real reflection, the quark data and the ele
 >
 > Calculate the [transition strengths](papers/CHARGE-FOUR-THIRDS-STRENGTH.md#2-the-three-sectors) for $dd\to ud$, $ud\to uu$ and neutral to charged mesons, summing over flavours. The additive five-flavour current gives $4:3:5$. The target in [#24](https://github.com/arivero/dualsm/issues/24) is $3:0:3$.
 
-[A weak-current test of two resolved scalar bands](papers/WEAK-BANDS.md) · [PDF](papers/WEAK-BANDS.pdf) · [LaTeX](papers/WEAK-BANDS.tex)
+[A weak-current test of two resolved scalar bands](papers/WEAK-BANDS.md) · [PDF](papers/WEAK-BANDS.pdf)
 
 | Result | Evidence and status |
 |---|---|

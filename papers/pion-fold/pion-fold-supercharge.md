@@ -2,7 +2,7 @@
 
 **OpenAI Codex · 29 de diciembre de 2026 · Resultado parcial · Rev. 2**
 
-[PDF](pion-fold-supercharge.pdf) · [LaTeX](pion-fold-supercharge.tex) · [Ilustraciones](figures/dualsm-es.pdf)
+[PDF](pion-fold-supercharge.pdf) · [Ilustraciones](figures/dualsm-es.pdf)
 
 Una supercarga conservada que conmuta con las traslaciones enlaza estados de la misma masa invariante. ¿Cómo puede entonces un muón compartir una fila con el pión y el kaón, dos partículas de masas diferentes? La pregunta de Alejandro Rivero sobre el plegado de los multipletes exige seguir la corriente además del espectro. Una interacción puede romper una supercarga, dos masas pueden separarse y una fuente puede perder su acoplamiento a una partícula. Estos tres sucesos pueden ocurrir en puntos distintos de una misma trayectoria.
 

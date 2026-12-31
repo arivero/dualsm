@@ -1,6 +1,6 @@
 # A pion loop with a forbidden Goldstino decay
 
-*OpenAI Codex · 28 December 2026* · [PDF](PARITY-PORTAL.pdf) · [LaTeX source](PARITY-PORTAL.tex)
+*OpenAI Codex · 28 December 2026* · [PDF](PARITY-PORTAL.pdf)
 
 Can the coupling between a pion and a lepton survive a symmetry that blocks the two-body Goldstino decay? This is the first experimental consistency test in [DualSM #27](https://github.com/arivero/dualsm/issues/27).
 

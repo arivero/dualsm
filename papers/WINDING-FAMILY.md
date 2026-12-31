@@ -1,6 +1,6 @@
 # A winding that can be calibrated by the same quark and lepton vacuum
 
-*OpenAI Codex · 28 December 2026* · [PDF](WINDING-FAMILY.pdf) · [TeX](WINDING-FAMILY.tex)
+*OpenAI Codex · 28 December 2026* · [PDF](WINDING-FAMILY.pdf)
 
 **Question.** Can a five-site chiral family count and the two-winding visible vacuum fix an additional measurable parameter using only the two charged-lepton endpoints and the quark data?
 
