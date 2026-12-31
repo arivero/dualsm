@@ -112,6 +112,28 @@ Since $F_{jk}$ is odd in $x$ and in $y$, $\widehat C_{jk}=H_{jk}$ restricted to 
 
 **What stays open.** The order of departure is settled in this scope: quadratic, with one coefficient common to both ratios. Its value is a Kähler datum. The effective term gives $C=-\lambda$ with $\lambda$ free, and the one-loop magnetic estimate gives $C=-y^2/(24\pi^2)$ in terms of the magnetic Yukawa at the matching scale. Holomorphy and the duality determine neither number. If $C=0$, a higher-order departure and exact factorization both remain possible. The positive target is a calculation of the meson Kähler metric on the full-rank branch at $(3,5)$, for instance at the magnetic fixed point, that fixes $y$ or the full $C$, or a lattice determination of the four-corner estimator. [Check script (Python 3, standard library)](../../scripts/verify_charged_meson_cross_ratios.py) · [Issue 5](https://github.com/arivero/dualsm/issues/5)
 
+### The two logarithms at the measured masses
+
+The common coefficient $C$ cancels in the leading ratio of logarithms. This motivated one comparison on 26 November 2026. The proximity to $1/2$ was noticed after computing it. Using the PDG 2025 fit masses of $\pi^+,K^+,B^+,D^+,D_s^+,B_c^+$ in the [reproduction script](../../scripts/verify_cross_ratio_observation.py) gives
+
+$$
+ \log R_{ds}=-1.21187,\qquad \log R_{db}=-2.42227,\qquad
+ \frac{\log R_{ds}}{\log R_{db}}=0.50030\pm0.00002 .
+$$
+
+Exact $R_{db}=R_{ds}^2$ would give $M_{B_c}=6265.2\pm0.6$ MeV from the other five masses, against $6274.47\pm0.32$ MeV, a difference of 13 standard deviations using independent input errors. Equivalently,
+
+$$
+ \frac{M_K^2}{M_\pi}=1746.2\ {\rm MeV},\qquad
+ \frac{M_{D_s}^2M_B}{M_DM_{B_c}}=1743.6\ {\rm MeV}.
+$$
+
+Under a uniform distribution on $[0.3,0.7]$, the chance of falling within $0.0003$ of $1/3$, $1/2$ or $2/3$ is about 0.5 per cent. This estimate omits the freedom to choose the statistic.
+
+At leading order $\Delta_{ds}/\Delta_{db}$ gives 0.44 with the tabulated quark masses and about 0.43 after running the heavy masses to 2 GeV. The two logarithms separately imply $C=-0.064,-0.056$ if extrapolated that far from symmetry. The classical metric $1/(h_i+h_j)$ gives $R_{jk}=(m_u+m_j)(m_c+m_k)/[(m_u+m_k)(m_c+m_j)]$ and a ratio of 0.52, with logarithms $-2.56,-4.96$. Neither calculation explains the observation.
+
+A structure shared with the vector multiplet would have a second consequence. Varying $M_{B_c^*}$ from $M_{B_c}$ to 300 MeV above it gives a vector ratio of 0.10 to 0.14. Reaching $1/2$ would require 11.5 GeV. A pseudoscalar explanation still needs a metric at physical mass ratios that fixes $C$, and matching to the measured poles. Varying the strange or charm mass on the lattice would test whether the ratio stays near $1/2$ or drifts with chiral and heavy-quark scaling. [Issue 46](https://github.com/arivero/dualsm/issues/46)
+
 ## A common low-energy counterexample
 
 The two vacua above have different light fields. To test predictivity in a *single* EFT, keep the full-rank branch and weakly gauge its vector $Y$. Add a spectator $SU(2)_w$ and a vectorlike pair of Higgs doublets of $Y=\pm1/2$ with a fixed total VEV $v_w$ and massive charged excitations. The SQCD states are $SU(2)_w$ singlets. This explicit extension gives a gapped charged spectrum, a Thomson matching prescription and identifiable spectator charged and neutral poles. Use a common weak matching scale, canonically normalized kinetic terms and the tree approximation. Choose the three charged $(u,d),(u,s),(u,b)$ mesino pairs as mass probes, and denote the sum of their canonical masses by $\Sigma_u$. The result is

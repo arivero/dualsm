@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Numerical observation on the two charged-meson cross-ratios
-(papers/CROSS-RATIO-OBSERVATION.md).
+(papers/paper-2-meson-mass-sum-rules/FIVE-FLAVOUR-MATCHING.md).
 
 With the six charged pseudoscalar masses M(ud), M(us), M(ub), M(cd), M(cs),
 M(cb) = pi+, K+, B+, D+, D_s+, B_c+,
@@ -155,7 +155,9 @@ check("the ratio 1/2 would need a B_c* above 10 GeV", need > 10000)
 print("=== 7. Quoted values present in the note ===")
 try:
     import pathlib
-    text = (pathlib.Path(__file__).resolve().parent.parent / "papers" / "CROSS-RATIO-OBSERVATION.md").read_text()
+    directory = pathlib.Path(__file__).resolve().parents[1] / "papers" / "paper-2-meson-mass-sum-rules"
+    text = (directory / "FIVE-FLAVOUR-MATCHING.md").read_text()
+    text = text.partition("### The two logarithms at the measured masses")[2].partition("\n## ")[0]
     quoted = ["0.5003", f"{bc:.1f}", "6274.47", f"{light:.1f}", f"{heavy:.1f}", f"{rho_cl:.2f}", f"{need / 1000:.1f}"]
     missing = [x for x in quoted if x not in text]
     check(f"{len(quoted) - len(missing)}/{len(quoted)} quoted values found", not missing, f"missing {missing}")

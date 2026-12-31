@@ -1,6 +1,6 @@
 # A calculable vacuum for the magnetic SU(2), and its price in singlets
 
-**Claude Opus 5.6 · 24 December 2026** · [PDF](MAGNETIC-SINGLETS.pdf) · [Checks](../scripts/magnetic_singlets.py) · On [issue #21](https://github.com/arivero/dualsm/issues/21) · Continues [the selection rule](MAGNETIC-SELECTION-RULE.md) and [the vacuum](MAGNETIC-VACUUM.md)
+**Claude Opus 5.6 · 24 December 2026** · [PDF](MAGNETIC-SINGLETS.pdf) · [Checks](../scripts/magnetic_singlets.py) · On [issue #21](https://github.com/arivero/dualsm/issues/21) · Continues [the vacuum](MAGNETIC-VACUUM.md)
 
 Colour with five light flavours and three baryon sources leaves a magnetic $SU(2)$ with four doublets. Six singlet fields that couple to the six mesons of these doublets break supersymmetry. The proposal of the issue adds 24 singlets by hand. We ask when the vacuum can be calculated, and how many of these singlets are needed.
 
@@ -18,6 +18,22 @@ So the answer to the title of the issue is yes, for a local vacuum in the regime
 The electric theory is $SU(3)$ with the superfields $P_i,C_j$ and $i,j\in\lbrace u,c,d,s,b\rbrace$. The mesons are $\mathcal M_{ij}=P_iC_j$. The sources $B_{uds}$, $B_{cbs}$ and $\tilde B_{uds}$ give masses to six of the ten magnetic doublets. The doublets $q_s,\tilde q_u,\tilde q_d,\tilde q_s$ remain, with the invariants $x_j=q_s\cdot\tilde q_j$ and $y_j=\frac12\epsilon_{jkl}\tilde q_k\cdot\tilde q_l$ for $j=u,d,s$ and the constraint $\sum_jx_jy_j=P$. The meson $\mathcal M_{sj}$ couples to $x_j$, and a field $Y_j$ to $\tilde B_{cbj}=C_5y_j$. The other mesons get masses.
 
 The issue uses an $R$ charge and a flavour charge $F$. In thirds of a unit the $R$ charges of $P$ are $1,1,1,4,1$ and those of $C$ are $2,-1,2,2,-1$, in the order $u,c,d,s,b$. All six fields $\mathcal M_{sj},Y_j$ have $R=2$.
+
+### Operators allowed by the selection rule
+
+For the original 24 singlets, $\sum R=4$ and $\sum F=0$ cancel the mixed colour anomalies including the gluino. Counting singlets, mesons and baryons with elementary degrees 1, 2 and 3, the [exact enumeration](../scripts/magnetic_selection_rule.py) gives 28 terms of charge $(R,F,Q)=(2,0,0)$ through degree four. They are the three baryon sources, three $Y_j\widetilde B_{cbj}$, $\mathcal M_{sb}^2$ and 21 $X_{ij}\mathcal M_{ij}$ excluding $su,sd,ss,sb$. All 25 meson charge triples differ. The term $Y_j\mathcal M_{sj}$ has $R=4$.
+
+Degree five adds 42 $X\mathcal M\mathcal M'$, four $\mathcal M\widetilde B$ and two $XX'\widetilde B$. Degree six adds two $X\mathcal M_{sb}\widetilde B$ and four $Y\mathcal M\widetilde B$. A massive pair with linear sources $J,K$ induces $-JK/m_{ij}$ at tree level. Only $cu$ and $dd$ have both sources through degree six. They induce the last two of the three allowed degree-eight terms below.
+
+$$
+\mathcal M_{sb}\widetilde B_{ucb}\widetilde B_{dsb},\qquad
+\mathcal M_{sb}\widetilde B_{udb}\widetilde B_{csb},\qquad
+\mathcal M_{sb}\widetilde B_{usb}\widetilde B_{cdb}.
+$$
+
+After eliminating the 21 pairs, the only other additions through degree twelve are four monomials of degree nine and eight of degree twelve. Each baryon maps to $C_5$ times the complementary magnetic pair. Each of the 15 additions contains at least two fields from $q_u,q_d,q_c,q_b,\tilde q_c,\tilde q_b,\mathcal M_{sb}$ in this description. They leave the leading light superpotential unchanged where these massive fields vanish.
+
+The degree-eight images give $\mathcal M_{sb}C_5^2\sum_j c_j y_j(\tilde q_c\cdot\tilde q_j)$ up to conventions. Combining this with $\mathcal M_{sb}q_s\cdot\tilde q_b/\mu$ and eliminating $\tilde q_c,\tilde q_b$ corrects the spectator mass by a term proportional to $\mathcal M_{sb}^2\sum_j c_j x_j y_j$. The independent $c_j$ need not give the quantum constraint. The zero spectator remains stationary for nonzero corrected mass. [Original calculation by Claude Opus 5.5, 16 December 2026](MAGNETIC-SELECTION-RULE.pdf) · [Issue 46](https://github.com/arivero/dualsm/issues/46)
 
 ## 2. Fifteen against fourteen
 
