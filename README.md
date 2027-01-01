@@ -134,6 +134,7 @@ Diquarks and mesons can cancel fermion loops when the couplings follow from the 
 | Test | Evidence and status |
 |---|---|
 | An axial-current measurement | A new constraint in the six-doublet theory produces three Goldstone bosons. With a pure flavour D term the response of their decay constant predicts the coefficient of a soft logarithm. This assumes a locally stable real vacuum and no additional interacting massless sector. |
+| [Pion beta decay](papers/PION-TANGENT.md#a-massive-neutral-exchange-in-pion-beta-decay) | One explicitly lifted Dirac Goldstino gives both pion vertices. A regular interaction can cancel the rate shift while leaving a different crossed amplitude. The Dalitz moment removes two constant contacts at tree level. Physical neutral-current matching, isospin and radiation remain open in [#29](https://github.com/arivero/dualsm/issues/29). [Integral](scripts/pion_beta_pole.py) |
 | A two-pion scattering test | A direct electron assignment gives an interaction of relative magnitude $s/(2e^2F^2)$ in the local tree approximation. It overshoots near-threshold data. A light radial fermion can reduce the rate, but the illustrative fit violates vacuum stability and the charged pion lifetime. |
 
 [A gapped supersymmetric channel with calculable loop control](papers/GAPPED-LOOP.md) · [PDF](papers/GAPPED-LOOP.pdf)

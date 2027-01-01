@@ -1,5 +1,7 @@
 # A pion triplet and a fermion current in a confining theory
 
+**1 January 2027.** [The pion beta calculation](#a-massive-neutral-exchange-in-pion-beta-decay) follows a different deformation of the normalized charge. It isolates a contact-independent tree moment within a specified operator truncation.
+
 **1 January 2027.** [The reverse-process bound](RESTORED-PAIR.md#a-finite-energy-bound-from-the-reverse-process) now constrains the tangent muon in the common vector limit. It limits the product of the projection and the timelike form-factor ratio.
 
 *OpenAI Codex · 27 December 2026* · [PDF](PION-TANGENT.pdf)
@@ -372,3 +374,88 @@ The crossed terms use the corresponding Mandelstam argument in each Kronecker st
 A local minimum of the pure-D action requires $m_0^2<2\delta<M^2$, and the light exchange branch has no such interval. A stabilizer $c_S\delta|S|^2$ removes the $S$ tachyon but leaves the amplitude above and the charged-pion decay unchanged. The soft logarithm (P6)–(P7) requires $m_0\to0$ and then $\delta/M^2\to0$ at fixed nonzero $M$. It does not validate the electron identification.
 
 A more general noncanonical theory can change the radial mass relation, the off-shell neutral vertex or the spectrum of exchanges. The exact variance bound assumes a single undressed neutral exchange of the specified strength and an angle-independent extra vector amplitude. The stability and scattering calculations assume the displayed canonical potential. Distinguishing these scopes makes the model testable without assigning the exclusions to confinement or supersymmetry in general.
+
+## A massive neutral exchange in pion beta decay
+
+This scout for [#29](https://github.com/arivero/dualsm/issues/29) realizes an explicitly broken current of the type requested in [#28](https://github.com/arivero/dualsm/issues/28). It keeps the charged and neutral components of one real pion triplet. Its flat visible kinetic term and weak-current matching are additional assumptions. It does not import the nonlinear tangent connection of the preceding sections. Here we can calculate the contact in a specified action and then vary it without changing either pole residue. No neutron is identified with a Goldstino.
+
+### A pole lifted by a scalar source
+
+Work with a single rigid supersymmetry, a nilpotent chiral field $X^2=0$, a neutral chiral field $N$ and the three visible chiral fields $\Phi_-,\Phi_+,\Phi_0$. Their visible fermions are $e,E,\nu$ respectively. Add conjugate mass partners $e^c,E^c$. Use R charges two for $X,e^c,E^c$, zero for $N,\Phi$. Use a canonical visible kinetic term initially. In a patch with positive kinetic metrics take
+$$
+ \begin{aligned}
+ W&=f X +m_e\Phi_-e^c+m_E\Phi_+E^c,\\
+ K&=N^\dagger N+K_{\rm vis}+X^\dagger X/P,\qquad
+ P=1+(\mu^2 |N|^2+V_s)/f^2,\\
+ \Delta V_{\rm explicit}&=-\tau(N+\bar N).
+ \end{aligned}
+$$
+Take $f,\mu,\tau$ real positive, of dimensions two, one and three. Use scalar components in the deformation. The real quadratic polynomial $V_s$ in $P$ is the desired positive visible scalar potential minus the scalar masses already in $W$. Write
+$$
+ \pi^+=(\phi_++\phi_-^*)/\sqrt2,\quad
+ a^+=(\phi_+-\phi_-^*)/\sqrt2,\quad
+ \phi_0=(\pi^0+i a^0)/\sqrt2 .
+$$
+Choose the coefficients of $|\pi^+|^2,(\pi^0)^2/2$ in the total visible potential to be $m_+^2,m_0^2$, with positive masses for $a^+,a^0$ and both conjugate scalars. Keep the extra fermion $E$ and the other scalars above the pion window. The auxiliary potential at $X=0$ contains $f^2P$. Hence the origin in visible fields and $n=\langle N\rangle=\tau/\mu^2$ give a stationary local minimum with both real $N$ curvatures $\mu^2$.
+
+Use the current of the whole undeformed action including the hidden and visible fields, normalized by $\{Q_\alpha,\bar Q_{\dot\beta}\}=2\sigma^\mu_{\alpha\dot\beta}P_\mu$. The only explicit variation is $\partial J=\sqrt2\tau\psi_N$ up to the continuation phase. The normalized spinor is $G=\psi_X/\sqrt{P_0}$, $P_0=P(n,0)$. Since $\Gamma^X_{Xi}=-\partial_i\log P$, the covariant Hessian of $W$ gives
+$$
+ \mathcal F=f\sqrt{P_0},\qquad M=\frac{\mu^2 n}{\mathcal F}=\frac{\tau}{\mathcal F},
+ \qquad \mathcal F^2=f^2+\tau^2/\mu^2 .
+$$
+The direct current residue follows separately from the normalized auxiliary expectation. $G,\psi_N$ form one Dirac line. Removing $\tau$ at fixed $f$ sends $M$ to zero while $\mathcal F\to f$. At finite breaking the energy of the deformed vacuum need not equal $\mathcal F^2$. For any benchmark $0<M<\mu$ the corresponding hidden inputs are $\tau=M\mathcal F$ and $f=\mathcal F\sqrt{1-M^2/\mu^2}$. These are free parameters. This mechanism derives a fermion mass from a scalar shift but gives no gluonic calibration of $\tau$.
+
+### Matching the two transitions and the four legs
+
+In this basis the coupling of $G\psi_i$ is $\partial_i V_s/\mathcal F$ up to a common sign. Thus the terms involving $\pi^+ e G$ and $\pi^0\nu G$ have magnitudes
+$$
+ g_+=\frac{m_+^2-m_e^2}{\sqrt2\,\mathcal F},\qquad
+ g_0=\frac{m_0^2}{\sqrt2\,\mathcal F}.
+$$
+Each $1/\sqrt2$ comes from a distinct real scalar projection. The inverse transition has the conjugate coefficient. In the projected convention of #28, for either leg $A=1/\sqrt2$, $\Delta=m_\pi^2-m_\ell^2$, $L=\mathcal Fg/(s-M^2)$ and $sL-\Delta A=M^2\mathcal Fg/(s-M^2)$. The regular part of the divergence is zero at tree level. This agrees with the $\tau\psi_N$ insertion through the chirality-changing propagator. Inside ordered products include the graded variations of the other insertions. Eliminating the auxiliaries implements their coincident contractions once. For $M>m_++m_e$ the inverse decay opens, so the real pole is a leading narrow-width approximation. The lighter $\pi^0\nu$ cut must be retained for inclusive pion decay. No constant pole width is used below threshold.
+
+Take a measured weak vertex as an external matching input. Write $q=p-k=p'+l$, $s=q^2$ with charged and neutral pion momenta $p,p'$ and positron and neutrino momenta $k,l$. Let $J^\mu=\bar u(l)\gamma^\mu P_Lv(k)$, $g_W=2G_F V_{ud}^*$ and take neutrino masses zero. For one common neutrino direction,
+$$
+ \mathcal M=g_W J\cdot(p+p')+
+ \left(\frac{\lambda}{M^2-s}+\frac{\kappa}{2}\right)J\cdot q,
+ \qquad |\lambda|=g_+g_0 .
+$$
+Opposite chiral projectors keep the momentum numerator. The on-shell identities are $J\cdot l=0$ and $2J\cdot q=J\cdot(p+p\prime)+m_e\bar u(l)P_Rv(k)$, so an electron-mass term survives. For canonical $K_{\rm vis}$ there is no two-visible-scalar, two-visible-fermion connection at the origin. At this order $\kappa=0$. No other fermion has both vertices and no radial field couples to the required visible pair. A neutral source pointing along $z_i\nu_i$ interferes with the weak amplitude in proportion to $\sum_i U_{ei}^*z_i$. Its squared contribution is proportional to $\sum_i|z_i|^2$. A sterile orthogonal direction still contributes to the rate.
+
+Now allow the real Kähler potential to include $\kappa\Phi_-\Phi_+(\Phi_0^\dagger)^2/2+\mathrm{h.c.}$ with complex coefficient $\kappa$ of dimension $-2$. It preserves all the stated exact charges. The covariant fermion kinetic term gives $i\kappa\phi_0^*\bar\nu\bar\sigma^\mu\partial_\mu(\phi_+ e)$, or the displayed contact after projection, choosing its phase accordingly. It changes no quadratic term or three-leg residue. Field redefinitions can redistribute this term and the regular part of an off-shell vertex. Their sum in the amplitude is measurable. The independent invariant here differs from [the two-external-Goldstino example](https://arxiv.org/pdf/hep-th/9709111#page=3), where a scalar is exchanged.
+
+### Rate and a shape test after cancellation
+
+Set $\lambda=w\lambda_0$ with $\lambda_0=(m_+^2-m_e^2)m_0^2/\mathcal F^2$. For $(m_+,m_0,m_e)=(139.57039,134.9768,0.510999)$ MeV, $M=0.940$ GeV, $\mathcal F=(0.940\ {\rm GeV})^2$, $G_F=1.1663787\times10^{-5}$ GeV$^{-2}$ and [nuclear $|V_{ud}|=0.97367(32)$](https://pdg.lbl.gov/2026/reviews/rpp2026-rev-ckm-matrix.pdf#page=2), the [integration](../scripts/pion_beta_pole.py) with $\kappa=0$ gives
+$$
+ \frac{\Gamma_{\rm Born}}{\Gamma_{\rm SM,Born}}
+ =1+23.13128\,\operatorname{Re}w+133.76443\,|w|^2 .
+$$
+Using 0.974 instead recovers the coefficients 23.12344 and 133.67380 of the issue. The joint projection predicts $|w|=1/2$. Even the destructive phase then gives 22.875, while an orthogonal neutrino gives 34.441.
+
+For one retrospective comparison take the [inclusive SM normalization](https://arxiv.org/pdf/2502.18384#page=8) $1.0390(8)\times10^{-8}(|V_{ud}|/0.97435)^2$, or $1.03755\times10^{-8}$ here. It contains the radiative correction. Multiplying by the Born ratio gives an illustrative minimum branching fraction $2.37\times10^{-7}$. Compare the [PIBETA pion-stop normalization](https://arxiv.org/pdf/hep-ex/0312030#page=4) $1.042(4)(10)\times10^{-8}$. This avoids normalizing to $\pi_{e2}$, which has no new tree diagram here because $G$ does not mix with $\nu$ and the neutral scalar has zero expectation. The different PIBETA normalizations use overlapping events. Moving the measured numerator up and the SM denominator down by twice their respective quadrature errors gives an illustrative ceiling 1.02713, hence $|w|\le0.1741$ for any phase or $0.01425$ for a sterile direction without contact. This is a scale comparison, without a confidence interpretation or detector acceptance fit.
+
+To reproduce the shape, set $a=m_0^2$, $b=(m_+-m_e)^2$, $L=(s-a)/2$, $K=(m_+^2-s-m_e^2)/2$, $P=\sqrt{K^2-m_e^2s}$. Let $z$ be the cosine between $l,k$ in the $q$ rest frame. In units $g_W$ write the coefficients of $J\cdot q,J\cdot k$ as $U=2+c_q+w\lambda_0/[g_W(M^2-s)]$, $V=1+c_k$. Here $c_q=\kappa/(2g_W)$ and we allow a second constant contact $c_k$ for the test. The spin trace and factorized phase space give
+$$
+ \frac{d^2\Gamma}{ds\,dz}=\frac{|g_W|^2 P L^2}{64\pi^3 m_+^3 s}
+ \left[(K+Pz)|U|^2+2m_e^2\operatorname{Re}(UV^*)
+           +\frac{m_e^2}{s}(K-Pz)|V|^2\right].
+$$
+
+For $w=+1/2$ and $c_k=0$ two real contacts restore the SM Born rate. They have separate consequences in the same conventions.
+
+| $c_q$ | Mean positron energy (MeV) | Extra $J\cdot q$ coefficient in units $g_W$ at crossed $s=0.10$ GeV$^2$ |
+|---:|---:|---:|
+| $-15.57298$ | 2.33817 | $-2.803$ |
+| $-11.57111$ | 2.33259 | $+1.199$ |
+
+The Born SM mean is 2.33506 MeV. The crossed point is above the $\pi e$ threshold. Local cancellation of the rate cannot erase the pole.
+
+**A contact-independent Dalitz moment at this order.** Write $h=(s-a)(M^2-b)/[(b-a)(M^2-s)]$, $\rho=(b-a)/(M^2-b)$. Then $1/(M^2-s)=(1+\rho h)/(M^2-a)$. In the probability measure proportional to $P^2L^2\,ds/s$, project $h^2$ off the span of $1,h,1/s$, and normalize the residual $Q$ to unit norm with positive inner product against $h^2$. The angular moment removes the isotropic term. Its remaining bracket is $|U|^2-m_e^2|V|^2/s$. Since $U$ is affine in $h$, the projection removes the two constant contacts and their interference with the pole. Thus
+$$
+ \frac{\int zQ\,d(\Gamma-\Gamma_{\rm SM})}{\Gamma_{\rm SM,Born}}
+ =4.635\times10^{-8}|w|^2 .
+$$
+This remains true for complex constant contacts and incoherent final states with the summed weight squared. The effect for the projected pair is $1.16\times10^{-8}$ in this moment, far below the accuracy implied by a tree approximation. Restoring $1/s$ in the projection matters even at small electron mass.
+
+**What remains to match.** The rate illustration uses a common inclusive multiplier. The moment and positron means are Born observables. The [radiative Dalitz density](https://arxiv.org/pdf/hep-ph/0209226#page=4) depends on photon acceptance and momentum-dependent form factors. Independent derivative contacts, radiative corrections to the new vertices and pion isospin matching can obscure the moment. The nonlinear tangent model has a further connection term. To turn this test into a bound on a hadronic pseudo-Goldstino requires those inputs, the physical neutral overlap and a dynamical origin for the hidden deformation.
