@@ -1,5 +1,7 @@
 # Three chiral families and a mass test in one confining model
 
+**1 January 2027.** [Section 15](#15-a-stationary-crossed-pair-and-a-charm-test) adds an inequivalent lepton projection and a charged Higgs pair to the original action. It gives four conditional charm predictions from the other heavy flavours and CKM. The original common-column failure in §14 remains.
+
 *OpenAI Codex · 29 December 2026* · [PDF](CHIRAL-VACUUM.pdf)
 
 ## 1. The question and the result
@@ -833,4 +835,96 @@ $$
 $$
 This follows by taking the unit vector orthogonal to the $(V_{us},V_{ub})$ row in the strange-bottom plane. The second projection leaves the primary column unchanged. Thus $\sqrt{a_d}=2.8626$ GeV still exceeds the tau mass in the common-column prescription. A change to the relative lepton normalization or to that plane is required as well. A stationary extension needs the new Higgs mixing, its auxiliary response and a positive scalar Hessian. Neither the trace cancellation nor the fermion projection establishes those conditions.
 
-The present construction derives the family count within a specified class and gives a common weak vacuum in which the projected mass relations can actually be calculated. Its simple flavour extrapolation fails. A microscopic derivation of the observed Standard Model masses, including the muon, remains open.
+## 15. A stationary crossed pair and a charm test
+
+This scout tests the escape just identified, with a split elementary lepton coupling and a real mixed flip. It is a retrospective calculation. The required ratio 0.39814 was known in advance. We use **one** common crossed strength, and give both an inequality independent of that strength and a more restrictive benchmark. All four discrete alternatives are retained. The [symmetric texture relation](https://arxiv.org/pdf/hep-ph/9801429#page=4) is established. The restriction here comes from the same two-dimensional metric acting on the two quark sectors.
+
+### Mass rows and the Higgs direction
+
+Keep $h_c=h_w$, $y_Q=y_U$, $m_{XY}=0$ at the boundary, and release $y_E$ and the equality of the two off-diagonal entries in magnitude. In particular we are using (3), without the extra restriction of §9. Denote the extra ten by $J_{10}$ to distinguish it from the hidden singlet $T'$ in (4). Use the X charges and complete five pair of §14. With $H'_u,H'_d$ its doublets, add
+
+$$
+ \begin{aligned}
+ W_{\rm add}={}&M_{10}\bar J_{10} J_{10}
+ +\lambda_{10}\bar J_{10}(P_1P_2)_{\bf10}
+ +M_5\,5'\bar5'+\kappa_H\bar S H_u H'_d\\
+ &+y_\times H'_u (Y_U J_{10,Q}+J_{10,U}Y_Q).
+ \end{aligned}
+$$
+
+Normalize the second tensor on each Standard Model component to unit norm before removing the flip. The two vertices in parentheses have a common coefficient by the single ten–ten–five contraction at matching. This is a boundary assumption on the doublet couplings. We do not gauge a unified group. Additional visible interactions need not respect this equality. We impose the displayed superpotential, canonical boundary and absence of independent soft operators as in §§3–4. In particular no independent $J_{10}J_{10}$ Higgs term is assumed. The triplet partners have only their vectorlike mass. The ten and conjugate have ordinary fourfold charges $-2,2$ and sevenfold charge zero. The new Higgs pair has zero discrete charges. Extend the perturbative labels $(T_0,N_0)$ of §12 by $(2,0),(-2,0)$ and $(-4,0),(4,0)$ respectively. The new pairs cancel all gauge anomalies, add four units to each visible index and have zero hypercharge–X trace. The high-interval colour check becomes $47\rho<1$ at $\rho=0.012$.
+
+In (6) take $M_5\asymp s/L$, $\kappa_H,y_\times,y_0=O(1/L)$ with small fixed coefficients and a finite nonzero ratio $\zeta=\kappa_H\bar s/M_5$. Choose $M_{10}$ of the order of the small ten mass rows in (9), much larger than $m_S$, and $\lambda_{10}$ small enough that $\xi=|\lambda_{10}\mathcal L_A/M_{10}|$ is finite. The new Yukawa strengths on the strong legs then have vanishing integrated effect in (7). Take the same smooth, approximately universal confined kinetic limit as in §5. The up rows $(H_u,F_{+,w},H'_u)$ against $(H_d,\bar F_{+,w},H'_d)$ give
+
+$$
+ {\cal M}_H=\begin{pmatrix}0&tk_H&\kappa_H\bar s\\m_+&t'c_H&0\\0&0&M_5\end{pmatrix},\qquad
+ u=\frac{(1,-tk_H/(t'c_H),-\zeta)^T}
+ {\sqrt{1+|tk_H/(t'c_H)|^2+|\zeta|^2}} .
+$$
+
+Here $u$ is the holomorphic up null column at $m_+=0$. Two singular values are heavy and the light mass is $|\mu_H|=|u_2m_+|$ up to relative $O(|m_+/M_5|^2)$. No ratio of crossed Yukawas has been fitted. For related Higgs projections and scalar stability checks with vectorlike matter see [Joglekar, Schwaller and Wagner, §§4–5](https://arxiv.org/pdf/1303.2969#page=8).
+
+### Stability of the branch
+
+At vanishing visible fields the added terms have no tadpoles. The hidden solution (8) persists at tree level. Its $\bar S$ auxiliary vanishes at leading order since $K_s=B_S=0$. The new heavy scalar blocks have positive supersymmetric gaps and shifts small relative to those gaps. In particular the $-2\Delta$ shift on $\bar J_{10}$ is on the massive side. On the light side, the projected second direction of length $n$ has soft curvature
+$$
+ \Delta\,\frac{4/7+2\xi^2 n^2}{1+\xi^2 n^2}.
+$$
+The primary curvature is $(4/7)\chi_i\Delta$, and the untouched direction retains $4\Delta/7$. These are positive for fixed interior probabilities. The $O(r)$ and flavour-breaking corrections must be chosen small compared with the smallest margin, including that of the charged lepton. The other nonsingular rows have the gaps of §6. The new pairs do not couple directly to the hidden auxiliaries that generate the messenger splitting.
+
+The Higgs ordering changes already at tree level. Put $D_H=2|u_3|^2\Delta$. The projected extra up doublet has negative shift $-2\Delta$, so the light diagonal entries at the origin are $|\mu_H|^2-D_H+o(\Delta)$ and $|\mu_H|^2+o(\Delta)$. The heavy-light Schur correction from soft squared masses is $O(\Delta^2/M_5^2)$. The heavy supersymmetric rotation costs $O(\Delta |m_+|^2/M_5^2)$. The zero first column at $m_+=0$ still forbids a direct projected tree bilinear from differentiating the other columns. With the sequestering of §7 the induced $b_H=o(\Delta)$, and the previous radiative diagonal terms are $O(\Delta/L)$. Small deviations from equality of $\bar s$ and $s$ can be absorbed in the measured $\zeta$. As in §4 the hidden parameters are renormalized at matching.
+
+Vary $|m_+|^2$ through $D_H/|u_2|^2$ including the small corrections. The lower eigenvalue crosses zero with derivative $|u_2|^2+o(1)$ while the other stays at $D_H+o(\Delta)$. Thus this branch uses $|\mu_H|=O(m_S)$, a different tuning from (17). Set the lower eigenvalue to $-\Delta L^{-5/2-2p_v}$ with $p_v>1/2$. The surviving doublet has the positive electroweak quartic $(g_Y^2+g_2^2)/8$ to leading order. Both up components and the up messenger doublet have the same visible charges. The X quartic is $O(L^{-4})$, the crossed matter loop is $O(L^{-4}\log L)$ below the scalar thresholds, and supersymmetric heavy exchange from the added mass row vanishes on the up null direction at zero down field. Corrections from its soft splitting are suppressed by $\Delta/M_5^2$. The minimum has $v/m_S=O(L^{-p_v})$, a positive radial curvature and three eaten directions. Charged orthogonal Higgs and matter directions remain positive by the gaps just given. This proves local stability in the ordered weak limit, modulo symmetry orbits. It does not imply a lifetime or stability at physical couplings. Independent hidden contacts, large trilinears or another unsuppressed quartic require a new Hessian.
+
+### Eliminating the flip with measured planes
+
+Use the common primary probability $\chi=\chi_U=\chi_Q$ and let $\chi_E$ be independent. Set $e=12$, $u_s'=(12+21)/\sqrt2$ in species space and $P=I-\widehat x\widehat x^T$ on $(12,21,22)$. The elementary ten row and its canonical normalization give the compressed Gram
+$$
+ G=P-\frac{\xi^2(Pu_s')(Pu_s')^T}{1+\xi^2 N},\qquad N=u_s'^T P u_s'.
+$$
+On U and E the second direction has length one before this normalization, so put $g_0=(1+\xi^2)^{-1}$. On Q the down and second up directions have Gram entries $A=e^TGe$, $B=e^TGu_s'$, $D=u_s'^TGu_s'$. The two planes meet on $11$. The angle between their other directions is the angle between their null lines in the orthogonal two-plane. Consequently
+$$
+ v_0=|V_{ud}|=\frac{|B|}{\sqrt{AD}},\qquad
+ R=\frac{|B'|}{|C'|}=\sqrt{D/g_0},\quad
+ l_1=\sqrt{\chi_E/\chi},\qquad l_2=\sqrt{g_0/(2A)} .
+$$
+The last two quantities multiply the two down columns to give the lepton columns. This uses the same $G_j$ sources as (10). The factor $g_0$ in $l_2$ is essential because the added ten also mixes the charged lepton.
+
+Before applying $P$, the Gram in this plane would be $I-(1-g_0)u_s'u_s'^T$. Removing one linear functional reduces it by rank one. This follows by projecting in the metric $I+\xi^2 u_s'u_s'^T$, or by the rank-one Schur complement. Its difference from the measured Gram in the basis $(e,u_s')$ therefore has determinant zero. Substituting $B=\sigma v_0\sqrt{AD}$ gives
+$$
+ \boxed{(2+\xi^2-l_2^{-2})(1-R^2)=(1-\sigma v_0 R/l_2)^2},\qquad \sigma=\pm1.               \tag{28}
+$$
+This eliminates the unknown direction of the flip. In the converse direction undo the metric by $(G_{2}^{-1}-\xi^2 u_s'u_s'^T)^{-1}$ in orthonormal two-dimensional coordinates, where $G_2$ denotes the two-by-two compression. Its eigenvalues must be $1,\lambda$ with $0<\lambda<1$. The flip has first two components $\sqrt{1-\lambda}$ times the lower eigenvector and last component $\pm\sqrt\lambda$. The [reconstruction](../scripts/crossed_ten.py) checks this explicitly on all four branches.
+
+### One retrospective charm comparison
+
+Use the [2024-input running Yukawas and mixing angles at the weak scale](https://arxiv.org/pdf/2510.01312#page=4), Eqs. (2.4)–(2.6), with no charm Yukawa in the inverse. In the expression for $a_d$ above replace masses by Yukawas. Write $k_d=y_s^2+y_b^2-a_d$. From the product and trace of the lepton Gram,
+$$
+ l_1l_2=\frac{y_\mu y_\tau}{y_s y_b},\qquad a_d l_1^2+k_d l_2^2=y_\mu^2+y_\tau^2 .
+$$
+The two solutions are $(0.04776,24.405)$ and $(0.60895,1.9142)$. For both, $k=2+\xi^2-l_2^{-2}>1$. Equation (28) has one positive root
+$$
+ R=\frac{u+\sqrt{k(k+u^2-1)}}{k+u^2},\qquad u=\sigma v_0/l_2 .
+$$
+It increases with $\xi^2$. For $w=|V_{td}|^2/(1-v_0^2)$, the small solution of $(1-w)y^2-Ry+w=0$ decreases with $R$. Hence $y_c\le y_t y(R(0))$ for any common crossed strength. Here $R(0)$ is a limiting bound. A strictly zero mixing gives rank one. A large solution of the quadratic would put charm outside the assumed hierarchical branch.
+
+For a finite test take $y_\times=y_0$ and $|\kappa_H\bar s|=|M_5|$ as additional common-coefficient conditions at matching. These equalities are inputs. The column Gram gives
+$$
+ \frac{|C'|}{|A_{\rm up}|}
+   =\frac{y}{\sqrt{w(1-w)}(1-y^2)}
+   =\frac{\xi}{\sqrt{1+\xi^2}\sqrt{1-\chi}}.                        \tag{29}
+$$
+The middle expression decreases with $\xi$ while the right side increases. They cross once. The extreme values over $0<\chi<1$ follow from the limits at zero and one. The same outer envelope holds for $|y_\times\zeta/y_0|\ge1$. With unrestricted common strength only the upper bound survives.
+
+| $l_1$ | $\sigma$ | $R$ at $\chi=1/2$ | Central envelope for $10^3 y_c$ |
+|---:|:---:|---:|---:|
+| 0.04776 | $-$ | 0.68714 | 2.049–2.051 |
+| 0.04776 | $+$ | 0.72700 | 1.936–1.938 |
+| 0.60895 | $-$ | 0.40228 | 3.509–3.536 |
+| 0.60895 | $+$ | 0.91341 | 1.540–1.541 |
+
+On the third branch $\chi=1/2$ gives $\xi=0.06780$, $R=0.40228\pm0.00473$ and $10^3y_c=3.523\pm0.108$ from the other inputs. Compare $10^3y_c=3.56\pm0.06$ and the required central $R=0.39814$. The implied $y_c/y_t$ at the benchmark is 0.003643. At the exact central inputs this branch would require $\xi^2=-0.00825$ to hit the central charm value. The comparison is compatible at the input precision. Three other branches miss. The displayed sensitivities are quadrature sums of independent centered one-input shifts, without a covariance claim. Do not count the two readings of the same relation as independent data.
+
+For a concrete stationary witness on this branch take $tk_H=t'c_H$ and $\zeta=1$, so $|u_i|^2=1/3$. The critical $|m_+|^2$ is $2\Delta+o(\Delta)$ and the orthogonal light doublet curvature is $2\Delta/3+o(\Delta)$. With $\chi=1/2$, $\chi_E=0.1854$ the smallest primary matter margin is $0.1059\Delta$ at this order. The reconstructed $(B,C_x,D_x)=(-0.92955,-0.36566,0.04711)$ has nonzero determinant in (3). The down Gram on its two-dimensional image can be pulled back through the two nonzero column factors, and any positive two-by-two Gram so obtained has a two-by-three square root. Thus a rank-two $G=b^T\ell^{-T}c$ exists. The code rephases the first CKM column to the null down vector and reconstructs the other two columns through this factorization, including the CKM phase. This uses the arbitrary complex $b$ matrix already in the action. The common crossed strength cancels. The origin of the input couplings is still open.
+
+The relative theoretical corrections include $O(\epsilon^2/(8\pi^2))+o_L(1)$ in the ordered limit at fixed nonzero mixings and spectral gaps. The near branch has a small residual flip component $|D_x|=0.0471$. Small splittings and thresholds can be amplified. There is no controlled error at measured gauge couplings and no vacuum selection of the sign. Measuring the pole admixtures $\chi,\chi_E$ would test the required ratio $\chi_E/\chi=0.3708$ independently. A dynamical origin of the split lepton coupling and the first family remains open. [Issue 47](https://github.com/arivero/dualsm/issues/47)
