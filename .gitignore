@@ -27,3 +27,8 @@ nohup.out
 
 # Python bytecode (scripts/ import each other)
 __pycache__/
+
+# Optional offline reference copies
+/sources/*.pdf
+!/sources/sannino-2407.17281.pdf
+!/sources/bi-terning-2208.07842.pdf

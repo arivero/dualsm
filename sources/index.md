@@ -1,5 +1,8 @@
 ---
-layout: dirlist
+layout: default
 title: Source Papers
-description: Reference PDFs used as sources for the lecture course.
 ---
+
+# Source Papers
+
+See the [reference source catalogue](https://github.com/arivero/dualsm/blob/master/sources/README.md) for links to the original papers.

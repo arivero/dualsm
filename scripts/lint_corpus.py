@@ -3,7 +3,7 @@
 Corpus linter for the Dualised Standard Model repository.
 
 Covers every TeX source (lectures 1-11 and preamble, exercise sets 1-9,
-papers 1-4), the 23 reference PDFs in sources/ and the related-papers
+papers 1-4), the 23 reference records in sources/ and the related-papers
 snapshot. Checks, in order:
 
   A. inventory      every .tex has a tracked PDF and vice versa
@@ -23,8 +23,7 @@ snapshot. Checks, in order:
   E. bibliography   every \\bibitem that cites one of the sources/ PDFs (or a few
                     other often-miscited papers) names the right authors and
                     arXiv archive; arXiv:2407.17281 carries its canonical title
-  F. sources index  sources/README.md lists every PDF and the right total
-                    (warning only)
+  F. sources index  sources/README.md maps all 23 canonical filenames to arXiv
   G. related-papers index.html is current and the dualsm_paper* copies equal
                     papers/*/paper.{tex,pdf} (scripts/gen_related_index.py)
   H. verify scripts every scripts/verify_*.py exits 0
@@ -506,9 +505,6 @@ def bib_blocks(text):
 def check_bibliography():
     section("E. Bibliography against sources/")
     pdfs = {os.path.basename(p) for p in glob.glob(os.path.join(ROOT, "sources", "*.pdf"))}
-    for arxiv, (_, _, _, pdf) in CANONICAL.items():
-        if pdf and pdf not in pdfs:
-            error(f"sources/{pdf} (arXiv {arxiv}) is missing")
     unmapped = pdfs - {c[3] for c in CANONICAL.values() if c[3]}
     for pdf in sorted(unmapped):
         warn(f"sources/{pdf} has no entry in lint_corpus.CANONICAL")
@@ -543,24 +539,28 @@ def check_bibliography():
 
 
 # ============================================================
-# F. sources/README.md (warning only)
+# F. sources/README.md canonical source mappings
 # ============================================================
 
 def check_sources_readme():
-    section("F. sources/README.md index (warnings only)")
+    section("F. sources/README.md index (canonical mappings)")
     readme = os.path.join(ROOT, "sources", "README.md")
-    pdfs = sorted(os.path.basename(p) for p in glob.glob(os.path.join(ROOT, "sources", "*.pdf")))
     text = read(readme) if os.path.exists(readme) else ""
-    missing = [p for p in pdfs if p not in text]
-    if missing:
-        warn(f"sources/README.md does not list {len(missing)} of {len(pdfs)} PDFs: "
-             f"{', '.join(missing)}")
+    expected = [(number, archive, pdf) for number, (archive, _, _, pdf) in CANONICAL.items() if pdf]
+    if len(expected) != 23:
+        error(f"Expected 23 source mappings, got {len(expected)}")
+    rows = text.splitlines()
+    for number, archive, pdf in expected:
+        identifier = f"{archive}/{number}" if archive else number
+        url = f"https://arxiv.org/abs/{identifier}"
+        matches = [row for row in rows if row.startswith("| ") and f"`{pdf}`" in row and f"({url})" in row]
+        if len(matches) != 1:
+            error(f"sources/README.md must map {pdf} once to {url}")
     m = re.search(r"Total papers:\**\s*(\d+)", text)
-    if not m or int(m.group(1)) != len(pdfs):
-        warn(f"sources/README.md total ({m.group(1) if m else 'none'}) differs from "
-             f"the {len(pdfs)} PDFs present")
-    if not missing and m and int(m.group(1)) == len(pdfs):
-        ok(f"sources/README.md lists all {len(pdfs)} PDFs")
+    if not m or int(m.group(1)) != len(expected):
+        error("sources/README.md total differs from expected mappings")
+    else:
+        ok(f"sources/README.md declares {len(expected)} source mappings")
 
 
 # ============================================================

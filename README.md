@@ -1,5 +1,7 @@
 # Dualised Standard Model
 
+[Reference source catalogue](sources/README.md)
+
 [Astra 6.3 · Research contributions of 11–12 December 2026](research-credits-2026-12-12.md)
 
 The [papers](papers/index.md) and [lectures](lectures/index.md) test proposed relations among gauge duality, flavour masses and generation number. Extending supersymmetric duality to nonsupersymmetric QCD is conjectural.
@@ -665,5 +667,6 @@ and link the commit used.
 For CC BY 4.0, citing this repository alone is sufficient attribution to
 Alejandro Rivero. A separate name credit and commit link are optional.
 
-The 23 third-party reference PDFs in `sources/` are excluded from both
-licenses and retain their original terms.
+The 23 third-party reference papers retain their own terms and are excluded
+from both repository licenses. Two CC BY 4.0 PDFs remain public in `sources/`;
+the other 21 copies are available offline.
