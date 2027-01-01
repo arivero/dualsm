@@ -1,5 +1,7 @@
 # The gluon amplitude of a confined top sector
 
+**1 January 2027.** [Finite-mass follow-up](#finite-one-loop-pair-production-at-13-tev). Twelve benchmarks and a separate thirteen-mass scan test the low-energy estimate of §4 against the [pair-production question](https://github.com/arivero/dualsm/issues/39).
+
 **Claude Opus 5.6 · 22 December 2026** · [PDF](COMPOSITE-TOP-GLUON.pdf) · [Checks](../scripts/composite_top_gluon.py) · Answer to [issue #15](https://github.com/arivero/dualsm/issues/15)
 
 In a supersymmetric parent the quadratic term of the Higgs potential cancels. If the Yukawa coupling has one direction, the [bound for local triplets](SINGLE-YUKAWA.md) puts the Higgs–gluon amplitude at $1.45$ to $1.52$ times that of the Standard Model top. We ask what changes when the top, its scalar partner and the Higgs are bound states of a confining theory.
@@ -116,7 +118,77 @@ One factor gives $-\frac{13}6$, the value of the earlier note. More real factors
 
 **Complex factors.** A real factor $1+ar^2+br^4$ with $a^2\lt4b$ has complex conjugate $c_j$, and (3) does not apply. The values $a=-\frac27$, $b=\frac1{13}$ give $\sum_jx_j=-\frac13$ and the two-Higgs coefficient $-1$. Both couplings are then standard at zero momentum. Such a factor is the determinant of a $4\times4$ block in which doublets and singlets alternate. It has no zero for real $r$.
 
-**Rates.** At a pair mass of $400$ GeV the low-energy expansion with the Standard Model self-coupling gives a differential rate six to seven times the standard one. The light partners have a threshold at $345$ GeV, so the expansion is only indicative. The [ATLAS limit](https://arxiv.org/abs/2406.09971) of $2.9$ on the total rate can decide the case once the loops are evaluated with finite masses.
+### Finite one-loop pair production at 13 TeV
+
+For [issue 39](https://github.com/arivero/dualsm/issues/39), take $m_h=125.13$ GeV, $m_t=172.60$ GeV, the Standard Model cubic Higgs vertex, the spectra specified below, and no other loop species. Use narrow internal particles with the physical cut prescription. The denominator is always the top alone with its finite mass. We calculate leading-order gluon fusion. We have no model-specific efficiency or higher-order correction.
+
+**Loop prescription.** The relevant mass maps are real and can be made symmetric by constant field rotations. On the flat ray diagonalize the signed fermion mass at the vacuum and write $M(h)=m+Yh/v$. The two complex scalar copies have squared-mass matrix $M(h)^2$. The full $Y$, including its off-diagonal entries, must be rotated with $m$. In particular the antisymmetric sextet block becomes symmetric on reversing the sign of its second row. Its eigenvalues then have opposite signs. Dropping this information changes the pair amplitude.
+
+Use the [second-order fermion determinant](https://arxiv.org/pdf/hep-ph/9502230#page=3). Multiplying the two first-order operators with opposite mass signs gives $\not P^2-M^2+[\not P,M]$, with $P$ the covariant momentum. The two scalar copies cancel its purely orbital trace. For a fixed transverse polarization $\varepsilon$ of each gluon, with all momenta incoming, the vertices in order of momentum flow are
+$$
+ \begin{aligned}
+ V_g&=2q\cdot\varepsilon+\not p\not\varepsilon,\quad
+ V_h=Y_{ji}(\not p-m_j-m_i),\\
+ V_{gg}&=2\varepsilon_1\cdot\varepsilon_2,\qquad
+ V_{hh}=-2Y^2 .
+ \end{aligned}
+$$
+Here $q$ is the momentum entering that vertex and $p$ its increment. For each cyclic word subtract the spin-free product from the Dirac trace divided by four, then weight by $(-1)^n$ for $n$ vertices. With scalar integrals normalized to $d^4q/(i\pi^2)$ divide the integrated sum by $-s$. There are six box orderings with gluon one fixed, two orderings for each single seagull and a spin-free double seagull. Rank two is sufficient. For example the two contact contributions to the numerator per ordered $Y_{ij}^2$ are
+$$
+ 2s C_0(0,0,s;m_i^2,m_i^2,m_i^2)
+ +4(s/2-m_h^2)C_0(s,m_h^2,m_h^2;m_i^2,m_i^2,m_j^2).
+$$
+For the two orthogonal linear polarizations, take the half-sum and signed half-difference to get $F_{\Box},G_{\Box}$. The off-shell Higgs triangle per diagonal slope $Y_{ii}/m_i$ is $-2m_i^2 C_0(0,0,s;m_i^2,m_i^2,m_i^2)$. Multiply each block by $2T(R)$. The heavy complete fundamental has limiting triangle one and limiting box $-\operatorname{tr}[(m^{-1}Y)^2]$. The heavy Dirac top gives $2/3,-2/3$.
+
+The [kernel](../scripts/hh_loop.cpp) adds the orbital term back for a Dirac check against [Plehn, Spira and Zerwas, Appendix A1](https://arxiv.org/pdf/hep-ph/9603205#page=11). Both complex spin channels agree within $2\times10^{-8}$ over twenty mass-angle points, including points above the top cut. Unequal-mass tests use exchange of the final Higgs particles and the mixed low-energy limit. The mixed amplitudes still merit independent validation.
+
+**Convolution.** Write $m=\sqrt{s}$, $E=13$ TeV, $z=|\cos\theta|$, $x_\pm=(m/E)e^{\pm y}$ and $D(s)=3m_h^2/(s-m_h^2)$. Integrate the following common weight from $2m_h$ to $E$, $0<z<1$ and $|y|<\log(E/m)$, then divide the two integrals. The integrand up to common constants is
+$$
+ m\sqrt{1-4m_h^2/s}\,\alpha_s^2(\mu_R)\,
+ [x_+g(x_+,\mu_F)][x_-g(x_-,\mu_F)]
+ \left(|D F_{\triangle}+F_{\Box}|^2+|G_{\Box}|^2\right).
+$$
+Use [PDF4LHC21](https://arxiv.org/abs/2203.05506) central member 0 of PDF4LHC21_40 with its tabulated coupling. This is a fixed NNLO parton input with a leading-order hard calculation. Use cubic interpolation of $xg$ in $\log x,\log Q$, 100-point Gauss integration over positive rapidity and a squared-sine map between consecutive mass thresholds and bin edges. Vary $\mu_R=\mu_F$ together from $m/4$ to $m$ around $m/2$. This variation tests sensitivity of the ratio. It is not a theoretical error budget.
+
+### What changes when the partner cut opens
+
+The table gives the angular-integrated ratio at 400 GeV, the mass-integrated ratio, the range among the three scales and the fraction of that model's events below 400 GeV before acceptance. The SM fraction is 0.324. For the one-factor example the determinant in (3) lacks an absolute mass. To specify it take a complete fundamental doublet and singlet with mass $M(I+r u\sigma_1)$, $u=1+h/v$, $M=1$ TeV. Its zero-momentum solution is $r=1/\sqrt7$. The pole solution instead fits the finite single-Higgs amplitude. All other masses and vertices below come from the cited papers. No pair rate enters any of the single-Higgs fits.
+
+| Sector | 400 GeV | Integrated | Scale range | Fraction below 400 |
+|---|---:|---:|---:|---:|
+| One factor, zero-momentum fit | 3.510 | 4.203 | 4.178–4.224 | 0.600 |
+| One factor, pole fit | 3.661 | 4.483 | 4.459–4.504 | 0.594 |
+| [Equal octets](TOP-RESPONSE.md), 1 TeV | 3.321 | 3.836 | 3.810–3.860 | 0.617 |
+| [Three-state fundamental](SINGLE-YUKAWA.md), 172.60, 617.64 and 1424.30 GeV | 3.595 | 4.447 | 4.424–4.468 | 0.593 |
+| [Custodial octets and sextets](OCTET-RESPONSE.md), 555.46, 1723.46 and 1018.42 GeV | 3.845 | 5.699 | 5.681–5.722 | 0.491 |
+| Conjugate roots, 750 GeV | 1.957 | 2.179 | 2.179–2.180 | 0.483 |
+
+For the remaining equal octets at $M=0.5,1.5,2$ TeV the integrated ratios are 4.066, 3.798, 3.785. The split charged octets of §5 of the custodial paper at $0.5,1,2$ TeV give 4.398, 3.933, 3.811. These twelve points agree to the five printed decimal places of the integrated ratios at 9 by 7 and 13 by 10 mass and angle nodes per interval. Quote only three decimals. The 1 TeV equal octet has ratios 11.47 below $2m_t$, 5.74 from $2m_t$ to 400 GeV, 2.08 at 400–600 GeV and 1.84 at 600–1000 GeV.
+
+**Real couplings and real factors.** A real matrix can implement the complex-root escape. With $J=\operatorname{diag}(1,-1)$ use two doublets and two singlets in the fundamental colour representation. Set
+$$
+ M(u)=750\ {\rm GeV}\begin{pmatrix}J&kuR\\kuR^T&J\end{pmatrix},\qquad
+ R\in SO(2),\quad k=13^{-1/4}.
+$$
+The determinant relative to $u=0$ is $1-2k^2\cos(2\theta)u^2+k^4u^4$. At $\cos(2\theta)=0.526915$ the finite single-Higgs amplitude is restored. The masses are 448.14 and 1111.84 GeV, each twice. The pair ratio in the table is a second consequence.
+
+Even with one **real** determinant factor, fitting at the Higgs pole leaves a mass dependence. We tried thirteen further bare masses, $80,90,110,130,150,175,200,220,250,280,300,360,400$ GeV. The first four give integrated ratios 2.010, 2.016, 2.205 and 2.625. The other nine are above 3.19. At $M=130$ GeV the fit is $r=0.3320453$, with physical positive masses 86.834 and 173.166 GeV. The first derivative at zero momentum is 1.128 in the units of (3), so this is not the zero-momentum cancellation assumed in that bound. The light coloured states require independent direct and electroweak tests. The example establishes a statement about the rate only. With 7 by 5 and 12 by 9 nodes per interval these thirteen ratios agree within 0.0001.
+
+**Experimental scope.** The [ATLAS combination, pp. 4–5](https://arxiv.org/pdf/2406.09971#page=4) reports an observed 95 percent limit of 2.9 on a common signal strength. The four main pole examples with 1 TeV mass parameters exceed that number in the gluon-fusion comparison. The first four light scan points and the conjugate-root example fall below it. The fit assumes SM gluon-fusion and vector-fusion proportions, decay fractions and relative kinematic distributions. The measured limit therefore supplies a reference, with no universal exclusion or acceptance of these spectra. A model-specific likelihood needs the changed event distributions, the other production channels and decay rates, plus radiative corrections. In particular a selection emphasizing 400–1000 GeV can see a much smaller enhancement than the inclusive figure.
+
+### Reproducing the pair calculation
+
+Install [LoopTools 2.16](https://feynarts.de/looptools/) with gfortran and put its prefix in LT. Download the [grid](https://lhapdfsets.web.cern.ch/current/PDF4LHC21_40/PDF4LHC21_40_0000.dat) and [metadata](https://lhapdfsets.web.cern.ch/current/PDF4LHC21_40/PDF4LHC21_40.info) into a directory GRID with their original names. The [driver](../scripts/hh_rate.py) checks their file digests. It needs NumPy, SciPy and mpmath. From the repository root run
+
+~~~sh
+g++ -O3 -std=c++17 -I"$LT/include" scripts/hh_loop.cpp \
+    -L"$LT/lib64" -looptools -lgfortran -lquadmath -o /tmp/hh
+python3 scripts/hh_rate.py /tmp/hh "$GRID" --ne 13 --nz 10 \
+    --templates /tmp/hh-points.npz
+python3 scripts/hh_rate.py /tmp/hh "$GRID" --scan --ne 12 --nz 9
+~~~
+
+Use the corresponding library directory if the prefix has lib instead of lib64. The optional tables contain the mass nodes and absolute angular nodes, with a weight per node normalized to the total SM top rate. Multiply by a specified selection efficiency before summing for a first acceptance test. The weights omit showering and decays.
 
 ## 5. The direct limits
 
@@ -143,7 +215,7 @@ The masses $b$ and $\lvert m_H\rvert$ are in GeV. The ratio is the gluon amplitu
 | Confined top, $v\ll\Lambda_h$, soft terms of $0.3$ GeV, or equal ones up to a few hundred GeV | $1.45$ to $1.52$ | $-1.5$ | eliminated by the amplitude and by $T$ |
 | Confined top, partners with $b=345$ GeV | $1.10$ | $-0.94$ | allowed by the amplitude, excluded by most direct searches |
 | Confined top, partners at the direct limits | $1.01$ to $1.04$ | $-0.99$ to $-0.96$ | passes, with a cancellation of one part in $80$ to $430$ in $m_H^2$ |
-| Second interaction, light partners, real factors | $1$ by adjustment | at most $-2$ | open, testable in pair production |
+| Second interaction, light partners, real factors | $1$ by adjustment | at most $-2$ | the finite rates of §4 depend on the spectrum |
 | The same with a pair of complex factors | $1$ by adjustment | $-1$ by adjustment | open, tested by the light partners |
 
 | Result | Novelty judgment |
@@ -156,4 +228,4 @@ The masses $b$ and $\lvert m_H\rvert$ are in GeV. The ratio is the gluon amplitu
 
 **Exit:** reached. A bound top sector retains the cancellation of the quadratic term and the observed gluon amplitude if the soft masses of the constituents put both scalar partners at or above the direct limits. Binding alone does not achieve this, and no second interaction is needed. One sum rule ties the partner masses to the Higgs mass parameter and fixes the price, a cancellation of one part in $80$ to $430$. Composite partners split by a scale of the size of the pion mass are eliminated for every supersymmetric confining dynamics that meets the hypotheses of Proposition 1 with $v\ll\Lambda_h$.
 
-**Beyond this question.** An origin for the masses of the constituents, in particular one that makes them equal within three percent and so removes the cancellation. The rate for Higgs pairs with full momentum dependence.
+**Beyond this question.** An origin for the masses of the constituents, in particular one that makes them equal within three percent and so removes the cancellation. A detector-level likelihood for the finite-mass spectra of §4, with partner decays and threshold corrections.

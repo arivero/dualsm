@@ -356,6 +356,7 @@ For the original five flavours a vector force rotating $u,c$ puts the largest sp
 
 | Result | Evidence and status |
 |---|---|
+| [Finite pair-production rates](papers/COMPOSITE-TOP-GLUON.md#what-changes-when-the-partner-cut-opens) | At 13 TeV the four main pole fits give 3.84–5.70 times the top-only gluon-fusion rate at leading order. One real-factor spectrum gives 2.625. The ATLAS 2.9 limit assumes SM shapes. A detector-level comparison with the new spectra is open. [Loop kernel](scripts/hh_loop.cpp) · [Convolution](scripts/hh_rate.py) · [Benchmark weights](scripts/data/hh-benchmarks.npz) · [One-factor weights](scripts/data/hh-one-factor.npz) · [#39](https://github.com/arivero/dualsm/issues/39) |
 | Binding does not help | In the supersymmetric limit an anomaly of the constituents fixes the amplitude at 3/2 of the top value. The tool is textbook, the application is new here to our knowledge. |
 | One relation for two tests | In confining $SU(2)$ with six doublets the soft masses of the two top partners and of the Higgs add up to a loop term. An amplitude within ten percent needs partners near 340 GeV. The sum rule is known. Its use here is new to our knowledge and checked by a second model. |
 | The direct limits | Partners between 550 GeV and 1.3 TeV pass the amplitude and $T$ without adjustment. The Higgs mass parameter then needs a cancellation of one part in 80 to 430. |
@@ -388,6 +389,8 @@ For the original five flavours a vector force rotating $u,c$ puts the largest sp
 | [#14](https://github.com/arivero/dualsm/issues/14) | The gluino mass and soft scalar masses in the octet correction. The strong correction to the gluon condition that fixes the mixing | [Weak T](papers/WEAK-T-COMPOSITE.md) |
 | [#15](https://github.com/arivero/dualsm/issues/15) | An origin of the constituent masses that makes them equal within three percent and removes the cancellation in the Higgs mass | [Confined top](papers/COMPOSITE-TOP-GLUON.md) |
 | [#17](https://github.com/arivero/dualsm/issues/17) | A dynamical origin of the two sources and of their angle. A parent whose two supercharges turn into a chiral spectrum | [Partial breaking](papers/PARTIAL-BREAKING.md) |
+| [#39](https://github.com/arivero/dualsm/issues/39) | Fold the finite-mass and angular distributions through the selections for each Higgs decay channel and include the actual partner decays and QCD corrections. | [Pair calculation](papers/COMPOSITE-TOP-GLUON.md#reproducing-the-pair-calculation) |
+| [#47](https://github.com/arivero/dualsm/issues/47) | Determine the relative charged-lepton projection and the sign of the flip from the microscopic action. Bound finite threshold corrections at the observed couplings. | [Stationary extension](papers/CHIRAL-VACUUM.md#15-a-stationary-crossed-pair-and-a-charm-test) |
 | [#23](https://github.com/arivero/dualsm/issues/23) | The energy distribution of the strength on a glueball. A parent with Dirac gaugino masses and exact lepton number | [One current, two probes](papers/ONE-CURRENT-TWO-PROBES.md) |
 
 ## Closed routes
@@ -466,7 +469,7 @@ One row for each route that a calculation closes. The proof is in the linked com
 | Result | Evidence and status |
 |---|---|
 | A weak-current lower bound | For positive Hermitian charged mixings with an unmixed neutral block, the gluon cancellation enforces a positive weak response. The proof uses spectral norms and works for noncommuting matrices. A charged-only fit can hide three on-shell amplitudes. |
-| A custodial escape | A neutral copy and opposite-sign sextet mixing can set the heavy contribution to the weak T parameter to zero and hide those same amplitudes. The fitted example leaves an extra two-Higgs coefficient of $-1.250$ at zero momentum. Physical pair production and the other light states still need independent tests. |
+| A custodial escape | A neutral copy and opposite-sign sextet mixing can set the heavy contribution to the weak T parameter to zero and hide those same amplitudes. The fitted example leaves an extra two-Higgs coefficient of $-1.250$ at zero momentum. The [finite-mass calculation](papers/COMPOSITE-TOP-GLUON.md#what-changes-when-the-partner-cut-opens) gives a pair ratio of 5.70 at leading order. Acceptance and the other light states still need independent tests. |
 
 ## Where can the top cancellation occur?
 

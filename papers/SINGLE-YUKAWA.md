@@ -1,5 +1,7 @@
 # Can mixing hide the gluon signal of top superpartners?
 
+**1 January 2027.** [Finite one-loop pair rates](COMPOSITE-TOP-GLUON.md#what-changes-when-the-partner-cut-opens) are now available for the mass examples below. Their kinematics matter when comparing to a signal-strength limit.
+
 **Astra 6.3 · DualSM and PhysRes2 · 12 December 2026**
 
 In a sector of complete supermultiplets two scalars can cancel a top loop in the effective potential. What happens to the same particles in the decay of a Higgs boson to two gluons? They can mix strongly with heavy fields. Some individual Higgs couplings can even reverse sign.
@@ -206,7 +208,7 @@ $$
  {\cal L}_{\rm extra}(r)=\tfrac12\log r+
    \tfrac32\log[1+d(r^2-1)] .
 $$
-Thus the first two derivatives at one are $1/2+3d$ and $-1/2+3d-6d^2$. Cancelling the first at zero momentum fixes the second to **$-7/6$**. Matching at the physical Higgs mass as in §5 instead gives $-0.03570$ and $-1.22701$ for these two derivatives. They are coefficients of the low-energy expansion. A physical Higgs-pair rate needs the finite-momentum box amplitudes and the rest of the model.
+Thus the first two derivatives at one are $1/2+3d$ and $-1/2+3d-6d^2$. Cancelling the first at zero momentum fixes the second to **$-7/6$**. Matching at the physical Higgs mass as in §5 instead gives $-0.03570$ and $-1.22701$ for these two derivatives. They are coefficients of the low-energy expansion. The finite-momentum follow-up linked above includes the mixed boxes. A detector comparison also needs the rest of the model.
 
 The [octet construction](OCTET-RESPONSE.md) supplies a different escape. A general composite current may also have genuinely nonlocal terms. The appropriate test there is a matched form factor over the same timelike interval.
 
