@@ -654,3 +654,16 @@ For the soft lepton–Higgs response, use a single dimension-six Yukawa operator
 | Same-rank seven- and eight-flavour SQCD endpoints | Direct application of the four-dimensional $a$-theorem and the SQCD Euler anomaly. At eight flavours $\gamma_m=1/8$ remains an exponent benchmark with no known matching mechanism in fundamental-only QCD. The traceless-source contact and the two infrared slopes specify its test. [Ward and scaling protocol](papers/RESEARCH-PLAN.md#a-normalized-traceless-source-for-the-eight-flavour-test) [Endpoint calculation](papers/paper-3-emergent-susy-lattice/paper.tex) · [SQCD anomalies](https://arxiv.org/abs/hep-th/9708042) · [$a$-theorem](https://arxiv.org/abs/1107.3987) |
 
 The authors checked these results on 18 November. Two internal AI referees reported their hand checks on 19–20 November. Independent peer review is pending. The review record gives the checks claim by claim, including the strong-coupling assumptions and the precision of the numerical comparisons. [Referee report and response](assessment/2026-11-20/README.md)
+
+## License
+
+Text, figures, PDFs and data: CC BY 4.0 (LICENSE). Code, including
+scripts, Lean and code blocks: MIT (LICENSE-CODE). Third-party material
+keeps its own terms and is not covered. Please credit Alejandro Rivero
+and link the commit used.
+
+For CC BY 4.0, citing this repository alone is sufficient attribution to
+Alejandro Rivero. A separate name credit and commit link are optional.
+
+The 23 third-party reference PDFs in `sources/` are excluded from both
+licenses and retain their original terms.
